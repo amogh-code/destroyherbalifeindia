@@ -1,0 +1,9 @@
+food,price_used_inr,price_unit,protein_basis,cost_per_25g_protein_inr,range_low_inr,range_high_inr,qty_for_25g_protein,grade,accessed
+Soya chunks dry,150.13,per kg,515g protein per kg,7.29,7.12,7.58,49g dry,B C,2026-12-22
+Moong dal dry,186,per kg,239g protein per kg,19.46,18.72,20.19,105g dry,B C,2026-12-22
+Toor dal dry,192.50,per kg,217g protein per kg,22.18,20.05,26.61,115g dry,B C,2026-12-22
+Eggs,7.15,per egg retail,6.65g protein per egg,26.88,26.13,,3.8 eggs,B C,2026-12-22
+Toned milk,60,per litre,30g protein per litre,50.00,48.33,51.67,833 ml,B C,2026-12-22
+Paneer,500,per kg,189g protein per kg,66.14,58.20,69.44,132g,B C,2026-12-22
+Formula 1 Supervisor price,1225,per 500g tub,180g protein per tub,170.14,,,69g powder,B C,2026-12-22
+Formula 1 powder MRP,2180,per 500g tub,180g protein per tub,302.78,,,69g powder 2.8 servings,A C,2026-12-22

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://destroyherbalifeindia.online/sitemap.xml

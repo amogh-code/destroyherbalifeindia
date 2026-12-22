@@ -1,0 +1,18 @@
+DestroyHerbalifeIndia.online
+13. Evidence log sheet
+Fill only true facts. Delete lines that do not apply. Not legal advice.
+
+
+
+When to use. From day one. One row per item.
+
+Columns. Number. Date and time. Place or link. What it shows. Source person. Original file name. Hash SHA 256. Copy location. Consent yes or no. Used in which complaint. Notes.
+
+Sample rows in text form.
+E1, 2026-12-22 10.30, club address, poster with income claim, self photo, IMG_001.jpg, hash to fill, phone and drive, yes, FSSAI complaint, licence board not seen.
+E2, 2026-12-22 11.00, UPI app, payment Rs 3,700, self screenshot, pay1.png, hash to fill, drive, yes, police and commission, transaction ID noted.
+
+Rules. Never edit originals. Work on copies. Keep phone backup and one cloud or pen drive copy. For electronic records in court, lawyer will advise certificate under Bharatiya Sakshya Adhiniyam section 63.
+
+Download note. Provide this as printable PDF and spreadsheet in downloads.
+

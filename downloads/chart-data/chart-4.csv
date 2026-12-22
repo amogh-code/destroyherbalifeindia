@@ -1,0 +1,14 @@
+slice,rupees_per_100_mrp,paid_from,scenario,grade,accessed
+Associate retail spread,21.89,Customer,Maximum chain,C,2026-12-22
+Supervisor wholesale profit,21.89,Company from associate payment,Maximum chain,C,2026-12-22
+Royalty overrides 3 levels,13.13,Company,Maximum chain,C,2026-12-22
+Production bonus 7 percent of Earn Base,6.13,Company,Maximum chain,C,2026-12-22
+Mark Hughes pool share 1 percent of Earn Base,0.88,Company pool split among eligible,Maximum chain,C,2026-12-22
+Total distributor side,63.92,,Maximum chain,C,2026-12-22
+Company remainder before costs,36.08,Company,Maximum chain,C,2026-12-22
+25 percent Associate pays,78.11,Associate to company,Tier price,B C,2026-12-22
+35 percent Senior Consultant pays,69.35,Associate to company,Tier price,B C,2026-12-22
+42 percent Qualified Producer pays,63.22,Associate to company,Tier price,B C,2026-12-22
+50 percent Supervisor pays,56.22,Associate to company,Tier price,B C,2026-12-22
+Earn Base inside Rs 100 MRP,87.56,,Price shape,B C,2026-12-22
+Fixed part not discounted,12.44,,Price shape,B C,2026-12-22

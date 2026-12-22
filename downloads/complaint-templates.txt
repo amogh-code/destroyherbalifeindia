@@ -1,0 +1,31 @@
+DestroyHerbalifeIndia.online
+Complaint templates. Fill only true facts. Delete lines that do not apply.
+
+### 3.6 Templates (fill only documented facts; delete inapplicable lines)
+
+**Template 1, Company grievance**
+> To: Grievance Officer, Herbalife International India Private Limited, writetous@herbalife.com
+> Subject: Consumer grievance, [misleading claim / refund / direct-seller conduct] at [club/seller, city]
+> I am [name, address, phone, email]. On [date] I [purchased ___ for ₹___ vide receipt ___ / was solicited at ___]. On [date, medium, URL] [seller] represented: "[exact words]" (Annexure 1). This appears to breach [provision] because [specific reason]. I seek: (a) ticket number; (b) investigation; (c) correction/withdrawal of claim; (d) refund ₹___; (e) written outcome within one month under Direct Selling Rules 2021. Annexures: chronology, captures, receipt.
+
+**Template 2, FSSAI / State FDA**
+> Concern: On [date] at [club/seller name, exact address, PIN] I observed/was sold [product, batch, mfg/expiry]. Label/claim states "[exact]". FSSAI licence displayed: [number / not displayed as observed]. Bill and label photos annexed. Request routing/inspection/sampling and action under FSS Act, and intimation of outcome. [Name, phone, email]
+
+**Template 3, CCPA representation**
+> To: Central Consumer Protection Authority, Krishi Bhawan, New Delhi-110001
+> Subject: Representation u/s 17/19 CPA 2019, misleading advertisements/unfair trade practice affecting consumers as a class
+> Claims table: | Date | Medium/URL | Exact claim | Why misleading | Rule |. Scale: [documented reach only]. Prior company grievance dated ___ annexed. Prayer: preliminary inquiry u/s 19, investigation, discontinuance/modification, corrective advertisement and penalty u/s 21, referral to FSSAI/State FDA as needed.
+
+**Template 4, Police (only victim + loss + inducement)**
+> To: SHO, [Police Station/CEN], [city]. Subject: Complaint disclosing cognisable offence; request FIR u/s 173 BNSS.
+> Victim [details]. Inducement: on [date] [person] represented "[exact words]" at [place/medium], witnesses ___. Reliance/loss: paid ₹___ on [dates] via [UPI/bank], receipts annexed; inventory received/unsold ___. Accused identity as documented ___. Prayer: FIR, investigation, preservation of records. *[Do not file on speculation.]*
+
+**Template 5, Consumer Commission synopsis (e-Jagriti)**
+> Before District Commission, [district]. [Consumer] v. [Company, club/seller as documented].
+> Facts: consideration ₹___ paid on ___; representation "[exact]"; deficiency/unfair practice; loss ₹___; prior grievance/NCH nos. ___. Jurisdiction: amount paid ≤₹50 lakh, complainant resides at ___. Limitation: cause of action ___ (within 2 years). Prayer: refund ₹___ with interest, compensation ₹___, discontinuance of impugned claim/practice, costs. Affidavit + index + documents annexed.
+
+**Template 6, RTI (central example)**
+> To CPIO, [FSSAI/Dept. of Consumer Affairs/MCA]. Please provide: (1) copy/status of licence/registration for [entity/premises]; (2) inspection reports and action taken on complaint ticket ___ dated ___; (3) number of complaints received against [entity] 2023-2026 and disposal status. Fee ₹10 paid online / BPL certificate attached. [Name, address, email]
+
+---
+

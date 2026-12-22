@@ -1,0 +1,2090 @@
+# 40. Detailed Q&A, Catch the Claims: 150 Questions
+
+*Plain language, high detail. Every answer graded: **[A] Proved** (court/regulator/company filing), **[B] Documented** (peer-reviewed/reputable/documented sample), **[C] Alleged/unverified**. 'Trap' names the persuasion pattern, not a legal finding against any individual. Fairness kept: where a claim is partly true, it says so. Anchor numbers throughout: typical Indian associate earned **₹0** from the company, **74.2%** no commission in a typical month, median earner **₹2,611/month** before expenses [A, company disclosure]. Sources accessed 2026-12-22; § references are to dossier sections in this HTML. Not legal/medical advice.*
+
+## How to use this page
+Read the question as you will hear it. Check the short answer. Ask the follow-up out loud. Demand the document. If they refuse documents, rush you, or attack the question, you have your answer. 🔴 high red flag · 🟠 caution · 🟡 check · 🟢 good/helpful.
+
+## Index of 150 questions
+
+
+### Income
+
+1. [You will earn ₹50,000/month part-time, right?](#q1-you-will-earn-50-000-month-part-time-right) 🔴
+2. [₹10,000-25,000 part-time from home is normal, right?](#q2-10-000-25-000-part-time-from-home-is-normal-right) 🔴
+3. [This screenshot shows ₹3 lakh/month, so it's possible for me?](#q3-this-screenshot-shows-3-lakh-month-so-it-s-possible-for-me) 🔴
+4. [Work once, earn forever, passive income, right?](#q4-work-once-earn-forever-passive-income-right) 🔴
+5. [Unlimited income potential, correct?](#q5-unlimited-income-potential-correct) 🔴
+6. [184 people became millionaires in the first year in India?](#q6-184-people-became-millionaires-in-the-first-year-in-india) 🔴
+7. [New millionaire every 3 days?](#q7-new-millionaire-every-3-days) 🟠
+8. [Company pays back 73% of turnover, so most money comes to us?](#q8-company-pays-back-73-of-turnover-so-most-money-comes-to-us) 🟠
+9. [50% profit on every sale?](#q9-50-profit-on-every-sale) 🔴
+10. [Start at 25% profit from day one?](#q10-start-at-25-profit-from-day-one) 🟠
+11. [Royalty 5% means 5% of everything my team sells?](#q11-royalty-5-means-5-of-everything-my-team-sells) 🟠
+12. [₹50,000/month royalty is achievable in a year?](#q12-50-000-month-royalty-is-achievable-in-a-year) 🟠
+13. [President's Team lifestyle will be mine if I follow the system?](#q13-president-s-team-lifestyle-will-be-mine-if-i-follow-the-syst) 🔴
+14. [No investment, only income?](#q14-no-investment-only-income) 🔴
+15. [Everyone who works hard succeeds; failures are lazy?](#q15-everyone-who-works-hard-succeeds-failures-are-lazy) 🔴
+16. [Income is guaranteed if I buy the Supervisor package?](#q16-income-is-guaranteed-if-i-buy-the-supervisor-package) 🔴
+17. [My sponsor earns big, so I will too?](#q17-my-sponsor-earns-big-so-i-will-too) 🔴
+18. [Earnings disclosure is just legal formality, ignore it?](#q18-earnings-disclosure-is-just-legal-formality-ignore-it) 🔴
+
+### Recruitment
+
+19. [We are hiring wellness coaches, it's a job, right?](#q19-we-are-hiring-wellness-coaches-it-s-a-job-right) 🔴
+20. [Work from home, 2 hours, fixed income?](#q20-work-from-home-2-hours-fixed-income) 🔴
+21. [Free body scan / wellness evaluation, no catch?](#q21-free-body-scan-wellness-evaluation-no-catch) 🟠
+22. [Just bring 10 friends, that's all?](#q22-just-bring-10-friends-that-s-all) 🟠
+23. [Housewives/students/retired, perfect for you?](#q23-housewives-students-retired-perfect-for-you) 🔴
+24. [Auto driver became rich, so anyone can?](#q24-auto-driver-became-rich-so-anyone-can) 🟠
+25. [Join today, price/offer ends tonight?](#q25-join-today-price-offer-ends-tonight) 🟠
+26. [Don't tell family, they won't understand?](#q26-don-t-tell-family-they-won-t-understand) 🔴
+27. [Don't Google, internet is negative propaganda?](#q27-don-t-google-internet-is-negative-propaganda) 🔴
+28. [My mentor will do everything for me?](#q28-my-mentor-will-do-everything-for-me) 🟠
+29. [72-hour money / first cheque in 3 days?](#q29-72-hour-money-first-cheque-in-3-days) 🔴
+30. [No selling needed, only sharing?](#q30-no-selling-needed-only-sharing) 🟠
+31. [Everyone needs health, so market is unlimited?](#q31-everyone-needs-health-so-market-is-unlimited) 🟠
+32. [Sign now, read terms later?](#q32-sign-now-read-terms-later) 🔴
+
+### Clubs
+
+33. [Nutrition club is a cafe/franchise business?](#q33-nutrition-club-is-a-cafe-franchise-business) 🟠
+34. [Club members lose 5kg guaranteed?](#q34-club-members-lose-5kg-guaranteed) 🔴
+35. [Daily shake at club is cheaper than food?](#q35-daily-shake-at-club-is-cheaper-than-food) 🟠
+36. [Club owner is a certified nutritionist/doctor?](#q36-club-owner-is-a-certified-nutritionist-doctor) 🔴
+37. [Medical history + physical examination at club is proper healthcare?](#q37-medical-history-physical-examination-at-club-is-proper-healt) 🔴
+38. [Challenge fee ₹999, prize ₹20,000, easy win?](#q38-challenge-fee-999-prize-20-000-easy-win) 🟠
+39. [21-day challenge: lose 3-7kg, 100% results?](#q39-21-day-challenge-lose-3-7kg-100-results) 🔴
+40. [Club is community, not sales?](#q40-club-is-community-not-sales) 🟠
+41. [No licence needed for a club?](#q41-no-licence-needed-for-a-club) 🟠
+42. [Before/after photos prove it works?](#q42-before-after-photos-prove-it-works) 🔴
+43. [Weigh-in daily keeps you accountable, harmless?](#q43-weigh-in-daily-keeps-you-accountable-harmless) 🟡
+44. [Club income is rent-free profit?](#q44-club-income-is-rent-free-profit) 🔴
+
+### Products
+
+45. [Formula 1 is complete balanced nutrition, replaces meals for everyone?](#q45-formula-1-is-complete-balanced-nutrition-replaces-meals-for-) 🟠
+46. [Cellular nutrition is unique science?](#q46-cellular-nutrition-is-unique-science) 🟠
+47. [₹109 per meal is cheap?](#q47-109-per-meal-is-cheap) 🟠
+48. [Premium price means premium quality?](#q48-premium-price-means-premium-quality) 🟠
+49. [Sugar-free / healthy sweet shake?](#q49-sugar-free-healthy-sweet-shake) 🔴
+50. [Afresh is just herbal tea, harmless energy?](#q50-afresh-is-just-herbal-tea-harmless-energy) 🔴
+51. [Dinoshake makes children taller/smarter/immune?](#q51-dinoshake-makes-children-taller-smarter-immune) 🔴
+52. [Protein powder is necessary for normal health?](#q52-protein-powder-is-necessary-for-normal-health) 🟠
+53. [Soy protein is inferior, only our blend works?](#q53-soy-protein-is-inferior-only-our-blend-works) 🟡
+54. [25-50% discount makes it affordable?](#q54-25-50-discount-makes-it-affordable) 🟠
+55. [Street/online cheaper stock is same, buy there?](#q55-street-online-cheaper-stock-is-same-buy-there) 🟠
+56. [Herbal means safe, no side effects?](#q56-herbal-means-safe-no-side-effects) 🔴
+57. [Doctor-formulated / Nobel laureate backed, so proven?](#q57-doctor-formulated-nobel-laureate-backed-so-proven) 🟠
+58. [Imported/US quality, therefore best?](#q58-imported-us-quality-therefore-best) 🟠
+59. [You must buy full programme, single product won't work?](#q59-you-must-buy-full-programme-single-product-won-t-work) 🟠
+60. [Results in 10 days or money back?](#q60-results-in-10-days-or-money-back) 🟠
+
+### Health
+
+61. [It reverses diabetes?](#q61-it-reverses-diabetes) 🔴
+62. [Boosts immunity, you won't fall sick?](#q62-boosts-immunity-you-won-t-fall-sick) 🔴
+63. [Detox cleanses liver/toxins?](#q63-detox-cleanses-liver-toxins) 🔴
+64. [Fat-burning tea melts belly fat?](#q64-fat-burning-tea-melts-belly-fat) 🔴
+65. [Cholesterol drops X%?](#q65-cholesterol-drops-x) 🟠
+66. [Weight loss is permanent?](#q66-weight-loss-is-permanent) 🟠
+67. [Apollo/hospital endorses it?](#q67-apollo-hospital-endorses-it) 🔴
+68. [Safe in pregnancy, thyroid, PCOS, kidney issues?](#q68-safe-in-pregnancy-thyroid-pcos-kidney-issues) 🔴
+69. [Liver damage stories are fake propaganda?](#q69-liver-damage-stories-are-fake-propaganda) 🟠
+70. [It killed many people in India?](#q70-it-killed-many-people-in-india) 🟠
+71. [More protein always better, muscles guaranteed?](#q71-more-protein-always-better-muscles-guaranteed) 🟠
+72. [Meal replacement beats home food scientifically?](#q72-meal-replacement-beats-home-food-scientifically) 🟠
+73. [Glow/skin/anti-ageing guaranteed?](#q73-glow-skin-anti-ageing-guaranteed) 🟠
+74. [Stop medicines, nutrition will cure?](#q74-stop-medicines-nutrition-will-cure) 🔴
+
+### GMO
+
+75. [Products are non-GMO, natural, right?](#q75-products-are-non-gmo-natural-right) 🟠
+76. [All Herbalife is GMO, proved?](#q76-all-herbalife-is-gmo-proved) 🟠
+77. [Soy is Indian, so non-GM automatically?](#q77-soy-is-indian-so-non-gm-automatically) 🟠
+78. [GMO labelling law protects us in India?](#q78-gmo-labelling-law-protects-us-in-india) 🟡
+79. [Bioengineered label in US means dangerous?](#q79-bioengineered-label-in-us-means-dangerous) 🟡
+80. [Test it yourself, negative means non-GM?](#q80-test-it-yourself-negative-means-non-gm) 🟡
+81. [Japan soy 'not segregated' proves India same?](#q81-japan-soy-not-segregated-proves-india-same) 🟠
+82. [Why won't company just say non-GM if it is?](#q82-why-won-t-company-just-say-non-gm-if-it-is) 🟡
+
+### Safety
+
+83. [No recalls ever, perfect safety record?](#q83-no-recalls-ever-perfect-safety-record) 🟠
+84. [Lead in product proves poisoning?](#q84-lead-in-product-proves-poisoning) 🟡
+85. [Maharashtra seizure proves products are banned/poison?](#q85-maharashtra-seizure-proves-products-are-banned-poison) 🟠
+86. [FSSAI approved, so claims are approved?](#q86-fssai-approved-so-claims-are-approved) 🟠
+87. [Caffeine is natural, unlimited safe?](#q87-caffeine-is-natural-unlimited-safe) 🔴
+88. [Children can take adult products, half dose?](#q88-children-can-take-adult-products-half-dose) 🔴
+89. [Allergy? It's just nutrition, ignore?](#q89-allergy-it-s-just-nutrition-ignore) 🟠
+90. [Expired stock discounted is fine?](#q90-expired-stock-discounted-is-fine) 🟠
+91. [Adverse effect? Must be your body detoxing?](#q91-adverse-effect-must-be-your-body-detoxing) 🔴
+92. [No warning on label means no risk?](#q92-no-warning-on-label-means-no-risk) 🟠
+
+### Law
+
+93. [MLM is fully legal in India, government approved?](#q93-mlm-is-fully-legal-in-india-government-approved) 🟠
+94. [It's a pyramid scheme, court declared it?](#q94-it-s-a-pyramid-scheme-court-declared-it) 🟠
+95. [Direct Selling Rules give cooling-off + buyback rights?](#q95-direct-selling-rules-give-cooling-off-buyback-rights) 🟠
+96. [Money Circulation Act bans this automatically?](#q96-money-circulation-act-bans-this-automatically) 🟡
+97. [Disease claims are allowed for supplements?](#q97-disease-claims-are-allowed-for-supplements) 🔴
+98. [ASCI banned the ad, so illegal?](#q98-asci-banned-the-ad-so-illegal) 🟡
+99. [No bill/cash only is fine, trust me?](#q99-no-bill-cash-only-is-fine-trust-me) 🔴
+100. [MRP is just suggestion, charge more?](#q100-mrp-is-just-suggestion-charge-more) 🟠
+101. [Celebrity/athlete uses it, claim is legal?](#q101-celebrity-athlete-uses-it-claim-is-legal) 🟠
+102. [WhatsApp forwards are private, law doesn't apply?](#q102-whatsapp-forwards-are-private-law-doesn-t-apply) 🟠
+103. [Associate is independent, company not responsible?](#q103-associate-is-independent-company-not-responsible) 🟠
+104. [Complaint costs lakhs, useless?](#q104-complaint-costs-lakhs-useless) 🟢
+105. [Police won't take MLM complaint?](#q105-police-won-t-take-mlm-complaint) 🟡
+106. [Defamation risk if I speak?](#q106-defamation-risk-if-i-speak) 🟡
+
+### Company
+
+107. [Company is huge/global, so opportunity is safe?](#q107-company-is-huge-global-so-opportunity-is-safe) 🟠
+108. [NYSE listed, audited, so claims are true?](#q108-nyse-listed-audited-so-claims-are-true) 🟠
+109. [FTC case proves it's a scam / proves it's clean?](#q109-ftc-case-proves-it-s-a-scam-proves-it-s-clean) 🟠
+110. [Charity/Casa proves good company, join?](#q110-charity-casa-proves-good-company-join) 🟡
+111. [965 jobs vs 5 lakh associates, employment creator?](#q111-965-jobs-vs-5-lakh-associates-employment-creator) 🟠
+112. [Tax paid huge, government supports it?](#q112-tax-paid-huge-government-supports-it) 🟠
+113. [India growth proves products work?](#q113-india-growth-proves-products-work) 🟠
+114. [Only negative people / competitors criticise?](#q114-only-negative-people-competitors-criticise) 🟠
+115. [Founder story guarantees ethics today?](#q115-founder-story-guarantees-ethics-today) 🟡
+116. [If it were bad, government would have banned it?](#q116-if-it-were-bad-government-would-have-banned-it) 🟠
+
+### Decks
+
+117. [Deck shows 25-50% retail, 5% royalty, bonuses, total 73%?](#q117-deck-shows-25-50-retail-5-royalty-bonuses-total-73) 🔴
+118. [Women's deck: right place right time, women succeeding?](#q118-women-s-deck-right-place-right-time-women-succeeding) 🟠
+119. [Ackman deck proves fraud / proves vindication?](#q119-ackman-deck-proves-fraud-proves-vindication) 🟡
+120. [Slides show doctors/scientists, so science settled?](#q120-slides-show-doctors-scientists-so-science-settled) 🟠
+121. [Obesity epidemic slides mean product is solution?](#q121-obesity-epidemic-slides-mean-product-is-solution) 🟠
+122. [Testimonial slides: ordinary people extraordinary income?](#q122-testimonial-slides-ordinary-people-extraordinary-income) 🔴
+123. [Disclaimer at end protects the pitch?](#q123-disclaimer-at-end-protects-the-pitch) 🟠
+124. [New 2026 deck: work once earn forever, updated truth?](#q124-new-2026-deck-work-once-earn-forever-updated-truth) 🔴
+125. [Training scripts are just motivation?](#q125-training-scripts-are-just-motivation) 🟠
+126. [Club 100 / secret trainings prove elite success?](#q126-club-100-secret-trainings-prove-elite-success) 🟠
+
+### Women & Children
+
+127. [Perfect for housewives, dignity + income?](#q127-perfect-for-housewives-dignity-income) 🔴
+128. [Students: pocket money without affecting studies?](#q128-students-pocket-money-without-affecting-studies) 🔴
+129. [Children's nutrition drink, school-approved?](#q129-children-s-nutrition-drink-school-approved) 🟠
+130. [Mother's testimonial proves child benefit?](#q130-mother-s-testimonial-proves-child-benefit) 🔴
+131. [Women earn more here than jobs?](#q131-women-earn-more-here-than-jobs) 🔴
+132. [Safe space, sisterhood, no pressure?](#q132-safe-space-sisterhood-no-pressure) 🟠
+133. [Pregnant/postpartum weight loss shake?](#q133-pregnant-postpartum-weight-loss-shake) 🔴
+134. [Free legal aid for women victims?](#q134-free-legal-aid-for-women-victims) 🟢
+
+### Money Maths
+
+135. [₹100 product: where does money go?](#q135-100-product-where-does-money-go) 🟠
+136. [Discount buyers just save money, no harm?](#q136-discount-buyers-just-save-money-no-harm) 🟡
+137. [Buy more to reach discount, save more?](#q137-buy-more-to-reach-discount-save-more) 🔴
+138. [Loan/EMI to join, income will cover?](#q138-loan-emi-to-join-income-will-cover) 🔴
+139. [Club rent covered by daily servings?](#q139-club-rent-covered-by-daily-servings) 🟠
+140. [Tax/GST benefits make it profitable?](#q140-tax-gst-benefits-make-it-profitable) 🟡
+141. [Price rises prove value/demand?](#q141-price-rises-prove-value-demand) 🟡
+142. [Cheaper than hospital bills later?](#q142-cheaper-than-hospital-bills-later) 🟠
+
+### What to Ask a Recruiter
+
+143. [Can I take documents home and decide in a week?](#q143-can-i-take-documents-home-and-decide-in-a-week) 🟢
+144. [Show retail vs recruit volume split?](#q144-show-retail-vs-recruit-volume-split) 🔴
+145. [Your net income last 12 months, documents?](#q145-your-net-income-last-12-months-documents) 🔴
+146. [Refund/buyback exact terms?](#q146-refund-buyback-exact-terms) 🟠
+147. [Licences: FSSAI, trade, GST, qualifications?](#q147-licences-fssai-trade-gst-qualifications) 🟠
+148. [Full nutrition panel + warnings + origin?](#q148-full-nutrition-panel-warnings-origin) 🟠
+149. [What if I earn zero, exit cost?](#q149-what-if-i-earn-zero-exit-cost) 🔴
+150. [Will you put claims in writing with name/date?](#q150-will-you-put-claims-in-writing-with-name-date) 🟢
+
+---
+
+
+## Income
+
+### Q1. You will earn ₹50,000/month part-time, right? {#q1-you-will-earn-50-000-month-part-time-right}
+
+**Short answer:** That would put you far above the typical result. The typical Indian associate earned ₹0 from the company; median earner ₹2,611/month before expenses.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Atypical income shown as typical; expenses hidden.
+
+**Ask them:** “Show me the India typical-earnings disclosure and your last 6 months' commission statements minus expenses.”
+
+**Red-flag rating:** 🔴
+
+### Q2. ₹10,000-25,000 part-time from home is normal, right? {#q2-10-000-25-000-part-time-from-home-is-normal-right}
+
+**Short answer:** No. Three of four year-plus associates got no commission in a typical month.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Round-number promise, no denominator.
+
+**Ask them:** “What percentage of your own downline earned that last month? Show the list size.”
+
+**Red-flag rating:** 🔴
+
+### Q3. This screenshot shows ₹3 lakh/month, so it's possible for me? {#q3-this-screenshot-shows-3-lakh-month-so-it-s-possible-for-me}
+
+**Short answer:** Possible for a tiny top slice is not probable for you. Top 1% of earners is ~0.26% of the year-plus base.
+
+**Proof:** [A] Same company disclosure: top 10% of earners >₹21,856/month, top 1% >₹296,431/month, a tiny slice, not the typical result. [STE](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §23.
+
+**The trap:** Survivorship bias; screenshot ≠ typical, may be gross/old/one-off.
+
+**Ask them:** “Is that gross or net? Which month? How many people in your team earn zero?”
+
+**Red-flag rating:** 🔴
+
+### Q4. Work once, earn forever, passive income, right? {#q4-work-once-earn-forever-passive-income-right}
+
+**Short answer:** Royalties need monthly volume, qualification and requalification; ~30% of sales leaders fail requalification yearly.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** 'Passive' hides maintenance work and churn.
+
+**Ask them:** “What happens to royalty if my team stops ordering for 2 months?”
+
+**Red-flag rating:** 🔴
+
+### Q5. Unlimited income potential, correct? {#q5-unlimited-income-potential-correct}
+
+**Short answer:** Every market is finite; a 5-wide tree exhausts the 543,717 base by level 8-9. 'Unlimited' is a deck slogan, graded indefensible as a promise.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Infinite-market fallacy.
+
+**Ask them:** “How many active buyers in this city already, and how many associates chasing them?”
+
+**Red-flag rating:** 🔴
+
+### Q6. 184 people became millionaires in the first year in India? {#q6-184-people-became-millionaires-in-the-first-year-in-india}
+
+**Short answer:** That is a deck claim [C], unverified, with no typical-earnings context. Ask for names, year, definition of millionaire.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Big numerator, no denominator, no audit.
+
+**Ask them:** “Millionaire in rupees earned, sales, or assets? Audited by whom?”
+
+**Red-flag rating:** 🔴
+
+### Q7. New millionaire every 3 days? {#q7-new-millionaire-every-3-days}
+
+**Short answer:** Training-deck claim [C], not a company-audited statistic located in research.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Urgency + social proof without source.
+
+**Ask them:** “Show the company document with that statistic and its date.”
+
+**Red-flag rating:** 🟠
+
+### Q8. Company pays back 73% of turnover, so most money comes to us? {#q8-company-pays-back-73-of-turnover-so-most-money-comes-to-us}
+
+**Short answer:** Percentages are on Earn Base, not MRP, and pool ≠ your share. Illustrative tub split: ~47% of MRP to distribution, ~17% product cost.
+
+**Proof:** [B] Earn Base decoded from price lists: '50% discount' = 43.8% below MRP; '25%' = 21.9% below MRP; non-discountable component exists. §19/§25.
+
+**The trap:** Percentage of what?, base-switching.
+
+**Ask them:** “73% of MRP, Earn Base, or net sales? Show one tub's full split.”
+
+**Red-flag rating:** 🟠
+
+### Q9. 50% profit on every sale? {#q9-50-profit-on-every-sale}
+
+**Short answer:** Maximum margin is ~40% of retail price in plan research; '50%' is a discount off Earn Base = 43.8% below MRP, before your costs.
+
+**Proof:** [B] Earn Base decoded from price lists: '50% discount' = 43.8% below MRP; '25%' = 21.9% below MRP; non-discountable component exists. §19/§25.
+
+**The trap:** Discount % sold as profit %.
+
+**Ask them:** “Profit after travel, samples, phone, club rent, show a real P&L.”
+
+**Red-flag rating:** 🔴
+
+### Q10. Start at 25% profit from day one? {#q10-start-at-25-profit-from-day-one}
+
+**Short answer:** 25% off Earn Base = 21.9% below MRP, and only if you actually sell at full price to a real customer.
+
+**Proof:** [B] Earn Base decoded from price lists: '50% discount' = 43.8% below MRP; '25%' = 21.9% below MRP; non-discountable component exists. §19/§25.
+
+**The trap:** Assumes full-price retail sale that may never happen.
+
+**Ask them:** “Who are my first 10 full-price customers? Names, not 'everyone'.”
+
+**Red-flag rating:** 🟠
+
+### Q11. Royalty 5% means 5% of everything my team sells? {#q11-royalty-5-means-5-of-everything-my-team-sells}
+
+**Short answer:** Royalty is gated: below 500 VP 0%, full 5% only at 2,500+ TVP, on Earn Base, with conditions.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Headline rate, hidden gates.
+
+**Ask them:** “Show the sliding scale and what volume I need monthly to get full 5%.”
+
+**Red-flag rating:** 🟠
+
+### Q12. ₹50,000/month royalty is achievable in a year? {#q12-50-000-month-royalty-is-achievable-in-a-year}
+
+**Short answer:** Research scenario: ~563 one-tub customers monthly for ₹50k royalty. Possible arithmetic, hard reality.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Omits customer count needed.
+
+**Ask them:** “How many monthly buyers does that need, and how do I replace churn?”
+
+**Red-flag rating:** 🟠
+
+### Q13. President's Team lifestyle will be mine if I follow the system? {#q13-president-s-team-lifestyle-will-be-mine-if-i-follow-the-syst}
+
+**Short answer:** President's Team organisation ≈ 9,195 buyers/month in scenario maths. Lifestyle photos are the top fraction.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Aspirational imagery as implied promise.
+
+**Ask them:** “How many Indians reached it, out of how many who joined?”
+
+**Red-flag rating:** 🔴
+
+### Q14. No investment, only income? {#q14-no-investment-only-income}
+
+**Short answer:** Kit, product orders, travel, events, samples, club costs exist. Supervisor throughput ≈ ₹3.15 lakh = 121 months of median commissions.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** 'No investment' while qualification needs volume.
+
+**Ask them:** “List every rupee I must spend in first 90 days, in writing.”
+
+**Red-flag rating:** 🔴
+
+### Q15. Everyone who works hard succeeds; failures are lazy? {#q15-everyone-who-works-hard-succeeds-failures-are-lazy}
+
+**Short answer:** 74.2% earning nothing cannot all be lazy; structure, price and market saturation matter. Disclosure research: warnings don't stop joining, outcomes stay skewed.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Blame-the-victim; unfalsifiable.
+
+**Ask them:** “If effort alone decided, why does the typical associate earn ₹0?”
+
+**Red-flag rating:** 🔴
+
+### Q16. Income is guaranteed if I buy the Supervisor package? {#q16-income-is-guaranteed-if-i-buy-the-supervisor-package}
+
+**Short answer:** No earnings guarantee exists in the disclosure; buying volume is not selling to customers.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Inventory loading dressed as shortcut.
+
+**Ask them:** “Guaranteed in writing by the company? Show the clause.”
+
+**Red-flag rating:** 🔴
+
+### Q17. My sponsor earns big, so I will too? {#q17-my-sponsor-earns-big-so-i-will-too}
+
+**Short answer:** Sponsor wholesale profit can come from your orders, per tub sponsor wholesale ≈ your entire resale spread. Their income may be your spending.
+
+**Proof:** [B] Earn Base decoded from price lists: '50% discount' = 43.8% below MRP; '25%' = 21.9% below MRP; non-discountable component exists. §19/§25.
+
+**The trap:** Conflict of interest hidden.
+
+**Ask them:** “How much of your income came from recruits' orders vs outside customers?”
+
+**Red-flag rating:** 🔴
+
+### Q18. Earnings disclosure is just legal formality, ignore it? {#q18-earnings-disclosure-is-just-legal-formality-ignore-it}
+
+**Short answer:** It is the company's own audited-style disclosure and the single best predictor: typical ₹0.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Dismissing the one honest document.
+
+**Ask them:** “Why should I trust your screenshot over the company's disclosure?”
+
+**Red-flag rating:** 🔴
+
+
+## Recruitment
+
+### Q19. We are hiring wellness coaches, it's a job, right? {#q19-we-are-hiring-wellness-coaches-it-s-a-job-right}
+
+**Short answer:** No salary, no employer. Company claims guide prohibits job language; flyers using 'hiring' are job-bait.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Job bait for a distributorship.
+
+**Ask them:** “Who is the employer, what is salary, PF, appointment letter?”
+
+**Red-flag rating:** 🔴
+
+### Q20. Work from home, 2 hours, fixed income? {#q20-work-from-home-2-hours-fixed-income}
+
+**Short answer:** No fixed income exists; earnings are commission-only and typical ₹0.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Salary framing, commission reality.
+
+**Ask them:** “Fixed by whom, in which contract clause?”
+
+**Red-flag rating:** 🔴
+
+### Q21. Free body scan / wellness evaluation, no catch? {#q21-free-body-scan-wellness-evaluation-no-catch}
+
+**Short answer:** Scan is a lead funnel: contact details, health data, friends' numbers sometimes harvested, then product pitch.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Free hook, data + sales funnel.
+
+**Ask them:** “What data do you collect, who sees it, can I get the report without buying?”
+
+**Red-flag rating:** 🟠
+
+### Q22. Just bring 10 friends, that's all? {#q22-just-bring-10-friends-that-s-all}
+
+**Short answer:** Names-list scripts (100 names) turn your relationships into the market; affinity recruitment burns trust.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Your social capital is the inventory.
+
+**Ask them:** “What happens to friendships when 7 of 10 earn nothing?”
+
+**Red-flag rating:** 🟠
+
+### Q23. Housewives/students/retired, perfect for you? {#q23-housewives-students-retired-perfect-for-you}
+
+**Short answer:** Targeting of groups with low income/options is documented in flyers and decks since 2014.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Vulnerability targeting.
+
+**Ask them:** “Why target people with least money to risk? Show their typical earnings.”
+
+**Red-flag rating:** 🔴
+
+### Q24. Auto driver became rich, so anyone can? {#q24-auto-driver-became-rich-so-anyone-can}
+
+**Short answer:** Rags-to-riches stories are anecdotes [C], not rates. Typical result remains ₹0.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Anecdote over base rate.
+
+**Ask them:** “How many auto drivers joined and earned nothing?”
+
+**Red-flag rating:** 🟠
+
+### Q25. Join today, price/offer ends tonight? {#q25-join-today-price-offer-ends-tonight}
+
+**Short answer:** Urgency is a script; prices and plan persist. Manufactured deadline = pressure tactic.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** False urgency.
+
+**Ask them:** “Show the company notice that this ends tonight.”
+
+**Red-flag rating:** 🟠
+
+### Q26. Don't tell family, they won't understand? {#q26-don-t-tell-family-they-won-t-understand}
+
+**Short answer:** Isolation from sceptics is a red-flag script; legitimate business survives family scrutiny.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Isolation / us-vs-them.
+
+**Ask them:** “Why fear my family's questions if numbers are strong?”
+
+**Red-flag rating:** 🔴
+
+### Q27. Don't Google, internet is negative propaganda? {#q27-don-t-google-internet-is-negative-propaganda}
+
+**Short answer:** Objection scripts include '90% opinion, 10% facts'. Checking disclosures is diligence, not negativity.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Information control.
+
+**Ask them:** “Which specific fact in the earnings disclosure is false?”
+
+**Red-flag rating:** 🔴
+
+### Q28. My mentor will do everything for me? {#q28-my-mentor-will-do-everything-for-me}
+
+**Short answer:** Mentor earns from your volume; training/tools may cost, and rank-gated events charge fees.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Dependency + paid training funnel.
+
+**Ask them:** “What do trainings cost per year, total?”
+
+**Red-flag rating:** 🟠
+
+### Q29. 72-hour money / first cheque in 3 days? {#q29-72-hour-money-first-cheque-in-3-days}
+
+**Short answer:** Script promise [C]; no company guarantee located. Early money often = friends/family orders.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Speed promise, no guarantee.
+
+**Ask them:** “Guaranteed by company in writing?”
+
+**Red-flag rating:** 🔴
+
+### Q30. No selling needed, only sharing? {#q30-no-selling-needed-only-sharing}
+
+**Short answer:** Sharing that ends in orders is selling; without retail customers, money comes from recruits.
+
+**Proof:** [A/B] Parent filings: India net sales $889.6m = 17.7% of global (2025); net sales are to Members, not end consumers. [SEC filing](https://www.sec.gov/Archives/edgar/data/1180262/000095017025023207/hlf-20241231.htm); §17.
+
+**The trap:** Wordplay hiding sales reality.
+
+**Ask them:** “What % of volume is verified outside retail customers?”
+
+**Red-flag rating:** 🟠
+
+### Q31. Everyone needs health, so market is unlimited? {#q31-everyone-needs-health-so-market-is-unlimited}
+
+**Short answer:** Need ≠ willingness to pay ₹3,270/month powder. Household burden maths says otherwise.
+
+**Proof:** [A/B] HCES 2023-24: rural MPCE ₹4,122, urban ₹6,996; one shake/day powder ₹3,270/month = 79.3% of rural per-capita consumption. §37.
+
+**The trap:** Need confused with demand at price.
+
+**Ask them:** “At this price, how many households here can sustain it monthly?”
+
+**Red-flag rating:** 🟠
+
+### Q32. Sign now, read terms later? {#q32-sign-now-read-terms-later}
+
+**Short answer:** Never. Buyback, refund, requalification, downline-loss rules are in terms you must read first.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Rush past contract.
+
+**Ask them:** “Give me the full agreement to take home for 48 hours.”
+
+**Red-flag rating:** 🔴
+
+
+## Clubs
+
+### Q33. Nutrition club is a cafe/franchise business? {#q33-nutrition-club-is-a-cafe-franchise-business}
+
+**Short answer:** Company rules: not a franchise, no walk-ins, covered exterior, word-of-mouth, max 3 clubs, 180+ days + training + registration.
+
+**Proof:** [B/C] India club sample 20+ cities (sample, not prevalence): kg claims 45%, disease 24%, income 29%, disclaimer visible 21%. §14.
+
+**The trap:** Franchise illusion.
+
+**Ask them:** “Show club registration, FSSAI licence, and company club rules.”
+
+**Red-flag rating:** 🟠
+
+### Q34. Club members lose 5kg guaranteed? {#q34-club-members-lose-5kg-guaranteed}
+
+**Short answer:** Guaranteed kg claims are indefensible under claims research; club sample shows kg+time claims in 24%.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Guarantee without evidence.
+
+**Ask them:** “Guaranteed in writing? What if I don't lose, refund?”
+
+**Red-flag rating:** 🔴
+
+### Q35. Daily shake at club is cheaper than food? {#q35-daily-shake-at-club-is-cheaper-than-food}
+
+**Short answer:** One shake/day powder ₹3,270/month; club serving fees add. Dal/soya/eggs cost a fraction.
+
+**Proof:** [A/B] HCES 2023-24: rural MPCE ₹4,122, urban ₹6,996; one shake/day powder ₹3,270/month = 79.3% of rural per-capita consumption. §37.
+
+**The trap:** Per-serving framing hides monthly burden.
+
+**Ask them:** “Total monthly cost including club fees vs my current breakfast?”
+
+**Red-flag rating:** 🟠
+
+### Q36. Club owner is a certified nutritionist/doctor? {#q36-club-owner-is-a-certified-nutritionist-doctor}
+
+**Short answer:** Qualification inflation documented; ask for degree, registration number, issuing body. 'ASN certified' type claims need verification.
+
+**Proof:** [B/C] D3B case study: site claims documented; legal form/registrations not found publicly ≠ unregistered; operator not established. §14/§34.
+
+**The trap:** Authority transfer.
+
+**Ask them:** “Show certificate and registration; are you a registered medical practitioner?”
+
+**Red-flag rating:** 🔴
+
+### Q37. Medical history + physical examination at club is proper healthcare? {#q37-medical-history-physical-examination-at-club-is-proper-healt}
+
+**Short answer:** Clubs are not clinics; disease assessment/treatment claims engage FSS/medical law. See a doctor for conditions.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Clinic cosplay.
+
+**Ask them:** “Under which licence do you examine/diagnose?”
+
+**Red-flag rating:** 🔴
+
+### Q38. Challenge fee ₹999, prize ₹20,000, easy win? {#q38-challenge-fee-999-prize-20-000-easy-win}
+
+**Short answer:** Official caps: challenge fee ≤₹1,000, prize ≤₹20,000; most entrants fund prizes/products. Read rules.
+
+**Proof:** [B/C] India club sample 20+ cities (sample, not prevalence): kg claims 45%, disease 24%, income 29%, disclaimer visible 21%. §14.
+
+**The trap:** Gamified spending.
+
+**Ask them:** “How many entrants, how many prizes, who keeps fees?”
+
+**Red-flag rating:** 🟠
+
+### Q39. 21-day challenge: lose 3-7kg, 100% results? {#q39-21-day-challenge-lose-3-7kg-100-results}
+
+**Short answer:** Rate/amount promises are prohibited by company rules and indefensible legally; water loss ≠ fat loss.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Time-bound body promise.
+
+**Ask them:** “100% of whom, measured how, maintained how long?”
+
+**Red-flag rating:** 🔴
+
+### Q40. Club is community, not sales? {#q40-club-is-community-not-sales}
+
+**Short answer:** Community is real for some; endpoint is daily consumption → HOM → distributorship in club-system decks.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Belonging as funnel.
+
+**Ask them:** “What % of members become distributors, and their typical earnings?”
+
+**Red-flag rating:** 🟠
+
+### Q41. No licence needed for a club? {#q41-no-licence-needed-for-a-club}
+
+**Short answer:** Food business licensing/FSSAI, trade licence, GST thresholds can apply; enforcement varies. Display questions are legitimate.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Licence invisibility.
+
+**Ask them:** “Show FSSAI registration and trade licence on the wall.”
+
+**Red-flag rating:** 🟠
+
+### Q42. Before/after photos prove it works? {#q42-before-after-photos-prove-it-works}
+
+**Short answer:** Atypical results, lighting, timeframe, other interventions hidden; atypical before/after graded indefensible.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Cherry-picked bodies.
+
+**Ask them:** “Average result of all members, including dropouts?”
+
+**Red-flag rating:** 🔴
+
+### Q43. Weigh-in daily keeps you accountable, harmless? {#q43-weigh-in-daily-keeps-you-accountable-harmless}
+
+**Short answer:** For some; for others shame/dependency and health-data collection. Consent and privacy matter.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Surveillance as care.
+
+**Ask them:** “Who stores my weight/photos, for how long, can I delete?”
+
+**Red-flag rating:** 🟡
+
+### Q44. Club income is rent-free profit? {#q44-club-income-is-rent-free-profit}
+
+**Short answer:** Fit-out, rent, product, fees, churn: India club P&L is unverified, demand audited numbers, not stories.
+
+**Proof:** [B/C] India club sample 20+ cities (sample, not prevalence): kg claims 45%, disease 24%, income 29%, disclaimer visible 21%. §14.
+
+**The trap:** Gross takings sold as profit.
+
+**Ask them:** “Show 12-month club P&L including rent and your own product use.”
+
+**Red-flag rating:** 🔴
+
+
+## Products
+
+### Q45. Formula 1 is complete balanced nutrition, replaces meals for everyone? {#q45-formula-1-is-complete-balanced-nutrition-replaces-meals-for-}
+
+**Short answer:** Meal replacement for all/children/indefinite graded indefensible; ~9g protein, fibre ~3-5g vs ~30g/day need; milk supplies ~half prepared protein.
+
+**Proof:** [A/B] Official India Formula 1 page/price research 2026-12-22: ₹2,180/500g, ₹109/serving, 9g protein, ₹302.78 per 25g protein. [Product page](https://www.herbalife.com/en-in/u/products/formula-1-shake-vanilla-500g-1247); §01/§08.
+
+**The trap:** 'Complete' without full panel.
+
+**Ask them:** “Show full nutrition panel mg/serving and who should NOT use it.”
+
+**Red-flag rating:** 🟠
+
+### Q46. Cellular nutrition is unique science? {#q46-cellular-nutrition-is-unique-science}
+
+**Short answer:** Marketing phrase with no FSS legal meaning; graded marketing, not evidence.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Sciency label, no legal definition.
+
+**Ask them:** “Define it in measurable terms; which regulator recognises it?”
+
+**Red-flag rating:** 🟠
+
+### Q47. ₹109 per meal is cheap? {#q47-109-per-meal-is-cheap}
+
+**Short answer:** ₹109 powder + milk, vs dal/soya/egg meals far cheaper per protein; monthly ₹3,270 powder alone.
+
+**Proof:** [B] Dec 2026 cost research, arithmetic shown: soya ₹7.29, toor ₹22.18, eggs ₹26.88, paneer ₹66.14 per 25g protein vs Formula 1 ₹302.78. §08/§32.
+
+**The trap:** Per-meal framing, monthly reality.
+
+**Ask them:** “Compare cost per 25g protein with soya and eggs.”
+
+**Red-flag rating:** 🟠
+
+### Q48. Premium price means premium quality? {#q48-premium-price-means-premium-quality}
+
+**Short answer:** Price includes ~47% distribution compensation illustrative; product cost ~17% of MRP illustrative.
+
+**Proof:** [B] Earn Base decoded from price lists: '50% discount' = 43.8% below MRP; '25%' = 21.9% below MRP; non-discountable component exists. §19/§25.
+
+**The trap:** Price = quality fallacy.
+
+**Ask them:** “What % of MRP is product cost vs commissions?”
+
+**Red-flag rating:** 🟠
+
+### Q49. Sugar-free / healthy sweet shake? {#q49-sugar-free-healthy-sweet-shake}
+
+**Short answer:** Sugar is ingredient #2 in variants researched, plus sucralose INS 955; official sugar grams not published on India page.
+
+**Proof:** [A/B] Official India Formula 1 page/price research 2026-12-22: ₹2,180/500g, ₹109/serving, 9g protein, ₹302.78 per 25g protein. [Product page](https://www.herbalife.com/en-in/u/products/formula-1-shake-vanilla-500g-1247); §01/§08.
+
+**The trap:** Sweetness hidden, grams unpublished.
+
+**Ask them:** “Exact sugar grams per serving on the label?”
+
+**Red-flag rating:** 🔴
+
+### Q50. Afresh is just herbal tea, harmless energy? {#q50-afresh-is-just-herbal-tea-harmless-energy}
+
+**Short answer:** Caffeine stacking Afresh+Liftoff+Herbal Control label maxima 364mg/day > company's own 300mg line; Maharashtra seizure centred Afresh claims.
+
+**Proof:** [B] Maharashtra FDA Nov 2026: ₹96.91cr Herbalife stock seized on suspicion, samples to labs; no lab result/FIR/adjudication located as of 2026-12-22, allegation stage, not a finding. §07/§36.
+
+**The trap:** Stacking + 'energy drink' claim risk.
+
+**Ask them:** “Total caffeine mg/day if I follow your full routine?”
+
+**Red-flag rating:** 🔴
+
+### Q51. Dinoshake makes children taller/smarter/immune? {#q51-dinoshake-makes-children-taller-smarter-immune}
+
+**Short answer:** Official claims restrained; associate brain/height/immunity claims graded indefensible. Sugar #2/dextrose/fructose.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Children targeted, evidence absent.
+
+**Ask them:** “Show paediatric trial and FSSAI-approved claim wording.”
+
+**Red-flag rating:** 🔴
+
+### Q52. Protein powder is necessary for normal health? {#q52-protein-powder-is-necessary-for-normal-health}
+
+**Short answer:** ICMR-NIN 2024 guidance: protein powders unnecessary for normal healthy life; avoid supplements (Guideline 8).
+
+**Proof:** [B] Astbury 2019 meal-replacement meta-analysis: −1.44kg at 1 year vs other diets, effect attenuates year 2; support drives results. §03/§32.
+
+**The trap:** Necessity manufactured.
+
+**Ask them:** “Why override ICMR-NIN for a healthy person eating dal/milk/eggs?”
+
+**Red-flag rating:** 🟠
+
+### Q53. Soy protein is inferior, only our blend works? {#q53-soy-protein-is-inferior-only-our-blend-works}
+
+**Short answer:** Soy DIAAS 0.90-0.99 vs whey 1.09-1.25: soy is genuinely high quality; dal+cereals complement. Fairness: quality real, price gap remains.
+
+**Proof:** [B] Dec 2026 cost research, arithmetic shown: soya ₹7.29, toor ₹22.18, eggs ₹26.88, paneer ₹66.14 per 25g protein vs Formula 1 ₹302.78. §08/§32.
+
+**The trap:** Trashing alternatives, hiding price ratio.
+
+**Ask them:** “Quality-adjusted, why 42× soya price per protein?”
+
+**Red-flag rating:** 🟡
+
+### Q54. 25-50% discount makes it affordable? {#q54-25-50-discount-makes-it-affordable}
+
+**Short answer:** Discount on Earn Base: 50% = 43.8% below MRP; even Supervisor price ₹170/25g protein vs soya ₹7.29.
+
+**Proof:** [B] Earn Base decoded from price lists: '50% discount' = 43.8% below MRP; '25%' = 21.9% below MRP; non-discountable component exists. §19/§25.
+
+**The trap:** Discount theatre.
+
+**Ask them:** “Final price per 25g protein vs market alternatives?”
+
+**Red-flag rating:** 🟠
+
+### Q55. Street/online cheaper stock is same, buy there? {#q55-street-online-cheaper-stock-is-same-buy-there}
+
+**Short answer:** Company warns unauthorised e-commerce, counterfeit/tampered risk, guarantee excluded; listings 33-44% below MRP sampled.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Grey market undermines MRP story.
+
+**Ask them:** “If genuine stock sells 40% below MRP, what is MRP really?”
+
+**Red-flag rating:** 🟠
+
+### Q56. Herbal means safe, no side effects? {#q56-herbal-means-safe-no-side-effects}
+
+**Short answer:** Herbal ≠ safe; caffeine, allergens, liver case series exist. Recalls for allergen/labelling documented.
+
+**Proof:** [B] Medical catalogue: Israel 2007, 12 patients, 1 post-transplant death, rechallenges; causality contested in later analyses; Kerala 2019 fatal case retracted, do not cite. §21.
+
+**The trap:** Naturalistic fallacy.
+
+**Ask them:** “Show warnings/contraindications list in writing.”
+
+**Red-flag rating:** 🔴
+
+### Q57. Doctor-formulated / Nobel laureate backed, so proven? {#q57-doctor-formulated-nobel-laureate-backed-so-proven}
+
+**Short answer:** Advisor endorsements ≠ product efficacy trials; Ignarro royalties documented; endorsement law requires due diligence.
+
+**Proof:** [A/B] Parent filings: India net sales $889.6m = 17.7% of global (2025); net sales are to Members, not end consumers. [SEC filing](https://www.sec.gov/Archives/edgar/data/1180262/000095017025023207/hlf-20241231.htm); §17.
+
+**The trap:** Authority halo.
+
+**Ask them:** “Which RCT on this exact product, independent, vs whole food?”
+
+**Red-flag rating:** 🟠
+
+### Q58. Imported/US quality, therefore best? {#q58-imported-us-quality-therefore-best}
+
+**Short answer:** Parent factories exclude India; origin/soy segregation undisclosed for India; quality tests mixed (lead detected 0.23mg/kg in one blinded test ≠ violation; another ~0).
+
+**Proof:** [A/B] Company: 'Most of our products in the US are formulated with genetically modified ingredients'; India: no GM/non-GM statement found, India GMO neither proved nor disproved. §15.
+
+**The trap:** Origin halo, disclosure gap.
+
+**Ask them:** “Country of manufacture and batch test report for this tub?”
+
+**Red-flag rating:** 🟠
+
+### Q59. You must buy full programme, single product won't work? {#q59-you-must-buy-full-programme-single-product-won-t-work}
+
+**Short answer:** Programme stacking raises cost/caffeine/sugar; evidence is for calorie control + support, not magic stacks.
+
+**Proof:** [B] Astbury 2019 meal-replacement meta-analysis: −1.44kg at 1 year vs other diets, effect attenuates year 2; support drives results. §03/§32.
+
+**The trap:** Bundle upsell.
+
+**Ask them:** “Which component has independent evidence, at what dose?”
+
+**Red-flag rating:** 🟠
+
+### Q60. Results in 10 days or money back? {#q60-results-in-10-days-or-money-back}
+
+**Short answer:** 30-day guarantee/buyback terms exist on paper with conditions; opened products, fees, rent excluded. Get terms before paying.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Guarantee headline, conditions footnote.
+
+**Ask them:** “Exact refund conditions, timeline, who pays return shipping?”
+
+**Red-flag rating:** 🟠
+
+
+## Health
+
+### Q61. It reverses diabetes? {#q61-it-reverses-diabetes}
+
+**Short answer:** Diabetes reversal claim graded indefensible; no official India diabetes claim sourced; Magic Remedies Schedule includes diabetes.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Disease cure promise.
+
+**Ask them:** “FSSAI-approved wording? Show it. Will you put reversal in writing?”
+
+**Red-flag rating:** 🔴
+
+### Q62. Boosts immunity, you won't fall sick? {#q62-boosts-immunity-you-won-t-fall-sick}
+
+**Short answer:** Immunity boost indefensible; 'normal immune function' nutrient wording is the arguable ceiling.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Vague boost, absolute implication.
+
+**Ask them:** “Boost measured how, in which trial?”
+
+**Red-flag rating:** 🔴
+
+### Q63. Detox cleanses liver/toxins? {#q63-detox-cleanses-liver-toxins}
+
+**Short answer:** Detox graded indefensible; no official India detox claim sourced; liver/kidney do detox.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Toxin fear selling.
+
+**Ask them:** “Name the toxin, dose, and measured removal.”
+
+**Red-flag rating:** 🔴
+
+### Q64. Fat-burning tea melts belly fat? {#q64-fat-burning-tea-melts-belly-fat}
+
+**Short answer:** Fat-burning graded indefensible; caffeine ≠ spot fat loss.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Spot-reduction myth.
+
+**Ask them:** “Trial showing belly-fat loss vs placebo, kg and duration?”
+
+**Red-flag rating:** 🔴
+
+### Q65. Cholesterol drops X%? {#q65-cholesterol-drops-x}
+
+**Short answer:** Cholesterol-drop % indefensible; beta-glucan maintenance wording at 3g/day is strongest arguable claim.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Number without trial.
+
+**Ask them:** “Dose in this product vs 3g/day studied dose?”
+
+**Red-flag rating:** 🟠
+
+### Q66. Weight loss is permanent? {#q66-weight-loss-is-permanent}
+
+**Short answer:** Meal replacements: −1.44kg/1yr, attenuates year 2, regain faster post-intervention in research.
+
+**Proof:** [B] Astbury 2019 meal-replacement meta-analysis: −1.44kg at 1 year vs other diets, effect attenuates year 2; support drives results. §03/§32.
+
+**The trap:** Permanent promise, temporary effect.
+
+**Ask them:** “Maintenance data at 2 years for your customers?”
+
+**Red-flag rating:** 🟠
+
+### Q67. Apollo/hospital endorses it? {#q67-apollo-hospital-endorses-it}
+
+**Short answer:** Apollo claim unsourced in research, treat as unverified until document shown.
+
+**Proof:** [B] Astbury 2019 meal-replacement meta-analysis: −1.44kg at 1 year vs other diets, effect attenuates year 2; support drives results. §03/§32.
+
+**The trap:** Borrowed hospital authority.
+
+**Ask them:** “Show endorsement letter/agreement.”
+
+**Red-flag rating:** 🔴
+
+### Q68. Safe in pregnancy, thyroid, PCOS, kidney issues? {#q68-safe-in-pregnancy-thyroid-pcos-kidney-issues}
+
+**Short answer:** No blanket safety; conditions need doctor advice. Kidney-failure claims unsourced both ways, do not plead, do consult.
+
+**Proof:** [B] Medical catalogue: Israel 2007, 12 patients, 1 post-transplant death, rechallenges; causality contested in later analyses; Kerala 2019 fatal case retracted, do not cite. §21.
+
+**The trap:** Vulnerable-group reassurance.
+
+**Ask them:** “Written contraindications and doctor-consultation advice?”
+
+**Red-flag rating:** 🔴
+
+### Q69. Liver damage stories are fake propaganda? {#q69-liver-damage-stories-are-fake-propaganda}
+
+**Short answer:** Peer-reviewed case series exist (Israel, Switzerland, Spain); causality contested, not invented. Precision both ways.
+
+**Proof:** [B] Medical catalogue: Israel 2007, 12 patients, 1 post-transplant death, rechallenges; causality contested in later analyses; Kerala 2019 fatal case retracted, do not cite. §21.
+
+**The trap:** Dismissing documented cases.
+
+**Ask them:** “Have you read Israel 2007 rechallenge cases?”
+
+**Red-flag rating:** 🟠
+
+### Q70. It killed many people in India? {#q70-it-killed-many-people-in-india}
+
+**Short answer:** Not proved as stated. No Indian regulator/court causation finding located; Kerala fatal case retracted; AIYF death link unconfirmed. Do not claim.
+
+**Proof:** [B] Medical catalogue: Israel 2007, 12 patients, 1 post-transplant death, rechallenges; causality contested in later analyses; Kerala 2019 fatal case retracted, do not cite. §21.
+
+**The trap:** Exaggeration that destroys credibility.
+
+**Ask them:** “Which Indian court/regulator finding? (There is none located.)”
+
+**Red-flag rating:** 🟠
+
+### Q71. More protein always better, muscles guaranteed? {#q71-more-protein-always-better-muscles-guaranteed}
+
+**Short answer:** 9g/serving leucine ~0.6-0.7g vs 2-3g MPS threshold; total diet/training decide. Muscle maintenance wording arguable, guarantee not.
+
+**Proof:** [B] Dec 2026 cost research, arithmetic shown: soya ₹7.29, toor ₹22.18, eggs ₹26.88, paneer ₹66.14 per 25g protein vs Formula 1 ₹302.78. §08/§32.
+
+**The trap:** Dose hidden.
+
+**Ask them:** “Leucine grams per serving on label?”
+
+**Red-flag rating:** 🟠
+
+### Q72. Meal replacement beats home food scientifically? {#q72-meal-replacement-beats-home-food-scientifically}
+
+**Short answer:** No large independent Formula 1 vs Indian whole-food RCT found; support drives effect.
+
+**Proof:** [B] Astbury 2019 meal-replacement meta-analysis: −1.44kg at 1 year vs other diets, effect attenuates year 2; support drives results. §03/§32.
+
+**The trap:** Trial transfer trick (DiRECT ≠ shake).
+
+**Ask them:** “Head-to-head trial vs dal/roti/sabzi counselling?”
+
+**Red-flag rating:** 🟠
+
+### Q73. Glow/skin/anti-ageing guaranteed? {#q73-glow-skin-anti-ageing-guaranteed}
+
+**Short answer:** Glow graded marketing; guarantee indefensible.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Cosmetic promise.
+
+**Ask them:** “Measured endpoint, trial, timeframe?”
+
+**Red-flag rating:** 🟠
+
+### Q74. Stop medicines, nutrition will cure? {#q74-stop-medicines-nutrition-will-cure}
+
+**Short answer:** Dangerous. Never stop prescribed medicine on associate advice; report such advice.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Medical advice without licence.
+
+**Ask them:** “Are you advising stopping medicine? Put it in writing. (Then report.)”
+
+**Red-flag rating:** 🔴
+
+
+## GMO
+
+### Q75. Products are non-GMO, natural, right? {#q75-products-are-non-gmo-natural-right}
+
+**Short answer:** India: no GM/non-GM statement found; distributor non-GMO claims unverified [C]. Silence ≠ non-GM.
+
+**Proof:** [A/B] Company: 'Most of our products in the US are formulated with genetically modified ingredients'; India: no GM/non-GM statement found, India GMO neither proved nor disproved. §15.
+
+**The trap:** Silence sold as purity.
+
+**Ask them:** “Company India non-GMO certificate / IP segregation proof?”
+
+**Red-flag rating:** 🟠
+
+### Q76. All Herbalife is GMO, proved? {#q76-all-herbalife-is-gmo-proved}
+
+**Short answer:** US proved by company ('most US products formulated with GM ingredients'); India not proved either way. Claim only what's proved.
+
+**Proof:** [A/B] Company: 'Most of our products in the US are formulated with genetically modified ingredients'; India: no GM/non-GM statement found, India GMO neither proved nor disproved. §15.
+
+**The trap:** Overclaim that invites defamation.
+
+**Ask them:** “Which India SKU PCR test? (None found, demand disclosure.)”
+
+**Red-flag rating:** 🟠
+
+### Q77. Soy is Indian, so non-GM automatically? {#q77-soy-is-indian-so-non-gm-automatically}
+
+**Short answer:** Indian soy is non-GM [B], but Herbalife India soy origin/supplier undisclosed; import possibility unresolved.
+
+**Proof:** [A/B] Company: 'Most of our products in the US are formulated with genetically modified ingredients'; India: no GM/non-GM statement found, India GMO neither proved nor disproved. §15.
+
+**The trap:** Origin assumption.
+
+**Ask them:** “Soy origin country and supplier for India SKUs?”
+
+**Red-flag rating:** 🟠
+
+### Q78. GMO labelling law protects us in India? {#q78-gmo-labelling-law-protects-us-in-india}
+
+**Short answer:** FSS GM labelling draft 2022 never finalised; Legal Metrology position disputed. Gap is real.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Assuming law that doesn't exist yet.
+
+**Ask them:** “Which final regulation mandates GM label today?”
+
+**Red-flag rating:** 🟡
+
+### Q79. Bioengineered label in US means dangerous? {#q79-bioengineered-label-in-us-means-dangerous}
+
+**Short answer:** US regular Formula 1 'Contains bioengineered food ingredients' is disclosure, not a safety verdict. Fairness matters.
+
+**Proof:** [A/B] Company: 'Most of our products in the US are formulated with genetically modified ingredients'; India: no GM/non-GM statement found, India GMO neither proved nor disproved. §15.
+
+**The trap:** Label = danger fallacy.
+
+**Ask them:** “Distinguish disclosure from toxicity evidence.”
+
+**Red-flag rating:** 🟡
+
+### Q80. Test it yourself, negative means non-GM? {#q80-test-it-yourself-negative-means-non-gm}
+
+**Short answer:** PCR positive proves presence; negative cannot prove non-GM (sampling/processing). Chain-of-custody protocol exists in §15.
+
+**Proof:** [A/B] Company: 'Most of our products in the US are formulated with genetically modified ingredients'; India: no GM/non-GM statement found, India GMO neither proved nor disproved. §15.
+
+**The trap:** False-negative certainty.
+
+**Ask them:** “Lab, method, detection limit, batch sampling plan?”
+
+**Red-flag rating:** 🟡
+
+### Q81. Japan soy 'not segregated' proves India same? {#q81-japan-soy-not-segregated-proves-india-same}
+
+**Short answer:** Japan statement proves Japan supply practice, not India. Use as disclosure demand, not India proof.
+
+**Proof:** [A/B] Company: 'Most of our products in the US are formulated with genetically modified ingredients'; India: no GM/non-GM statement found, India GMO neither proved nor disproved. §15.
+
+**The trap:** Cross-country transfer.
+
+**Ask them:** “India-specific segregation statement from company?”
+
+**Red-flag rating:** 🟠
+
+### Q82. Why won't company just say non-GM if it is? {#q82-why-won-t-company-just-say-non-gm-if-it-is}
+
+**Short answer:** Good question for RTI/government: origin/IP certificates are disclosure demand D-list items.
+
+**Proof:** [A/B] Company: 'Most of our products in the US are formulated with genetically modified ingredients'; India: no GM/non-GM statement found, India GMO neither proved nor disproved. §15.
+
+**The trap:**, (legitimate question)
+
+**Ask them:** “Ask company/regulator in writing; keep reply.”
+
+**Red-flag rating:** 🟡
+
+
+## Safety
+
+### Q83. No recalls ever, perfect safety record? {#q83-no-recalls-ever-perfect-safety-record}
+
+**Short answer:** Recalls documented: FDA 2013 Class I milk allergen, 2022 egg, Ireland 2022, Canada 2019, allergen/labelling.
+
+**Proof:** [B] Medical catalogue: Israel 2007, 12 patients, 1 post-transplant death, rechallenges; causality contested in later analyses; Kerala 2019 fatal case retracted, do not cite. §21.
+
+**The trap:** Perfect-record myth.
+
+**Ask them:** “Recall history list from company?”
+
+**Red-flag rating:** 🟠
+
+### Q84. Lead in product proves poisoning? {#q84-lead-in-product-proves-poisoning}
+
+**Short answer:** CPP1 blinded 2024: lead 0.23mg/kg detected ≠ violation; Unbox ~0. Both reported; neither proves poisoning.
+
+**Proof:** [B] Medical catalogue: Israel 2007, 12 patients, 1 post-transplant death, rechallenges; causality contested in later analyses; Kerala 2019 fatal case retracted, do not cite. §21.
+
+**The trap:** Detection ≠ violation ≠ harm.
+
+**Ask them:** “Limit value, batch, lab accreditation?”
+
+**Red-flag rating:** 🟡
+
+### Q85. Maharashtra seizure proves products are banned/poison? {#q85-maharashtra-seizure-proves-products-are-banned-poison}
+
+**Short answer:** Seizure on suspicion, labs pending, no finding/ban located. Allegation stage only.
+
+**Proof:** [B] Maharashtra FDA Nov 2026: ₹96.91cr Herbalife stock seized on suspicion, samples to labs; no lab result/FIR/adjudication located as of 2026-12-22, allegation stage, not a finding. §07/§36.
+
+**The trap:** Seizure inflated to verdict.
+
+**Ask them:** “Lab report / adjudication order number?”
+
+**Red-flag rating:** 🟠
+
+### Q86. FSSAI approved, so claims are approved? {#q86-fssai-approved-so-claims-are-approved}
+
+**Short answer:** Licence/registration ≠ claim approval. ASCI 2018 held Formula 1 Mango claims not substantiated.
+
+**Proof:** [B] Maharashtra FDA Nov 2026: ₹96.91cr Herbalife stock seized on suspicion, samples to labs; no lab result/FIR/adjudication located as of 2026-12-22, allegation stage, not a finding. §07/§36.
+
+**The trap:** Licence halo.
+
+**Ask them:** “Claim-specific approval/substantiation document?”
+
+**Red-flag rating:** 🟠
+
+### Q87. Caffeine is natural, unlimited safe? {#q87-caffeine-is-natural-unlimited-safe}
+
+**Short answer:** Stacking to 364mg/day exceeds company's own 300mg line; pregnancy/BP/anxiety caution.
+
+**Proof:** [A/B] Official India Formula 1 page/price research 2026-12-22: ₹2,180/500g, ₹109/serving, 9g protein, ₹302.78 per 25g protein. [Product page](https://www.herbalife.com/en-in/u/products/formula-1-shake-vanilla-500g-1247); §01/§08.
+
+**The trap:** Natural caffeine fallacy.
+
+**Ask them:** “Total daily caffeine in your routine, mg?”
+
+**Red-flag rating:** 🔴
+
+### Q88. Children can take adult products, half dose? {#q88-children-can-take-adult-products-half-dose}
+
+**Short answer:** Age-labelled products exist; adult stacking for children is unsafe advice. Paediatrician first.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Dose improvisation.
+
+**Ask them:** “Age label and paediatric guidance in writing?”
+
+**Red-flag rating:** 🔴
+
+### Q89. Allergy? It's just nutrition, ignore? {#q89-allergy-it-s-just-nutrition-ignore}
+
+**Short answer:** Milk/soy allergens real; recall history allergen-based. Label warnings matter.
+
+**Proof:** [B] Medical catalogue: Israel 2007, 12 patients, 1 post-transplant death, rechallenges; causality contested in later analyses; Kerala 2019 fatal case retracted, do not cite. §21.
+
+**The trap:** Allergen dismissal.
+
+**Ask them:** “Allergen declaration for this SKU?”
+
+**Red-flag rating:** 🟠
+
+### Q90. Expired stock discounted is fine? {#q90-expired-stock-discounted-is-fine}
+
+**Short answer:** Maharashtra 2015 stop-sale over expired approvals; expiry discipline is law, not suggestion.
+
+**Proof:** [B] Maharashtra FDA Nov 2026: ₹96.91cr Herbalife stock seized on suspicion, samples to labs; no lab result/FIR/adjudication located as of 2026-12-22, allegation stage, not a finding. §07/§36.
+
+**The trap:** Expiry minimisation.
+
+**Ask them:** “Expiry date, batch, invoice with GST?”
+
+**Red-flag rating:** 🟠
+
+### Q91. Adverse effect? Must be your body detoxing? {#q91-adverse-effect-must-be-your-body-detoxing}
+
+**Short answer:** Dismissing symptoms as detox delays care. Stop, seek medical help, report to FSSAI/company, preserve product/batch.
+
+**Proof:** [A/B] Legal-assistance research: NCH 1915, CCPA, FSSAI Connect 1800-112-100, e-Jagriti nil fee ≤₹5L, free legal aid 15100. §33/§38.
+
+**The trap:** Symptom gaslighting.
+
+**Ask them:** “Will you record my adverse report and give complaint number?”
+
+**Red-flag rating:** 🔴
+
+### Q92. No warning on label means no risk? {#q92-no-warning-on-label-means-no-risk}
+
+**Short answer:** No liver warning located on India Formula 1 page; physical label verification still needed. Absence of warning ≠ absence of risk.
+
+**Proof:** [B] Medical catalogue: Israel 2007, 12 patients, 1 post-transplant death, rechallenges; causality contested in later analyses; Kerala 2019 fatal case retracted, do not cite. §21.
+
+**The trap:** Warning-gap exploited.
+
+**Ask them:** “Show physical label warnings panel, photograph it.”
+
+**Red-flag rating:** 🟠
+
+
+## Law
+
+### Q93. MLM is fully legal in India, government approved? {#q93-mlm-is-fully-legal-in-india-government-approved}
+
+**Short answer:** Direct selling is regulated, not 'approved' per company. No Herbalife-specific Indian MLM enforcement located ≠ legality certificate.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Regulated confused with endorsed.
+
+**Ask them:** “Government approval letter for this compensation plan?”
+
+**Red-flag rating:** 🟠
+
+### Q94. It's a pyramid scheme, court declared it? {#q94-it-s-a-pyramid-scheme-court-declared-it}
+
+**Short answer:** No in-force pyramid declaration located (Belgium 2011 reversed 2013; FTC no declaration). Claim structure/evidence, not false verdict.
+
+**Proof:** [A] FTC 2016: $200m redress + restructuring, neither admit nor deny, no pyramid declaration, US-only. [FTC](https://www.ftc.gov/news-events/news/press-releases/2016/07/herbalife-will-restructure-its-multi-level-marketing-operations-pay-200-million-consumer-redress); §12/§27.
+
+**The trap:** False legal verdict.
+
+**Ask them:** “Which court, case number, current status?”
+
+**Red-flag rating:** 🟠
+
+### Q95. Direct Selling Rules give cooling-off + buyback rights? {#q95-direct-selling-rules-give-cooling-off-buyback-rights}
+
+**Short answer:** Final 2021 Rules dropped draft cooling-off/buyback/earnings protections. Company policy may offer buyback, contract, not statute.
+
+**Proof:** [A] Direct Selling Rules final G.S.R. 889(E), 28 Dec 2021: NO minimum cooling-off, NO buy-back mandate, NO earnings-disclosure rule, draft protections were dropped. §12/§13.
+
+**The trap:** Draft law pleaded as final.
+
+**Ask them:** “Show final gazette clause. (It isn't there.)”
+
+**Red-flag rating:** 🟠
+
+### Q96. Money Circulation Act bans this automatically? {#q96-money-circulation-act-bans-this-automatically}
+
+**Short answer:** PCMCS 1978 application is fact-specific; Kerala HC 2024 quashed four Amway PCMCS cases. Counsel must plead elements.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Statute name-dropping.
+
+**Ask them:** “Which element, which transaction, which respondent?”
+
+**Red-flag rating:** 🟡
+
+### Q97. Disease claims are allowed for supplements? {#q97-disease-claims-are-allowed-for-supplements}
+
+**Short answer:** FSS s.22 fork + Claims Regs restrict disease claims for foods; Magic Remedies Schedule covers obesity/diabetes/BP/heart.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Supplement loophole myth.
+
+**Ask them:** “FSSAI category of this SKU and approved claim list?”
+
+**Red-flag rating:** 🔴
+
+### Q98. ASCI banned the ad, so illegal? {#q98-asci-banned-the-ad-so-illegal}
+
+**Short answer:** ASCI is voluntary; its 2018 finding is substantiation failure, CCPA is the statutory route.
+
+**Proof:** [B] Maharashtra FDA Nov 2026: ₹96.91cr Herbalife stock seized on suspicion, samples to labs; no lab result/FIR/adjudication located as of 2026-12-22, allegation stage, not a finding. §07/§36.
+
+**The trap:** Voluntary body inflated.
+
+**Ask them:** “CCPA order? If none, file there.”
+
+**Red-flag rating:** 🟡
+
+### Q99. No bill/cash only is fine, trust me? {#q99-no-bill-cash-only-is-fine-trust-me}
+
+**Short answer:** No-bill = no proof, GST/consumer rights weakened. Always bill + UPI trail.
+
+**Proof:** [A/B] Legal-assistance research: NCH 1915, CCPA, FSSAI Connect 1800-112-100, e-Jagriti nil fee ≤₹5L, free legal aid 15100. §33/§38.
+
+**The trap:** Evidence destruction by design.
+
+**Ask them:** “GST invoice with batch/expiry, yes or no?”
+
+**Red-flag rating:** 🔴
+
+### Q100. MRP is just suggestion, charge more? {#q100-mrp-is-just-suggestion-charge-more}
+
+**Short answer:** Legal Metrology: cannot charge above MRP; declarations mandatory. Discount below MRP is allowed.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** MRP law ignorance.
+
+**Ask them:** “Why price above printed MRP?”
+
+**Red-flag rating:** 🟠
+
+### Q101. Celebrity/athlete uses it, claim is legal? {#q101-celebrity-athlete-uses-it-claim-is-legal}
+
+**Short answer:** Endorsement guidelines require due diligence; celebrity ≠ substantiation. Kohli current status unverified in research.
+
+**Proof:** [A/B] Parent filings: India net sales $889.6m = 17.7% of global (2025); net sales are to Members, not end consumers. [SEC filing](https://www.sec.gov/Archives/edgar/data/1180262/000095017025023207/hlf-20241231.htm); §17.
+
+**The trap:** Endorsement halo.
+
+**Ask them:** “Endorser due-diligence disclosure?”
+
+**Red-flag rating:** 🟠
+
+### Q102. WhatsApp forwards are private, law doesn't apply? {#q102-whatsapp-forwards-are-private-law-doesn-t-apply}
+
+**Short answer:** Consumer Protection/unfair trade practice law applies to misleading claims in any medium; screenshots are evidence (BSA s.63).
+
+**Proof:** [A/B] Legal-assistance research: NCH 1915, CCPA, FSSAI Connect 1800-112-100, e-Jagriti nil fee ≤₹5L, free legal aid 15100. §33/§38.
+
+**The trap:** Private-medium immunity myth.
+
+**Ask them:** “Will you repeat that claim on company letterhead?”
+
+**Red-flag rating:** 🟠
+
+### Q103. Associate is independent, company not responsible? {#q103-associate-is-independent-company-not-responsible}
+
+**Short answer:** Company rules prohibit claims; enforcement numbers undisclosed. Responsibility is fact/law question for CCPA/court, not slogan.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Rogue-distributor shield.
+
+**Ask them:** “How many India associates terminated for claims last year?”
+
+**Red-flag rating:** 🟠
+
+### Q104. Complaint costs lakhs, useless? {#q104-complaint-costs-lakhs-useless}
+
+**Short answer:** NCH/CCPA/FSSAI free; Consumer Commission nil fee ≤₹5L, district ≤₹50L, 2-year limit; legal aid 15100.
+
+**Proof:** [A/B] Legal-assistance research: NCH 1915, CCPA, FSSAI Connect 1800-112-100, e-Jagriti nil fee ≤₹5L, free legal aid 15100. §33/§38.
+
+**The trap:** Cost fear deterring complaints.
+
+**Ask them:** “Which free route fits my case? (See §33/§38.)”
+
+**Red-flag rating:** 🟢
+
+### Q105. Police won't take MLM complaint? {#q105-police-won-t-take-mlm-complaint}
+
+**Short answer:** Zero FIR BNSS s.173 for cognizable offences; victim+loss+documents needed. Acknowledgement ≠ FIR, insist on copy.
+
+**Proof:** [A/B] Legal-assistance research: NCH 1915, CCPA, FSSAI Connect 1800-112-100, e-Jagriti nil fee ≤₹5L, free legal aid 15100. §33/§38.
+
+**The trap:** Helplessness script.
+
+**Ask them:** “FIR number and copy, or written refusal?”
+
+**Red-flag rating:** 🟡
+
+### Q106. Defamation risk if I speak? {#q106-defamation-risk-if-i-speak}
+
+**Short answer:** Truth + documents + graded language protects; false overclaim risks BNS 356. Say proved/documented/alleged precisely.
+
+**Proof:** [A/B] Legal-assistance research: NCH 1915, CCPA, FSSAI Connect 1800-112-100, e-Jagriti nil fee ≤₹5L, free legal aid 15100. §33/§38.
+
+**The trap:** Silence through fear.
+
+**Ask them:** “Can I show source for every sentence I publish?”
+
+**Red-flag rating:** 🟡
+
+
+## Company
+
+### Q107. Company is huge/global, so opportunity is safe? {#q107-company-is-huge-global-so-opportunity-is-safe}
+
+**Short answer:** Scale ≠ distributor profit. India sales $889.6m while typical associate ₹0, both true.
+
+**Proof:** [A/B] Parent filings: India net sales $889.6m = 17.7% of global (2025); net sales are to Members, not end consumers. [SEC filing](https://www.sec.gov/Archives/edgar/data/1180262/000095017025023207/hlf-20241231.htm); §17.
+
+**The trap:** Size = safety fallacy.
+
+**Ask them:** “Company profit per associate vs median commission?”
+
+**Red-flag rating:** 🟠
+
+### Q108. NYSE listed, audited, so claims are true? {#q108-nyse-listed-audited-so-claims-are-true}
+
+**Short answer:** Listing audits financials, not club claims. SEC/FCPA settlements also happened ($123m combined, China admissions).
+
+**Proof:** [A/B] Parent filings: India net sales $889.6m = 17.7% of global (2025); net sales are to Members, not end consumers. [SEC filing](https://www.sec.gov/Archives/edgar/data/1180262/000095017025023207/hlf-20241231.htm); §17.
+
+**The trap:** Listing halo.
+
+**Ask them:** “Which filing audits income claims in Indian clubs?”
+
+**Red-flag rating:** 🟠
+
+### Q109. FTC case proves it's a scam / proves it's clean? {#q109-ftc-case-proves-it-s-a-scam-proves-it-s-clean}
+
+**Short answer:** Neither. $200m + restructuring, no admission, no pyramid declaration, US-only. Both spins are lies.
+
+**Proof:** [A] FTC 2016: $200m redress + restructuring, neither admit nor deny, no pyramid declaration, US-only. [FTC](https://www.ftc.gov/news-events/news/press-releases/2016/07/herbalife-will-restructure-its-multi-level-marketing-operations-pay-200-million-consumer-redress); §12/§27.
+
+**The trap:** Verdict invention, both directions.
+
+**Ask them:** “Read FTC order: what exactly was ordered?”
+
+**Red-flag rating:** 🟠
+
+### Q110. Charity/Casa proves good company, join? {#q110-charity-casa-proves-good-company-join}
+
+**Short answer:** Casa Herbalife giving documented; charity ≠ earnings/product proof. Counterweight kept fairly in dossier.
+
+**Proof:** [A/B] Parent filings: India net sales $889.6m = 17.7% of global (2025); net sales are to Members, not end consumers. [SEC filing](https://www.sec.gov/Archives/edgar/data/1180262/000095017025023207/hlf-20241231.htm); §17.
+
+**The trap:** Halo transfer.
+
+**Ask them:** “Charity amount vs India profit and associate losses?”
+
+**Red-flag rating:** 🟡
+
+### Q111. 965 jobs vs 5 lakh associates, employment creator? {#q111-965-jobs-vs-5-lakh-associates-employment-creator}
+
+**Short answer:** ~965 EPFO employees [B]; 563 associates per formal job; associates are not employees.
+
+**Proof:** [A/B] HCES 2023-24: rural MPCE ₹4,122, urban ₹6,996; one shake/day powder ₹3,270/month = 79.3% of rural per-capita consumption. §37.
+
+**The trap:** Associate counted as job.
+
+**Ask them:** “How many with salary, PF, appointment letter?”
+
+**Red-flag rating:** 🟠
+
+### Q112. Tax paid huge, government supports it? {#q112-tax-paid-huge-government-supports-it}
+
+**Short answer:** GST cut 18%→5% Sep 2025 while MRP held: who captured ~₹229/tub is a Finance question. Tax ≠ endorsement.
+
+**Proof:** [A/B] HCES 2023-24: rural MPCE ₹4,122, urban ₹6,996; one shake/day powder ₹3,270/month = 79.3% of rural per-capita consumption. §37.
+
+**The trap:** Tax = approval fallacy.
+
+**Ask them:** “Price reduction passed to consumers after GST cut?”
+
+**Red-flag rating:** 🟠
+
+### Q113. India growth proves products work? {#q113-india-growth-proves-products-work}
+
+**Short answer:** Growth proves sales/recruitment, not efficacy or distributor profit. India +5.3% latest, slowing from +48.7%.
+
+**Proof:** [A/B] Parent filings: India net sales $889.6m = 17.7% of global (2025); net sales are to Members, not end consumers. [SEC filing](https://www.sec.gov/Archives/edgar/data/1180262/000095017025023207/hlf-20241231.htm); §17.
+
+**The trap:** Growth = proof fallacy.
+
+**Ask them:** “Retail customer repeat rate vs new recruit orders?”
+
+**Red-flag rating:** 🟠
+
+### Q114. Only negative people / competitors criticise? {#q114-only-negative-people-competitors-criticise}
+
+**Short answer:** FTC, SEC, DOJ, ASCI, peer-reviewed journals, company disclosure itself, sources, not jealousy.
+
+**Proof:** [A] FTC 2016: $200m redress + restructuring, neither admit nor deny, no pyramid declaration, US-only. [FTC](https://www.ftc.gov/news-events/news/press-releases/2016/07/herbalife-will-restructure-its-multi-level-marketing-operations-pay-200-million-consumer-redress); §12/§27.
+
+**The trap:** Ad hominem shield.
+
+**Ask them:** “Answer the disclosure numbers, not the critic.”
+
+**Red-flag rating:** 🟠
+
+### Q115. Founder story guarantees ethics today? {#q115-founder-story-guarantees-ethics-today}
+
+**Short answer:** Founder myth is deck template; current governance judged on filings, settlements, disclosure.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Founder halo.
+
+**Ask them:** “Current compliance officer and grievance disposal data?”
+
+**Red-flag rating:** 🟡
+
+### Q116. If it were bad, government would have banned it? {#q116-if-it-were-bad-government-would-have-banned-it}
+
+**Short answer:** Absence of ban ≠ approval; Maharashtra seizure, ASCI, FTC restructuring show regulators act slowly/partially.
+
+**Proof:** [B] Maharashtra FDA Nov 2026: ₹96.91cr Herbalife stock seized on suspicion, samples to labs; no lab result/FIR/adjudication located as of 2026-12-22, allegation stage, not a finding. §07/§36.
+
+**The trap:** Regulatory-lag fallacy.
+
+**Ask them:** “Which regulator examined India retail split and cleared it?”
+
+**Red-flag rating:** 🟠
+
+
+## Decks
+
+### Q117. Deck shows 25-50% retail, 5% royalty, bonuses, total 73%? {#q117-deck-shows-25-50-retail-5-royalty-bonuses-total-73}
+
+**Short answer:** Percentages on different bases/gates; Earn Base, expenses, typical earnings omitted in associate decks.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Percentage stacking.
+
+**Ask them:** “One worked example net of all expenses at typical volume?”
+
+**Red-flag rating:** 🔴
+
+### Q118. Women's deck: right place right time, women succeeding? {#q118-women-s-deck-right-place-right-time-women-succeeding}
+
+**Short answer:** 2014 associate deck, data to 2011, no prices, income ladder, misspelled disclaimer. Targeting architecture, not current proof.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Dated deck, current pitch.
+
+**Ask them:** “Deck date, uploader, company approval proof?”
+
+**Red-flag rating:** 🟠
+
+### Q119. Ackman deck proves fraud / proves vindication? {#q119-ackman-deck-proves-fraud-proves-vindication}
+
+**Short answer:** Student summary with errors; FTC vindicated consumer-protection core, no pyramid declaration; Ackman exited 2018 at loss.
+
+**Proof:** [A] FTC 2016: $200m redress + restructuring, neither admit nor deny, no pyramid declaration, US-only. [FTC](https://www.ftc.gov/news-events/news/press-releases/2016/07/herbalife-will-restructure-its-multi-level-marketing-operations-pay-200-million-consumer-redress); §12/§27.
+
+**The trap:** Deck as primary source.
+
+**Ask them:** “Cite Pershing/FTC primaries, not SlideShare summary.”
+
+**Red-flag rating:** 🟡
+
+### Q120. Slides show doctors/scientists, so science settled? {#q120-slides-show-doctors-scientists-so-science-settled}
+
+**Short answer:** Advisor photos ≠ RCTs. Ignarro royalties $1-2.1m/yr 2006-08 in SEC filings.
+
+**Proof:** [A/B] Parent filings: India net sales $889.6m = 17.7% of global (2025); net sales are to Members, not end consumers. [SEC filing](https://www.sec.gov/Archives/edgar/data/1180262/000095017025023207/hlf-20241231.htm); §17.
+
+**The trap:** White-coat imagery.
+
+**Ask them:** “Trial citation on the slide itself?”
+
+**Red-flag rating:** 🟠
+
+### Q121. Obesity epidemic slides mean product is solution? {#q121-obesity-epidemic-slides-mean-product-is-solution}
+
+**Short answer:** Problem size ≠ product efficacy. India diabetes 101m [B] makes honest solutions matter more, not less.
+
+**Proof:** [B] Astbury 2019 meal-replacement meta-analysis: −1.44kg at 1 year vs other diets, effect attenuates year 2; support drives results. §03/§32.
+
+**The trap:** Fear → product leap.
+
+**Ask them:** “Efficacy vs counselling/whole food at what cost?”
+
+**Red-flag rating:** 🟠
+
+### Q122. Testimonial slides: ordinary people extraordinary income? {#q122-testimonial-slides-ordinary-people-extraordinary-income}
+
+**Short answer:** Official training flyer itself disclaims not typical/not average. Testimony without denominator misleads.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Testimonial denominator hiding.
+
+**Ask them:** “How many ordinary people earned ₹0 in same period?”
+
+**Red-flag rating:** 🔴
+
+### Q123. Disclaimer at end protects the pitch? {#q123-disclaimer-at-end-protects-the-pitch}
+
+**Short answer:** Tiny/misspelled disclaimer after income ladder doesn't cure misleading impression; claims law looks at overall impression.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Disclaimer washing.
+
+**Ask them:** “Read disclaimer aloud before the income slide, still convincing?”
+
+**Red-flag rating:** 🟠
+
+### Q124. New 2026 deck: work once earn forever, updated truth? {#q124-new-2026-deck-work-once-earn-forever-updated-truth}
+
+**Short answer:** 2026 associate deck repeats passive claim absent typicality, despite FTC-era bans in US. Jurisdiction matters.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Recycled claim, new date.
+
+**Ask them:** “Typical earnings figure on which slide?”
+
+**Red-flag rating:** 🔴
+
+### Q125. Training scripts are just motivation? {#q125-training-scripts-are-just-motivation}
+
+**Short answer:** Scripts include objection deflection, story packaging, names lists, documented persuasion system.
+
+**Proof:** [B/C] 30 decks + 15 variants catalogued 2010-2026; typical-earnings figures in none of the catalogued associate decks. §22.
+
+**The trap:** Motivation framing for scripts.
+
+**Ask them:** “Show script page for handling earnings-disclosure question.”
+
+**Red-flag rating:** 🟠
+
+### Q126. Club 100 / secret trainings prove elite success? {#q126-club-100-secret-trainings-prove-elite-success}
+
+**Short answer:** Club 100 secrecy allegations [C] with denial; India equivalent not found. Secrecy ≠ proof.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Secret-knowledge lure.
+
+**Ask them:** “What is taught, cost, and typical outcome of attendees?”
+
+**Red-flag rating:** 🟠
+
+
+## Women & Children
+
+### Q127. Perfect for housewives, dignity + income? {#q127-perfect-for-housewives-dignity-income}
+
+**Short answer:** Women targeted since 2014 decks to current flyers; typical earnings ₹0 applies to women too. India gender split undisclosed, demand it.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Empowerment wrapping
+
+**Ask them:** “Earnings by gender in India disclosure?”
+
+**Red-flag rating:** 🔴
+
+### Q128. Students: pocket money without affecting studies? {#q128-students-pocket-money-without-affecting-studies}
+
+**Short answer:** Student targeting documented; inventory/time pressure and debt risk are real; 18+ rules for challenges/clubs.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Low-risk framing for no-income group
+
+**Ask them:** “Total spend if I earn zero for 6 months?”
+
+**Red-flag rating:** 🔴
+
+### Q129. Children's nutrition drink, school-approved? {#q129-children-s-nutrition-drink-school-approved}
+
+**Short answer:** School marketing not established, do not plead; CCPA children guidelines restrict misleading ads; sugar content matters.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** School halo / child claim
+
+**Ask them:** “School approval document? Sugar grams?”
+
+**Red-flag rating:** 🟠
+
+### Q130. Mother's testimonial proves child benefit? {#q130-mother-s-testimonial-proves-child-benefit}
+
+**Short answer:** Testimonial ≠ paediatric evidence; brain/height claims indefensible.
+
+**Proof:** [B] Claims-legality research: 28 variants graded 13 indefensible / 10 arguable / 5 marketing under Indian food-claims law (assessment, not court finding). §02b.
+
+**The trap:** Motherhood authority transfer
+
+**Ask them:** “Paediatric RCT citation?”
+
+**Red-flag rating:** 🔴
+
+### Q131. Women earn more here than jobs? {#q131-women-earn-more-here-than-jobs}
+
+**Short answer:** No India gender earnings data disclosed; PLFS context shows women's work constraints, promise exploits gap.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Comparison without data
+
+**Ask them:** “Median woman associate commission, company data?”
+
+**Red-flag rating:** 🔴
+
+### Q132. Safe space, sisterhood, no pressure? {#q132-safe-space-sisterhood-no-pressure}
+
+**Short answer:** Belonging can be genuine and still funnel to orders/recruitment; exit lock-in documented as tactic.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Community shield
+
+**Ask them:** “Can I stay in community if I stop buying/recruiting?”
+
+**Red-flag rating:** 🟠
+
+### Q133. Pregnant/postpartum weight loss shake? {#q133-pregnant-postpartum-weight-loss-shake}
+
+**Short answer:** Medical supervision essential; blanket club advice dangerous. POSHAN norm buys 18-20g protein for pregnant woman at ~₹9.5/day vs shake ₹109.
+
+**Proof:** [A/B] HCES 2023-24: rural MPCE ₹4,122, urban ₹6,996; one shake/day powder ₹3,270/month = 79.3% of rural per-capita consumption. §37.
+
+**The trap:** Vulnerable-stage selling
+
+**Ask them:** “Obstetrician approval in writing for me?”
+
+**Red-flag rating:** 🔴
+
+### Q134. Free legal aid for women victims? {#q134-free-legal-aid-for-women-victims}
+
+**Short answer:** Yes: NALSA/DLSA, all women eligible s.12, helpline 15100. Consumer routes free/low fee.
+
+**Proof:** [A/B] Legal-assistance research: NCH 1915, CCPA, FSSAI Connect 1800-112-100, e-Jagriti nil fee ≤₹5L, free legal aid 15100. §33/§38.
+
+**The trap:**, (real help)
+
+**Ask them:** “Nearest DLSA and documents needed? (See §38.)”
+
+**Red-flag rating:** 🟢
+
+
+## Money Maths
+
+### Q135. ₹100 product: where does money go? {#q135-100-product-where-does-money-go}
+
+**Short answer:** Tiers pay distributor ₹78.11/69.35/63.22/56.22 illustrative; max-chain distributor pool ₹63.92, company ₹36.08 before costs.
+
+**Proof:** [B] Earn Base decoded from price lists: '50% discount' = 43.8% below MRP; '25%' = 21.9% below MRP; non-discountable component exists. §19/§25.
+
+**The trap:** MRP = value illusion
+
+**Ask them:** “Show split for my exact discount tier.”
+
+**Red-flag rating:** 🟠
+
+### Q136. Discount buyers just save money, no harm? {#q136-discount-buyers-just-save-money-no-harm}
+
+**Short answer:** Preferred/discount buyers exist fairly; harm question is recruitment/inventory/claims, not every buyer. Distinguish.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Fair point, don't overclaim
+
+**Ask them:** “Am I buyer or recruit? Price vs alternatives still?”
+
+**Red-flag rating:** 🟡
+
+### Q137. Buy more to reach discount, save more? {#q137-buy-more-to-reach-discount-save-more}
+
+**Short answer:** Bulk buying to chase tier = inventory risk; buyback excludes opened/expired; street price may beat your tier.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Volume trap
+
+**Ask them:** “Sell-through proof before bulk order?”
+
+**Red-flag rating:** 🔴
+
+### Q138. Loan/EMI to join, income will cover? {#q138-loan-emi-to-join-income-will-cover}
+
+**Short answer:** Borrowing incidence India unverified, never assert rate; interest excluded from refund. Debt + typical ₹0 = danger.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Credit-fuelled qualification
+
+**Ask them:** “If income is ₹0 for 6 months, EMI paid from where?”
+
+**Red-flag rating:** 🔴
+
+### Q139. Club rent covered by daily servings? {#q139-club-rent-covered-by-daily-servings}
+
+**Short answer:** India club P&L unverified; attendance-fee dependency and fit-out trap documented as tactics.
+
+**Proof:** [B/C] India club sample 20+ cities (sample, not prevalence): kg claims 45%, disease 24%, income 29%, disclaimer visible 21%. §14.
+
+**The trap:** Gross servings ≠ net
+
+**Ask them:** “Break-even servings/day including all costs?”
+
+**Red-flag rating:** 🟠
+
+### Q140. Tax/GST benefits make it profitable? {#q140-tax-gst-benefits-make-it-profitable}
+
+**Short answer:** TDS/GST compliance costs exist; tax benefit ≠ business profit. CA advice needed.
+
+**Proof:** [A/B] India law map: FSS Act/Claims Regulations 2018, Magic Remedies Act, Consumer Protection Act, Direct Selling Rules 2021, PCMCS Act 1978. §13.
+
+**The trap:** Tax tail wagging dog
+
+**Ask them:** “Net after tax, compliance, travel, spreadsheet?”
+
+**Red-flag rating:** 🟡
+
+### Q141. Price rises prove value/demand? {#q141-price-rises-prove-value-demand}
+
+**Short answer:** Formula 1 price history non-monotonic ₹2,276 (2022) → ₹2,180 (2026); Earn Base +14.4%. Check base, not headline.
+
+**Proof:** [B] Earn Base decoded from price lists: '50% discount' = 43.8% below MRP; '25%' = 21.9% below MRP; non-discountable component exists. §19/§25.
+
+**The trap:** Price-history cherry-pick
+
+**Ask them:** “MRP and Earn Base history table?”
+
+**Red-flag rating:** 🟡
+
+### Q142. Cheaper than hospital bills later? {#q142-cheaper-than-hospital-bills-later}
+
+**Short answer:** Prevention economics need evidence; IDPP lifestyle ₹47,341/diabetes case prevented; shake premium over soya ₹1,06,368/year for 25g protein/day.
+
+**Proof:** [A/B] HCES 2023-24: rural MPCE ₹4,122, urban ₹6,996; one shake/day powder ₹3,270/month = 79.3% of rural per-capita consumption. §37.
+
+**The trap:** Fear-based cost comparison
+
+**Ask them:** “Cost-effectiveness study vs counselling in India?”
+
+**Red-flag rating:** 🟠
+
+
+## What to Ask a Recruiter
+
+### Q143. Can I take documents home and decide in a week? {#q143-can-i-take-documents-home-and-decide-in-a-week}
+
+**Short answer:** Legitimate opportunity survives scrutiny. Refusal/urgency is answer itself.
+
+**Proof:** [B/C] Recruitment research: job-bait flyers, free-scan funnel, ₹10-25k part-time promises documented; prevalence not measured. §20/§29.
+
+**The trap:** Pressure test
+
+**Ask them:** “Agreement, price list, earnings disclosure, copies please.”
+
+**Red-flag rating:** 🟢
+
+### Q144. Show retail vs recruit volume split? {#q144-show-retail-vs-recruit-volume-split}
+
+**Short answer:** Company doesn't publish India retail split, key disclosure demand. FTC US imposed retail verification.
+
+**Proof:** [A] FTC 2016: $200m redress + restructuring, neither admit nor deny, no pyramid declaration, US-only. [FTC](https://www.ftc.gov/news-events/news/press-releases/2016/07/herbalife-will-restructure-its-multi-level-marketing-operations-pay-200-million-consumer-redress); §12/§27.
+
+**The trap:** Core hidden number
+
+**Ask them:** “Verified outside-customer % in India, audited?”
+
+**Red-flag rating:** 🔴
+
+### Q145. Your net income last 12 months, documents? {#q145-your-net-income-last-12-months-documents}
+
+**Short answer:** Gross screenshots hide expenses/tax/one-offs. Net + duration + team size.
+
+**Proof:** [A] India Statement of Typical Earnings 2025: 543,717 associates of 1+ year; 74.2% no commission in a typical month; median earner ₹2,611/month before expenses; typical associate ₹0. [Company disclosure](https://www.herbalife.com/content/dam/global-reusable-assets/documents/pd-statement-typical-distributor-earnings-en-in.pdf); §06/§34.
+
+**The trap:** Gross/net switch
+
+**Ask them:** “Commission statements minus all business expenses?”
+
+**Red-flag rating:** 🔴
+
+### Q146. Refund/buyback exact terms? {#q146-refund-buyback-exact-terms}
+
+**Short answer:** 12-month unopened buyback + return cost, 30-day guarantee conditions in research; get current written terms.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Verbal refund promise
+
+**Ask them:** “Written terms with timelines and exclusions?”
+
+**Red-flag rating:** 🟠
+
+### Q147. Licences: FSSAI, trade, GST, qualifications? {#q147-licences-fssai-trade-gst-qualifications}
+
+**Short answer:** Display/verification is citizen right; not-found ≠ unregistered, but refusal to show is red flag.
+
+**Proof:** [B/C] D3B case study: site claims documented; legal form/registrations not found publicly ≠ unregistered; operator not established. §14/§34.
+
+**The trap:** Licence invisibility
+
+**Ask them:** “Photograph licences and verify on FoSCoS.”
+
+**Red-flag rating:** 🟠
+
+### Q148. Full nutrition panel + warnings + origin? {#q148-full-nutrition-panel-warnings-origin}
+
+**Short answer:** Official India panel thin; sugar/sodium/micronutrient mg unpublished gaps. Demand label.
+
+**Proof:** [A/B] Official India Formula 1 page/price research 2026-12-22: ₹2,180/500g, ₹109/serving, 9g protein, ₹302.78 per 25g protein. [Product page](https://www.herbalife.com/en-in/u/products/formula-1-shake-vanilla-500g-1247); §01/§08.
+
+**The trap:** Disclosure gap
+
+**Ask them:** “Sugar, sodium, caffeine, allergens, origin, grams/mg?”
+
+**Red-flag rating:** 🟠
+
+### Q149. What if I earn zero, exit cost? {#q149-what-if-i-earn-zero-exit-cost}
+
+**Short answer:** Inventory, club lease, loans, friendships. Exit terms before entry.
+
+**Proof:** [B] Compensation research: Supervisor 4,000 VP ≈ ₹3,15,034 throughput (illustrative, not required inventory); ~30% of sales leaders fail requalification. §25/§23.
+
+**The trap:** Entry-only conversation
+
+**Ask them:** “Total sunk cost at month 6 if zero sales?”
+
+**Red-flag rating:** 🔴
+
+### Q150. Will you put claims in writing with name/date? {#q150-will-you-put-claims-in-writing-with-name-date}
+
+**Short answer:** Written claim = evidence + accountability. Refusal tells truth.
+
+**Proof:** [A/B] Legal-assistance research: NCH 1915, CCPA, FSSAI Connect 1800-112-100, e-Jagriti nil fee ≤₹5L, free legal aid 15100. §33/§38.
+
+**The trap:** Verbal-only claims
+
+**Ask them:** “Sign this claim summary; if not, why not?”
+
+**Red-flag rating:** 🟢
+
+
+---
+
+## 20 killer questions to ask any recruiter or club owner
+
+*Ask calmly. Write answers. Demand documents. Photograph licences/labels with permission. Do not sign or pay same day.*
+
+1. **Show me the India Statement of Typical Earnings. Why is typical ₹0?**
+   - *Document demand:* STE disclosure PDF/printout.
+2. **What % of India volume is verified sales to outside retail customers, not associates?**
+   - *Document demand:* Audited retail-split document.
+3. **Your net income last 12 months after all expenses?**
+   - *Document demand:* Commission statements + expense list.
+4. **How many people in your downline earned ₹0 last month, out of how many?**
+   - *Document demand:* Team size + earner count.
+5. **Total money I spend in first 90 days if I sell nothing?**
+   - *Document demand:* Written cost list: kit, orders, events, travel, samples.
+6. **Exact refund/buyback terms, exclusions, timeline, return-shipping payer?**
+   - *Document demand:* Written company policy.
+7. **Is this a job? Employer, salary, appointment letter?**
+   - *Document demand:* Contract, or admission it is distributorship.
+8. **FSSAI licence, trade licence, GST, may I photograph and verify?**
+   - *Document demand:* Licence copies / FoSCoS verification.
+9. **Your nutrition/medical qualification and registration number?**
+   - *Document demand:* Degree + registration proof.
+10. **Full nutrition panel: sugar, sodium, caffeine, allergens, origin, batch?**
+   - *Document demand:* Physical label photographs.
+11. **GMO/non-GMO and soy origin for India SKUs, in writing?**
+   - *Document demand:* Company origin/IP certificate.
+12. **Disease/weight/income claim you just made, approved wording document?**
+   - *Document demand:* FSSAI/ASCI/company substantiation.
+13. **How many associates terminated in India for false claims last year?**
+   - *Document demand:* Company enforcement statistics.
+14. **Club P&L 12 months including rent, fit-out, your own consumption?**
+   - *Document demand:* Audited/CA-certified club accounts.
+15. **Challenge rules: entrants, prizes, fee keeper, refund if I quit?**
+   - *Document demand:* Written challenge rules.
+16. **What happens to royalty/downline if I miss requalification?**
+   - *Document demand:* Plan document clause.
+17. **Loan/EMI tie-ups or lender commissions?**
+   - *Document demand:* Written disclosure.
+18. **Health warnings, contraindications, adverse-event reporting process?**
+   - *Document demand:* Label + complaint process document.
+19. **Can I take everything home for 7 days and consult family/CA/doctor?**
+   - *Document demand:* Copies of all documents.
+20. **Will you sign a summary of every claim made today with name and date?**
+   - *Document demand:* Signed claim summary, refusal is evidence of caution needed.
+
+## Final rule
+**No document, no money. No typical-earnings disclosure, no joining. No written claim, no belief.** Truth survives paper; pressure does not.

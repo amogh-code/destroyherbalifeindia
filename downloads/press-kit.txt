@@ -1,0 +1,858 @@
+DestroyHerbalifeIndia.online press kit
+
+# 46. Press Page
+
+Status: ready for builder integration as a separate page at `/press/`.
+Plain language. No em dashes. No AI language.
+Native speaker review is required before the Hindi, Kannada and Tamil press notes go public.
+Numbers, grades and helplines stay the same in every language.
+
+## 1. Page purpose
+
+This page is for journalists, editors, producers, fact checkers and researchers.
+It gives the story in one place.
+It gives the numbers with their grades.
+It gives downloads that can be checked line by line.
+It also states plainly what this dossier does not prove.
+
+A reporter should be able to do three things in ten minutes.
+First, understand the claim.
+Second, open the source behind the claim.
+Third, contact a person who will answer on record.
+
+## 2. Media contact
+
+Fill these fields before launch. Do not publish placeholders.
+
+- Spokesperson name: [name]
+- Role: [founder, researcher, lawyer, or other true role]
+- Email for press: [press email]
+- Phone for press: [phone number, with hours]
+- City: [city]
+- Languages the spokesperson can speak on record: [English, Hindi, Kannada, Tamil, as true]
+- Best time to call: [time and days]
+- Response promise: we reply to press mail within one working day. Urgent fact checks get a same day reply where possible.
+- Funding note: [who paid for the domain, hosting and research, in plain words]
+- Conflict note: [any link with a rival company, political party, law firm or seller. Write none if none.]
+
+Rules for the contact desk:
+
+1. Answer only what the record supports.
+2. If a number is not known, say it is not known.
+3. Offer the source link, not just a quote.
+4. Never name a victim to a reporter without written consent from that victim.
+5. Never pay for a story. Never ask a reporter to plant a question.
+6. Keep a log of press mail, calls, files sent and corrections asked for.
+
+## 3. One pager
+
+Copy for the top of the press page and for the PDF one pager.
+
+### Headline
+
+Company numbers say typical earnings are zero. Recruitment decks promise much more.
+
+### Short pitch, 25 words
+
+DestroyHerbalifeIndia.online puts Herbalife India promises beside company numbers, Indian law, deck screenshots and free complaint routes for every state. Check it. Share it.
+
+### Three main wrongs
+
+1. Income promise and real income do not match. The typical Indian associate earned ₹0 from the company. In a typical month, 74.2% got no commission. The median earner got ₹2,611 a month before expenses. Grade A. Company disclosure.
+2. Health and income claims mislead. Disease claims, fixed kilo loss claims, immunity claims, child brain claims and income screenshots appear in clubs, decks and flyers. Typical earnings are missing beside the income claims. Grade B for the claim being made. The claim itself is graded claim by claim.
+3. Product price is high and label facts are thin. Formula 1 costs ₹302.78 for 25 grams of protein at MRP. Soya gives 25 grams of protein for about ₹7.29. Sugar sits high in the ingredient list and sucralose is also present. Full nutrition facts and soy origin for India are not published on the official India pages checked. Grade A for price and label facts checked on official pages. Grade B for food price comparison maths.
+
+### What we ask government to do
+
+1. Put typical earnings on every recruitment flyer, deck, post and meeting slide.
+2. Restore cooling off time and buy back duty in law. The 2021 draft had stronger words. The final rules do not carry the same duty.
+3. Register nutrition clubs. Show the food licence where food or drink is served or sold.
+4. Act on disease and income claims under food law and consumer law that already exist.
+5. Check retail sales to real outside customers, not only orders by members.
+6. Finish GMO labelling rules and make companies state soy origin.
+7. Publish adverse event reports for supplements in a public system.
+8. Publish the Maharashtra lab results when ready.
+
+### What we do not prove
+
+Read this part before quoting us.
+
+- No Indian court or regulator in our record has held that Herbalife India is a pyramid scheme.
+- The FTC case in the United States in 2016 changed pay rules there. It did not declare a pyramid scheme. It does not decide Indian law.
+- India GMO content is not proved either way. Company words prove GM use in the United States. India soy origin is not stated in the records checked.
+- Deaths linked in reports abroad are listed case by case. India product causation is not proved in our record. One Kerala paper was retracted and must not be cited as fact.
+- The Maharashtra seizure in November 2026 was on suspicion. Lab results, FIR, court order and final finding were not located in our record. It is not a ban.
+- No commission does not prove net loss for every person. Some people join only for discount. Net loss, debt rate and club profit for India are not proved with a full public study.
+- Club claim samples show what was found in the sample. They do not prove how common each claim is across India.
+
+### Help for readers
+
+- Consumer helpline: 1915
+- FSSAI helpline: 1800-112-100
+- Cyber fraud helpline: 1930
+- Free legal aid: 15100
+- Emergency: 112
+
+## 4. Key numbers with grades
+
+Use this table in stories. Keep the grade with the number.
+
+| Number | What it means | Grade | Source type |
+|---|---|---|---|
+| ₹0 | Typical associate earnings from the company in India disclosure | A | Company statement of typical earnings, India 2025 |
+| 74.2% | Associates with one year or more who got no commission in a typical month | A | Company disclosure, India 2025 |
+| 25.8% | Associates with one year or more who got some commission in a typical month | A | Company disclosure, India 2025 |
+| ₹2,611 a month | Median pay among those who earned, before expenses | A | Company disclosure, India 2025 |
+| More than ₹296,431 a month | Pay line crossed by the top 1% of earners in the disclosure | A | Company disclosure, India 2025 |
+| 543,717 | India associates with one year or more in the disclosure base | A | Company disclosure, India 2025 |
+| ₹2,180 | Formula 1 MRP for 500 grams on official India page checked | A | Official product page, checked 22 Dec 2026 |
+| ₹109 | Cost of one Formula 1 serving at MRP, powder only | A | Maths from official MRP and serving size |
+| ₹302.78 | Cost of 25 grams of protein from Formula 1 at MRP | B | Maths from label protein and MRP |
+| ₹7.29 | Cost of 25 grams of protein from soya chunks in the comparison | B | Market price comparison, Dec 2026 |
+| 79.3% | One shake a day at MRP as share of average rural monthly per person spending | B | Maths with HCES 2023-24 spending data |
+| 158.7% | Two shakes a day at MRP as share of average rural monthly per person spending | B | Maths with HCES 2023-24 spending data |
+| 13, 10, 5 | Claims study result. 13 claim types indefensible, 10 arguable, 5 marketing | B | Dossier claims study against Indian food claim rules |
+| 364 mg a day | Caffeine total if label maxima of Afresh, Liftoff and Herbal Control are stacked | B | Maths from label maxima |
+| 1,057 | Recruitment deck slides captured and shown in the gallery | B | Public deck pages, captured 22 Dec 2026 |
+| 150 | Common claims answered in the question and answer section | B | Dossier count |
+| 36 | States and Union Territories covered in the legal help directory | B | Dossier count, 28 states and 8 Union Territories |
+| 2,007 | Unique source links in the master link index | B | Dossier count after cleaning duplicate links |
+| $889.6 million | Herbalife India net sales in parent filing, 17.7% of global sales | A | Parent company filing |
+| ₹8,275 crore and ₹1,045.8 crore | India company sales and profit figures from filing aggregators | B | Aggregator reports of MCA filings. Check MCA before court use |
+| ₹96.91 crore | Value of Herbalife stock seized in Maharashtra in Nov 2026 on suspicion | B | News reports of FDA action. No final finding located |
+| 108 | Licensed locations on the company FSSAI list checked | B | Company list checked in dossier |
+| 61 followers | Public follower count seen for one Bengaluru associate account checked | B | Public profile view, 22 Dec 2026 |
+
+Notes for editors:
+
+- Median earner pay is not typical pay. Typical pay is ₹0. Do not mix the two.
+- Top earner pay is real for a small group. It is not the normal result.
+- Protein maths uses MRP. Street price can be lower. Discount price can be lower. The gap stays large even at supervisor price in the dossier maths.
+- Rural spending share uses powder cost only. Milk, travel, club fees and challenge fees add more.
+
+## 5. Story angles
+
+Each angle has a local door, a document and a person to call.
+Do not run an angle on outrage alone.
+
+### Angle 1. The zero rupee promise test
+
+Question: why do decks show income ladders while company disclosure says typical pay is zero?
+Documents: India typical earnings disclosure, deck gallery income slides, question and answer section.
+People: new recruit, former associate, consumer lawyer, company spokesperson.
+Check before publish: ask the company for earnings by level, gender and state.
+
+### Angle 2. One shake and a rural budget
+
+Question: what does one shake a day cost beside rural monthly spending?
+Documents: official MRP, HCES spending data, protein price table.
+People: rural household, nutrition expert, public health doctor.
+Check before publish: state powder cost only. Add milk cost if the story uses a prepared shake.
+
+### Angle 3. The club on your street
+
+Question: is the nutrition club near you registered, and what claims are on its board and posts?
+Documents: club rules, state directory, food licence route, claim sample.
+People: club customer, club owner, food safety officer, municipal officer.
+Check before publish: visit with permission where needed. Photograph public boards only. Give the club owner a chance to reply.
+
+### Angle 4. Women, students and part time income
+
+Question: who is being recruited with work from home and part time income words?
+Documents: women deck from 2014, current flyers, digital funnel section.
+People: student, homemaker, former associate, labour expert.
+Check before publish: do not treat women or students as weak. Show the exact words used and the missing typical earnings line.
+
+### Angle 5. The disclaimer that was never pasted
+
+Question: what happens when a seller copies a poster and forgets the disclaimer?
+Documents: public Bengaluru associate post dated 30 Nov 2026 with placeholder text in the caption, company claim rules, ASCI record.
+People: associate, company compliance team, advertising expert.
+Check before publish: mask the phone number. Ask for reply. Do not claim a regulator has acted on that post.
+
+### Angle 6. Maharashtra seizure, months later
+
+Question: where are the lab results?
+Documents: seizure reports, RTI drafts, FSSAI category questions.
+People: Maharashtra FDA, company, food law expert.
+Check before publish: suspicion is not proof. Say what stage the case has reached on the day of publish.
+
+### Angle 7. Protein price race
+
+Question: what does protein cost from dal, soya, egg, milk, paneer, whey and Formula 1?
+Documents: protein table, DIAAS note, ICMR NIN guidance.
+People: dietitian, athlete, student, mess owner.
+Check before publish: soy protein quality is good. Price is the issue. Do not claim dal alone matches whey gram for gram.
+
+### Angle 8. GMO silence in India
+
+Question: where does the soy come from, and why is origin not stated for India?
+Documents: company GM words for the United States, Japan soy note, India label gap, labelling law note.
+People: company, food regulator, farmer group, lab expert.
+Check before publish: do not write that India product contains GMO. That is not proved.
+
+### Angle 9. Complaint maze
+
+Question: can a common person file a complaint without a lawyer and without paying a tout?
+Documents: state directory, form guides, templates, helplines.
+People: consumer commission help desk, legal aid lawyer, complainant with consent.
+Check before publish: test the portal on the day. Portal links change.
+
+### Angle 10. Global case, Indian law
+
+Question: what can India learn from the FTC order without copying foreign law blindly?
+Documents: FTC order summary, Direct Selling Rules draft and final text note, policy asks.
+People: consumer affairs expert, direct selling industry voice, company.
+Check before publish: FTC order is United States only. No pyramid declaration was made.
+
+## 6. Timeline for reporters
+
+Keep dates exact. Keep stage exact.
+
+- 1980. Herbalife founded in the United States.
+- 1998. Herbalife International India Private Limited incorporated. CIN U51909KA1998PTC026098 in dossier records. Check MCA master data before filing use.
+- 2007. Liver injury case series reported in Israel and Switzerland. Causation was debated in later papers. One death after transplant was reported in the Israel series.
+- 2011 to 2013. Belgium court first held against the model, then appeal court reversed. Do not cite the first order alone.
+- 2013. Tamil Nadu seizure reported at about ₹1.30 lakh in dossier records. Grade B and C parts are marked in the section.
+- 2014. Women opportunity deck uploaded on SlideShare. Data in the deck runs to 2011. Company approval is not proved.
+- 2015. Maharashtra stop sale and recall of 15 products over expired approvals reported. Grade B.
+- 15 July 2016. FTC settlement in the United States. $200 million payment and pay rule change. No admission. No pyramid declaration.
+- 2018. ASCI held a Formula 1 Mango claim not substantiated in the record checked.
+- 2019. SEC China model settlement, $20 million. No Chinese law finding in that order summary.
+- 2019. Mohali consumer case dismissed. Agency and privity were not proved. This is an adverse case and stays in the dossier.
+- 2020. FCPA settlement with SEC and DOJ, more than $123 million combined, with admissions on China conduct in the DOJ part. This does not prove India conduct.
+- 28 Dec 2021. Direct Selling Rules final gazette. Final text has no minimum cooling off period, no buy back duty and no earnings claim rule of the kind many readers expect. Draft words must not be pleaded as final law.
+- Nov 2026. Maharashtra FDA seizure drive. Herbalife stock valued at ₹96.91 crore seized on suspicion in reports checked. Lab stage pending in our record.
+- 9 Dec 2026. Pune complaint against an individual over endorsement reported. Allegation stage.
+- 22 Dec 2026. This dossier checked and built. Prices, portals and profile views carry this date.
+
+## 7. Downloadable press kit
+
+List for the downloads page. Each file needs date, size and version on the page.
+
+1. Press one pager PDF, English.
+2. Press one pager PDF, Hindi.
+3. Press one pager PDF, Kannada.
+4. Press one pager PDF, Tamil.
+5. Key numbers sheet PDF and spreadsheet.
+6. India evidence pack PDF.
+7. Legal help directory PDF.
+8. Question and answer PDF, 150 questions.
+9. Deck gallery index PDF with source links.
+10. Share image cards, English, Hindi, Kannada and Tamil.
+11. Logo and site name card. Do not use Herbalife logo as our logo.
+12. Spokesperson photo, only if the spokesperson agrees in writing.
+13. Corrections log PDF or page link.
+14. Right of reply form.
+15. Full research zip.
+16. Single file HTML for offline reading.
+
+File naming rule: use date in the file name.
+Example: press-one-pager-en-2026-12-22.pdf
+
+## 8. Photos and screenshots usage note
+
+Read this before using any image from the site.
+
+- Deck slides are shown for criticism and review. Keep the caption, source link and date with the slide.
+- A deck slide proves the deck said it. It does not prove the claim is true.
+- Associate decks do not prove company authorship. Say associate uploaded where that is the record.
+- Do not crop out a disclaimer and then claim no disclaimer existed. Show the full slide or state the crop.
+- Do not use a victim photo, medical record or chat screenshot without written consent.
+- Mask phone numbers, home addresses, bank details, Aadhaar numbers and child faces.
+- Public business posts can be quoted short. Keep the post link and date.
+- Company product photos and logos belong to their owners. Use only as fair dealing allows and take legal advice for front page or ad use.
+- If an image is wrong, tell us. We will correct or remove it and log the change.
+
+## 9. Spokesperson Q and A, safe answers
+
+### Is Herbalife a scam or a pyramid scheme?
+
+We do not use those words as a finding. No Indian court or regulator in our record has held that. The FTC order in the United States also made no pyramid declaration. Our case is narrower and stronger. Promises, claims, price and missing records.
+
+### Are you asking for a ban?
+
+Our first asks are disclosure, club registration, claim action under current law, retail sale checks and publication of pending lab results. A ban is a government and court question. We do not promise that result.
+
+### Who funds this site?
+
+Answer with the true funding note from the media contact box. Do not guess. Do not hide a donor who must be named under law or press ethics.
+
+### Are you linked with a rival company?
+
+Answer yes or no with facts. If any team member sells a rival product, state it.
+
+### Why is the domain name so strong?
+
+It is a campaign name. The aim is to end misleading recruitment and help people complain. The content inside is graded. The company and named persons get a right of reply.
+
+### Have people died in India because of the product?
+
+India product causation is not proved in our record. Reports abroad are listed case by case. One Kerala paper was retracted. We will not inflate deaths to win a headline.
+
+### Does India product contain GMO?
+
+Not proved either way. Company words prove GM use in the United States. For India, soy origin is not stated in records checked. We ask for origin disclosure and testing.
+
+### Is the shake unsafe for everyone?
+
+No. That claim is too broad. The dossier lists reported liver cases, caffeine stacking, sugar and sucralose facts, and label gaps. People with liver disease, pregnancy, child use or medicine use should ask a doctor. Report harm with medical records, not rumour.
+
+### Does the product help weight loss?
+
+Meal replacement can help some people cut calories. Studies show modest loss and regain over time. Support and total diet matter. That does not prove disease cure claims or fixed kilo promises.
+
+### Why focus on women and students?
+
+Because recruitment material targets them in words we can show. The point is the promise and the missing typical earnings line, not the worth of any group.
+
+### What should a person do today if they lost money?
+
+Keep bills, UPI records, chats, posters and names with dates. Ask the company in writing. Call 1915. Use the state page. Take free legal aid on 15100. Do not pay a tout who promises a sure refund.
+
+### What should a club owner do if a claim on this site is wrong?
+
+Send the record. Licence, bill, claim source, earnings record or correction note. We will check it, reply, and correct the page if the record proves an error.
+
+### Will you share victim contacts with press?
+
+Only with written consent from the victim. Anonymity stays where promised. No payment for stories.
+
+### What records do you want the company to publish?
+
+Retail sale split, club count and registry, refund and buy back rate, earnings by level, gender and state, churn, full nutrition panel, soy origin, claim action taken against associates, and Maharashtra lab result stage.
+
+## 10. Corrections policy
+
+- Send correction mail to [corrections email] with page link, line, record and date.
+- We check the record against the source.
+- If we are wrong, we fix the page and add a line to the corrections log with date.
+- If the record is mixed, we add the new record and keep both grades clear.
+- We do not silently delete a wrong claim after press has used it. The log stays public.
+- Urgent safety or privacy errors get same day action where possible.
+- A correction does not need a legal threat. A clear record is enough.
+
+Corrections log fields: date, page, old line, new line, source, who reported it, action taken.
+
+## 11. Right of reply
+
+Herbalife India, club owners, associates and named persons can reply.
+
+Send reply to [right of reply email].
+Keep it to facts and records.
+We may publish the reply in full or in fair summary with a link to the full text.
+We will not publish abuse, private phone numbers, home addresses or threats.
+Reply time: we aim to acknowledge in two working days and publish or answer in seven working days after records are checked.
+A reply does not remove proved facts. It sits beside them.
+
+## 12. Embargo rules
+
+- Embargo is offered only in writing with date and time in IST.
+- Standard embargo window is 48 to 72 hours for serious outlets.
+- No embargo blocks victim help pages, helplines or legal templates.
+- No outlet gets a promise that another outlet will be kept out after embargo ends.
+- If a fact breaks early from another source, embargo ends for that fact.
+- Files sent under embargo carry version date. Check the live page before publish.
+- Breach of embargo ends future embargo offers to that outlet. It does not end press contact.
+
+## 13. Language page thought
+
+Do not translate word for word and stop.
+Each language page needs its own reader in mind.
+
+Rules for Hindi, Kannada and Tamil pages:
+
+1. Keep numbers, grades, dates and helplines exact.
+2. Use food words the reader uses at home.
+3. Use work words the reader hears in recruitment.
+4. Name the state route the reader will actually use.
+5. Keep legal template steps in local language. Keep the template text in English with a short local note until native legal review is done.
+6. Read the page aloud. If it sounds like a form, rewrite it.
+7. Native speaker review before launch. Mark the review date on the page after review.
+
+## 14. Hindi press note summary
+
+Audience thought: Hindi belt readers in Uttar Pradesh, Madhya Pradesh, Bihar, Rajasthan, Haryana, Delhi and Chhattisgarh. Many readers will meet this story on WhatsApp first and on a news site second. Use words from home and bazaar. Dal, roti, sabzi, doodh, soya badi, auto wala, ghar baithe kaam, part time kamai. Keep English words only where people already use them, like commission, club, shake and WhatsApp. State angle: district consumer commission, state food safety office, CM helpline of the reader state, and free legal aid. Do not use heavy Sanskrit words where a simple word works.
+
+### Hindi note, ready for native review
+
+शीर्षक: कंपनी के आंकड़े कहते हैं आम कमाई शून्य है। भर्ती के पोस्टर कुछ और कहते हैं।
+
+DestroyHerbalifeIndia.online एक सार्वजनिक सबूत वाली वेबसाइट है। इसमें Herbalife India के वादों को कंपनी के अपने आंकड़ों, भारतीय कानून, भर्ती डेक के स्क्रीनशॉट और हर राज्य के शिकायत रास्तों के साथ रखा गया है।
+
+तीन मुख्य बातें हैं। पहली, कमाई का वादा और असल कमाई मेल नहीं खाती। कंपनी के खुलासे में आम भारतीय सदस्य की कमाई ₹0 है। एक आम महीने में 74.2% सदस्यों को कोई कमीशन नहीं मिला। बीच वाले कमाने वाले को महीने में ₹2,611 मिले, खर्च से पहले। दूसरी, सेहत और कमाई के दावे गुमराह करते हैं। बीमारी ठीक करने, पक्का वजन घटाने और कमाई के स्क्रीनशॉट वाले दावे क्लब, डेक और पर्चों में मिले। साथ में आम कमाई का सच नहीं बताया जाता। तीसरी, उत्पाद महंगा है। 25 ग्राम प्रोटीन के लिए Formula 1 का दाम ₹302.78 पड़ता है। सोया बरी से वही प्रोटीन करीब ₹7.29 में मिलता है। घर की दाल, रोटी, सब्जी और दूध के सामने यह दाम बहुत ऊंचा है।
+
+हम यह नहीं कहते कि भारत में किसी अदालत ने इसे पिरामिड योजना घोषित किया है। ऐसा कोई फैसला हमारे रिकॉर्ड में नहीं है। अमेरिका में FTC ने 2016 में भुगतान के नियम बदले। वहां भी पिरामिड की घोषणा नहीं हुई। भारत में GMO होना साबित नहीं है। महाराष्ट्र में नवंबर 2026 की जब्ती शक के आधार पर हुई। लैब रिपोर्ट का इंतजार है।
+
+हमारी मांग साफ है। हर भर्ती पोस्टर पर आम कमाई लिखो। क्लब का पंजीकरण करो। खाने पीने की चीज बेचने या पिलाने पर लाइसेंस दिखाओ। बीमारी और कमाई के झूठे दावों पर मौजूदा कानून से कार्रवाई करो। असली बाहर के ग्राहक की बिक्री का रिकॉर्ड दिखाओ। सोया कहां से आता है, यह बताओ।
+
+अगर आपने पैसा दिया है तो बिल, UPI रिकॉर्ड, चैट और पोस्टर संभाल कर रखें। कंपनी को लिखकर शिकायत करें। उपभोक्ता हेल्पलाइन 1915 पर कॉल करें। खाने की शिकायत के लिए 1800-112-100 है। मुफ्त कानूनी मदद के लिए 15100 है। साइबर ठगी के लिए 1930 है। आपात स्थिति में 112 है।
+
+पत्रकार संपर्क: [नाम], [ईमेल], [फोन]। सुधार और जवाब के लिए भी यही संपर्क है। गलत बात मिले तो रिकॉर्ड भेजें। हम सुधारेंगे और सुधार का रिकॉर्ड सार्वजनिक रखेंगे।
+
+Native review flag: Hindi editor to check idiom, state names, legal words and headline tone before launch.
+
+## 15. Kannada press note summary
+
+Audience thought: Karnataka readers first, with Bengaluru club streets in mind. Many readers know nutrition clubs near bus stops, gyms, apartments and small shops. Use daily words. Anna, sambar, bele, hesaru bele, kadale, soya, haalu, mosaru, auto driver, mane kelasa, part time kelasa. Bengaluru angle: BBMP trade licence route is now through the new city body system, so the page must warn readers to check the live portal. Karnataka angle: state food safety office, district consumer commission, legal aid, and club boards in Bengaluru areas named in the dossier. Keep respect in tone. Many sellers are neighbours and relatives. Attack the claim and the missing record, not the person.
+
+### Kannada note, ready for native review
+
+ಶೀರ್ಷಿಕೆ: ಕಂಪನಿ ಅಂಕಿಗಳು ಸಾಮಾನ್ಯ ಗಳಿಕೆ ಶೂನ್ಯ ಎನ್ನುತ್ತವೆ. ಸೇರಿಸಿಕೊಳ್ಳುವ ಪೋಸ್ಟರ್ ಬೇರೆ ಮಾತು ಹೇಳುತ್ತದೆ.
+
+DestroyHerbalifeIndia.online ಒಂದು ಸಾರ್ವಜನಿಕ ಸಾಕ್ಷ್ಯದ ಜಾಲತಾಣ. ಇಲ್ಲಿ Herbalife India ಭರವಸೆಗಳನ್ನು ಕಂಪನಿಯ ಸ್ವಂತ ಅಂಕಿಗಳು, ಭಾರತದ ಕಾನೂನು, ಸೇರಿಸಿಕೊಳ್ಳುವ ಡೆಕ್‌ಗಳ ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ಗಳು ಮತ್ತು ಪ್ರತಿ ರಾಜ್ಯದ ದೂರು ಮಾರ್ಗಗಳ ಜೊತೆ ಇಡಲಾಗಿದೆ.
+
+ಮೂರು ಮುಖ್ಯ ವಿಷಯಗಳಿವೆ. ಮೊದಲನೆಯದು, ಗಳಿಕೆ ಭರವಸೆ ಮತ್ತು ನಿಜ ಗಳಿಕೆ ಹೊಂದುವುದಿಲ್ಲ. ಕಂಪನಿ ಬಹಿರಂಗಪಡಿಸುವಿಕೆಯಲ್ಲಿ ಸಾಮಾನ್ಯ ಭಾರತೀಯ ಸದಸ್ಯರ ಗಳಿಕೆ ₹0. ಒಂದು ಸಾಮಾನ್ಯ ತಿಂಗಳಲ್ಲಿ 74.2% ಸದಸ್ಯರಿಗೆ ಯಾವುದೇ ಕಮಿಷನ್ ಸಿಗಲಿಲ್ಲ. ಮಧ್ಯದ ಗಳಿಕೆದಾರರಿಗೆ ತಿಂಗಳಿಗೆ ₹2,611 ಸಿಕ್ಕಿತು, ಖರ್ಚಿಗಿಂತ ಮೊದಲು. ಎರಡನೆಯದು, ಆರೋಗ್ಯ ಮತ್ತು ಗಳಿಕೆ ಹೇಳಿಕೆಗಳು ದಾರಿ ತಪ್ಪಿಸುತ್ತವೆ. ಕಾಯಿಲೆ ಗುಣ, ಖಚಿತ ತೂಕ ಇಳಿಕೆ ಮತ್ತು ಗಳಿಕೆ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಹೇಳಿಕೆಗಳು ಕ್ಲಬ್, ಡೆಕ್ ಮತ್ತು ಕರಪತ್ರಗಳಲ್ಲಿ ಸಿಕ್ಕಿವೆ. ಜೊತೆಗೆ ಸಾಮಾನ್ಯ ಗಳಿಕೆಯ ಸತ್ಯ ಹೇಳುವುದಿಲ್ಲ. ಮೂರನೆಯದು, ಉತ್ಪನ್ನ ದುಬಾರಿ. 25 ಗ್ರಾಂ ಪ್ರೋಟೀನ್‌ಗೆ Formula 1 ಬೆಲೆ ₹302.78. ಸೋಯಾದಿಂದ ಅದೇ ಪ್ರೋಟೀನ್ ಸುಮಾರು ₹7.29 ಗೆ ಸಿಗುತ್ತದೆ. ಮನೆಯ ಅನ್ನ, ಸಾಂಬಾರ್, ಬೇಳೆ, ಕಡಲೆ ಮತ್ತು ಹಾಲಿನ ಮುಂದೆ ಈ ಬೆಲೆ ತುಂಬಾ ಹೆಚ್ಚು.
+
+ಭಾರತದಲ್ಲಿ ಯಾವುದೇ ನ್ಯಾಯಾಲಯ ಇದನ್ನು ಪಿರಮಿಡ್ ಯೋಜನೆ ಎಂದು ಘೋಷಿಸಿದೆ ಎಂದು ನಾವು ಹೇಳುವುದಿಲ್ಲ. ಅಂತಹ ತೀರ್ಪು ನಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ ಇಲ್ಲ. ಅಮೆರಿಕದಲ್ಲಿ FTC 2016 ರಲ್ಲಿ ಪಾವತಿ ನಿಯಮ ಬದಲಿಸಿತು. ಅಲ್ಲಿಯೂ ಪಿರಮಿಡ್ ಘೋಷಣೆ ಆಗಲಿಲ್ಲ. ಭಾರತದ ಉತ್ಪನ್ನದಲ್ಲಿ GMO ಇದೆ ಎಂಬುದು ಸಾಬೀತಾಗಿಲ್ಲ. ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ ನವೆಂಬರ್ 2026 ರ ವಶಪಡಿಸಿಕೊಳ್ಳುವಿಕೆ ಅನುಮಾನದ ಮೇಲೆ ಆಯಿತು. ಲ್ಯಾಬ್ ವರದಿ ಬಾಕಿ ಇದೆ.
+
+ನಮ್ಮ ಬೇಡಿಕೆ ಸ್ಪಷ್ಟ. ಪ್ರತಿ ಸೇರಿಸಿಕೊಳ್ಳುವ ಪೋಸ್ಟರ್‌ನಲ್ಲಿ ಸಾಮಾನ್ಯ ಗಳಿಕೆ ಬರೆಯಿರಿ. ಕ್ಲಬ್ ನೋಂದಣಿ ಮಾಡಿ. ತಿನ್ನುವ ಅಥವಾ ಕುಡಿಯುವ ವಸ್ತು ಮಾರುವ ಅಥವಾ ಕೊಡುವ ಕಡೆ ಲೈಸೆನ್ಸ್ ತೋರಿಸಿ. ಕಾಯಿಲೆ ಮತ್ತು ಗಳಿಕೆ ಸುಳ್ಳು ಹೇಳಿಕೆಗಳ ಮೇಲೆ ಈಗಿರುವ ಕಾನೂನಿನಿಂದ ಕ್ರಮ ಕೈಗೊಳ್ಳಿ. ಹೊರಗಿನ ನಿಜ ಗ್ರಾಹಕರ ಮಾರಾಟದ ದಾಖಲೆ ತೋರಿಸಿ. ಸೋಯಾ ಎಲ್ಲಿಂದ ಬರುತ್ತದೆ ಎಂದು ಹೇಳಿ.
+
+ನೀವು ಹಣ ಕೊಟ್ಟಿದ್ದರೆ ಬಿಲ್, UPI ದಾಖಲೆ, ಚಾಟ್ ಮತ್ತು ಪೋಸ್ಟರ್ ಜೋಪಾನವಾಗಿ ಇಡಿ. ಕಂಪನಿಗೆ ಬರೆದು ದೂರು ಕೊಡಿ. ಗ್ರಾಹಕ ಸಹಾಯವಾಣಿ 1915. ಆಹಾರ ದೂರುಗಾಗಿ 1800-112-100. ಉಚಿತ ಕಾನೂನು ಸಹಾಯಕ್ಕಾಗಿ 15100. ಸೈಬರ್ ವಂಚನೆಗಾಗಿ 1930. ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ 112.
+
+ಬೆಂಗಳೂರು ಓದುಗರಿಗೆ ಒಂದು ಎಚ್ಚರಿಕೆ. ಕ್ಲಬ್ ಪರವಾನಗಿ ಮತ್ತು ವ್ಯಾಪಾರ ಪರವಾನಗಿ ಪೋರ್ಟಲ್‌ಗಳು ಬದಲಾಗುತ್ತಿವೆ. ದೂರು ಕೊಡುವ ದಿನ ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ.
+
+ಪತ್ರಕರ್ತರ ಸಂಪರ್ಕ: [ಹೆಸರು], [ಇಮೇಲ್], [ಫೋನ್]. ತಿದ್ದುಪಡಿ ಮತ್ತು ಉತ್ತರಕ್ಕೂ ಇದೇ ಸಂಪರ್ಕ. ತಪ್ಪು ಕಂಡರೆ ದಾಖಲೆ ಕಳುಹಿಸಿ. ನಾವು ತಿದ್ದುತ್ತೇವೆ ಮತ್ತು ತಿದ್ದುಪಡಿ ದಾಖಲೆ ಸಾರ್ವಜನಿಕವಾಗಿ ಇಡುತ್ತೇವೆ.
+
+Native review flag: Kannada editor to check Bengaluru portal words, club words, legal words and tone before launch.
+
+## 16. Tamil press note summary
+
+Audience thought: Tamil Nadu readers first, with Chennai, Coimbatore, Madurai, Salem and small town club networks in mind. Use home food words. Sadham, sambar, paruppu, sundal, kadalai, soya, paal, thayir, veetil irundhu velai, part time varumanam. Tamil Nadu angle: state food safety wing, district consumer commission, legal aid, and the 2013 Tamil Nadu seizure note in the dossier with its grade kept clear. Child product claims need care. Parents hear brain and immunity words at school gates, tuition centres and family functions. Do not claim school marketing where proof is missing. Keep the note firm and calm. Tamil readers value clear proof and respect for family elders who may have joined.
+
+### Tamil note, ready for native review
+
+தலைப்பு: நிறுவன எண்கள் சாதாரண வருமானம் பூஜ்ஜியம் என்கின்றன. சேர்க்கும் போஸ்டர் வேறு கதை சொல்கிறது.
+
+DestroyHerbalifeIndia.online ஒரு பொது ஆதார இணையதளம். இங்கு Herbalife India வாக்குறுதிகள் நிறுவனத்தின் சொந்த எண்கள், இந்திய சட்டம், சேர்க்கும் டெக் திரைப்படங்கள் மற்றும் ஒவ்வொரு மாநில புகார் வழிகளுடன் வைக்கப்பட்டுள்ளன.
+
+மூன்று முக்கிய விஷயங்கள் உள்ளன. முதலாவது, வருமான வாக்குறுதியும் உண்மை வருமானமும் பொருந்தவில்லை. நிறுவன வெளியீட்டில் சாதாரண இந்திய உறுப்பினர் வருமானம் ₹0. ஒரு சாதாரண மாதத்தில் 74.2% உறுப்பினர்களுக்கு எந்த கமிஷனும் கிடைக்கவில்லை. நடுத்தர வருமானம் பெற்றவருக்கு மாதம் ₹2,611 கிடைத்தது, செலவுக்கு முன்பு. இரண்டாவது, உடல்நலம் மற்றும் வருமான கூற்றுகள் வழி தவறச் செய்கின்றன. நோய் குணம், உறுதியான எடை குறைவு மற்றும் வருமான திரைப்பட கூற்றுகள் கிளப், டெக் மற்றும் துண்டு பிரசுரங்களில் கிடைத்துள்ளன. அதனுடன் சாதாரண வருமான உண்மை சொல்லப்படவில்லை. மூன்றாவது, தயாரிப்பு விலை அதிகம். 25 கிராம் புரதத்திற்கு Formula 1 விலை ₹302.78. சோயாவில் அதே புரதம் சுமார் ₹7.29 க்கு கிடைக்கும். வீட்டு சாதம், சாம்பார், பருப்பு, சுண்டல் மற்றும் பால் முன்பு இந்த விலை மிக அதிகம்.
+
+இந்தியாவில் எந்த நீதிமன்றமும் இதை பிரமிட் திட்டம் என்று அறிவித்ததாக நாங்கள் சொல்லவில்லை. அப்படிப்பட்ட தீர்ப்பு எங்கள் பதிவில் இல்லை. அமெரிக்காவில் FTC 2016 இல் பணம் கொடுக்கும் விதிகளை மாற்றியது. அங்கும் பிரமிட் அறிவிப்பு இல்லை. இந்திய தயாரிப்பில் GMO உள்ளது என்பது நிரூபிக்கப்படவில்லை. மகாராஷ்டிராவில் நவம்பர் 2026 பறிமுதல் சந்தேகத்தின் பேரில் நடந்தது. ஆய்வக அறிக்கை நிலுவையில் உள்ளது.
+
+எங்கள் கோரிக்கை தெளிவாக உள்ளது. ஒவ்வொரு சேர்க்கும் போஸ்டரிலும் சாதாரண வருமானத்தை எழுதுங்கள். கிளப்பை பதிவு செய்யுங்கள். உணவு அல்லது பானம் விற்கும் அல்லது கொடுக்கும் இடத்தில் உரிமத்தை காட்டுங்கள். நோய் மற்றும் வருமான பொய் கூற்றுகள் மீது இப்போதுள்ள சட்டத்தால் நடவடிக்கை எடுங்கள். வெளி உண்மை வாடிக்கையாளர் விற்பனை பதிவை காட்டுங்கள். சோயா எங்கிருந்து வருகிறது என்று சொல்லுங்கள்.
+
+நீங்கள் பணம் கொடுத்திருந்தால் பில், UPI பதிவு, அரட்டை மற்றும் போஸ்டரை பாதுகாப்பாக வையுங்கள். நிறுவனத்திற்கு எழுதி புகார் கொடுங்கள். நுகர்வோர் உதவி எண் 1915. உணவு புகாருக்கு 1800-112-100. இலவச சட்ட உதவிக்கு 15100. இணைய மோசடிக்கு 1930. அவசர நிலையில் 112.
+
+குழந்தைகள் பற்றிய கூற்றுகளில் கவனம் தேவை. மூளை வளர்ச்சி, நோய் எதிர்ப்பு போன்ற வார்த்தைகளை கேட்டால் ஆதாரம் கேளுங்கள். பள்ளி விற்பனை நிரூபிக்கப்படாத இடத்தில் அதை உண்மை போல சொல்லாதீர்கள்.
+
+பத்திரிகையாளர் தொடர்பு: [பெயர்], [மின்னஞ்சல்], [தொலைபேசி]. திருத்தம் மற்றும் பதிலுக்கும் இதே தொடர்பு. தவறு கண்டால் பதிவை அனுப்புங்கள். நாங்கள் திருத்துவோம். திருத்த பதிவை பொதுவில் வைப்போம்.
+
+Native review flag: Tamil editor to check child claim words, legal words, food words and tone before launch.
+
+## 17. Builder notes
+
+1. Put this page at `/press/` with language versions at `/hi/press/`, `/kn/press/` and `/ta/press/`.
+2. Language press pages lead with the local note. Full English press pack stays one tap away.
+3. Add share buttons on the press page and on each language note.
+4. Add download buttons beside each press kit file with date and size.
+5. Add corrections log link and right of reply link in the footer of the press page.
+6. Do not publish placeholder contact fields. Block launch of this page until contact, funding and conflict fields are true.
+7. Keep the what we do not prove box above the fold on desktop and near the top on mobile.
+8. Search index must include press, media, journalist, correction, reply and the Hindi, Kannada and Tamil words for press and correction.
+
+
+# 61. Press audience pages
+
+Two pages for reporters. One for Indian press. One for international press.
+
+Both pages use the same proof grades.
+
+Grade A means court, regulator or company filing.
+Grade B means peer reviewed work or strong reporting that is not a court finding.
+Grade C means claim, sample or allegation that is not proved as a general fact.
+
+No page on this site calls the company a scam as a finding. No Indian court or regulator order located in our search has declared the India model a pyramid scheme. That limit stays clear in every press line.
+
+Key India numbers used on both pages:
+
+- Typical Indian Associate earned Rs 0 from the company in a typical month. Grade A, company India earnings disclosure 2025.
+- 74.2 percent of Associates with one year or more got no commission in a typical month. That is 403,420 of 543,717 people. Grade A.
+- Median earner got Rs 2,611 in a typical month, before expenses. Grade A.
+- Top 1 percent of earners got more than Rs 296,431 in a typical month. That is about 1,403 people, about 0.26 percent of all Associates with one year or more. Grade A inputs, simple maths.
+- Formula 1 at MRP costs Rs 302.78 for 25g protein. Soya chunks cost about Rs 7.29 for 25g protein. Grade A price inputs, Grade C maths shown on site.
+- One shake a day costs Rs 3,270 a month for powder only. That is 79.3 percent of rural monthly per person spending of Rs 4,122, and 46.7 percent of urban monthly per person spending of Rs 6,996. Grade A spending survey, Grade C maths.
+- Herbalife India sales were Rs 8,275 crore in FY2025, with profit of Rs 1,045.8 crore on secondary filings data. Grade B. Parent company reports India net sales of 889.6 million dollars, 17.7 percent of global sales. Grade A.
+- Maharashtra FDA seized stock worth Rs 96.91 crore in November 2026 on suspicion. Lab result, FIR, court finding and recall were not located as of 22 December 2026. Grade B for the seizure report, no finding claimed.
+- GMO point is narrow. Company says most United States products use genetically modified ingredients. India product GMO status is not proved either way in our research. Do not write that India packs are proved GMO. Do not write that India packs are proved non GMO.
+
+Helplines for Indian readers: National Consumer Helpline 1915. FSSAI 1800-112-100. Cyber crime 1930. Free legal aid 15100. Emergency 112.
+
+---
+
+## Page 1: For Indian Press
+
+### Page address
+
+`/press/india/`
+
+Hindi version: `/hi/press/india/`
+Kannada version: `/kn/press/india/`
+Tamil version: `/ta/press/india/`
+
+### Headline
+
+For Indian press: the India numbers, the India documents, the India questions
+
+### Sub headline
+
+A public evidence site on Herbalife in India. Company numbers first. Club claims next. Law and complaint routes for every state.
+
+### Intro copy for the page
+
+Namaste. This page is for reporters in India.
+
+English, Hindi and regional language desks can all use it. The story is Indian first. Indian earnings. Indian prices. Indian clubs. Indian law. Indian families.
+
+Foreign cases are context only. They are not the India proof.
+
+Start with the company own India sheet. In a typical month, the typical Associate earned nothing from the company. Almost three of four long term Associates got no commission. The median earner got Rs 2,611 before travel, phone, rent, samples and stock cost.
+
+Then look at the pitch. Decks, flyers, reels and club posters promise part time income, weight loss in days, immunity, disease help and a boss free life. Our site has 45 decks catalogued and 1,057 slide images captured from public pages. Each slide page shows the claim, the source link and the proof grade.
+
+Then look at the price. One shake a day costs more than the median earner commission. Protein from the shake costs about 42 times protein from soya chunks. The milk in the glass gives about half the protein. The powder label in India does not publish a full nutrition panel on the official product page we checked.
+
+We ask for records, not slogans. Retail sale split. Club register. Refund data. Earnings by rank, gender and state. Full nutrition panels. Soy origin papers. Maharashtra lab reports. Associate discipline data.
+
+Use the documents. Check the grades. Call the company. Publish its reply. Call us for the file behind any number.
+
+### Media contact box
+
+Media contact: [Name to fill before launch]
+Email: [Press email to fill before launch]
+Phone and WhatsApp: [Number to fill before launch]
+City and time: [City], India, IST
+Languages we can speak in: English, Hindi. Kannada and Tamil help can be arranged with notice.
+Funding note: [Owner must fill true funding note before launch]
+Conflict note: [Owner must fill true conflict note before launch]
+
+Desk rule: victim names, faces, phone numbers and medical papers are shared only with clear consent. No payment for stories. No child identity. No home address of small associates.
+
+### The 25 word pitch
+
+Company data says typical Indian Associate earned zero. Clubs still sell income and weight dreams. We publish proof, law, state help and questions.
+
+### Three main wrongs, safe press lines
+
+1. Income pitch against company data. Safe line: "Herbalife India own disclosure says the typical Associate earned Rs 0 from the company in a typical month, and 74.2 percent got no commission." Grade A.
+2. Health and income claims in the field. Safe line: "Public decks, flyers and club posts in our sample carry guaranteed weight, disease, immunity, child and income claims, with typical earnings absent in catalogued associate decks." Grade B for what decks say, Grade C for claim truth.
+3. High price and thin disclosure. Safe line: "At MRP, 25g protein from Formula 1 costs Rs 302.78, against about Rs 7.29 from soya chunks, while the official India page checked did not publish a full nutrition panel." Grade A inputs, maths shown.
+
+### What we do not prove box
+
+Print this box with any long story. It protects your desk.
+
+- We do not prove that every Associate loses money. Net loss rate for India is not published.
+- We do not prove that India products contain GMO soy. We also do not prove that they are non GMO.
+- We do not prove deaths in India from these products. One Kerala case report was retracted and must not be used as proof.
+- We do not prove that the Maharashtra seizure is a ban or a guilt finding. It is suspicion stage in our record.
+- We do not prove club count in India. The company has not published a club register in our search.
+- We do not prove that every club breaks law. Sample claims are sample claims, not a prevalence rate.
+
+### Hindi desk angle
+
+Headline idea in plain Hindi sense: "Part time kamai ka sapna, company sheet me zero"
+
+Use home words. Dal, roti, sabzi, soya badi, doodh, auto wala, ghar baithe kamai, wazan kam. Keep numbers in figures. Keep Grade A, B and C in English letters with Hindi meaning beside it.
+
+Hindi story routes:
+
+1. Small town income pitch. Students, housewives and retired people get flyers with part time income words. Compare the flyer with typical Rs 0 and median Rs 2,611. Ask the club owner for written typical earnings proof.
+2. Dal against shake. One day shake powder cost against dal, soya badi, egg and milk in the same market. Shoot the kirana bill. Shoot the tub MRP. Do the protein maths on camera.
+3. Free scan funnel. Free body scan, BMI fear, challenge fee, daily club visit, product pack, then recruit friends. Film only with consent. Keep faces safe where needed.
+4. State action gap. Ask your state Food Safety Commissioner for club inspection data, complaint count and action taken. File RTI from our template.
+5. Loan and stock. Speak to former distributors with bills, UPI records and loan papers. No story without papers. No name without consent.
+
+Hindi safe line: "Company ki apni India sheet kehti hai, aam Associate ko aam mahine me company se zero mila."
+
+Native Hindi check is required before launch. Numbers, grades, helplines and law names must not change in translation.
+
+### English desk angle
+
+Headline idea: "Zero is the typical pay"
+
+English story routes:
+
+1. The disclosure story. India has a rare earnings sheet. Most rival direct selling firms do not publish India median earnings in our search. Ask all five firms for the same sheet. Herbalife, Amway, Modicare, Vestige and Oriflame.
+2. The price story. Protein price, household budget share, GST cut and MRP hold. Ask Finance and the company who kept the tax cut gain per tub.
+3. The club economy story. Rent, fit out, challenge fees, daily attendance, product stock and exit cost. Club profit data is not published. Demand it.
+4. The claims law story. FSSAI claims rules, Magic Remedies Act, Consumer Protection Act and Direct Selling Rules. Final 2021 rules dropped draft cooling off, buy back and earnings protections. Ask Consumer Affairs why.
+5. The platform story. Reels, DMs, WhatsApp groups and Zoom meets carry claims that paid ad rules would block. Ask Meta, Google and the company for India enforcement data.
+
+### Regional desk angles
+
+Write for your state. Do not copy Delhi copy.
+
+Karnataka: Bengaluru club streets, D3B Caring Hands case study with care, Aishaani Wellness Club posts, state food safety complaint route, GBA trade licence change warning, Kannada home food maths with anna, sambar, bele and kadale. Registration not found in public search does not mean unregistered. Ask for records.
+
+Tamil Nadu: sadham, sambar, paruppu and sundal protein maths. Child product claims need extra care. School marketing is not proved in our research. Do not claim it. Ask state FDA and education officials for complaint data.
+
+Maharashtra: seizure follow up is the story. Lab reports, sample list, warehouse list, notice, reply, court or adjudication stage. Pune endorsement complaint is against an individual in our record. Keep allegation and finding apart.
+
+Kerala: retracted case report is a warning story on weak science sharing. Do not revive it as proof. Ask doctors how liver harm should be reported and tested.
+
+Manipur and North East: money figures in past reports are not verified in our research. Do not repeat big totals without papers. Ask for police, bank and victim records with consent.
+
+Uttar Pradesh, Bihar, Madhya Pradesh, Rajasthan and Gujarat: small town club growth, women and student targeting, Hindi flyers, local price against local food, district consumer commission cases.
+
+West Bengal, Odisha, Assam and Punjab: language flyers, state commission cases, food safety inspections, direct selling monitoring enrolment records.
+
+Andhra Pradesh and Telangana: club sample claims, consumer cases, state FDA action history, Telugu translation need noted for phase two.
+
+Every state page on the site gives food safety, consumer, legal metrology, police cyber, CM grievance, legal aid and municipal routes. Many contacts carry NOT VERIFIED flags where official proof was not found. Call the official site before print. Do not print a flagged number as fact.
+
+### Documents Indian press can download
+
+Press kit folder name rule: `destroyherbalifeindia-press-kit-YYYY-MM-DD.zip`
+
+1. One pager PDF, English and Hindi.
+2. Key numbers sheet with grades and sources.
+3. India Evidence Pack, 20 exhibits.
+4. Earnings disclosure extract and maths sheet.
+5. Protein price maths sheet with market inputs.
+6. Household budget chart and CSV.
+7. Deck catalogue and slide gallery links.
+8. Claims legality table, 13 does not stand, 10 strict conditions, 5 marketing.
+9. State help directory with verified flags.
+10. RTI drafts for FSSAI, Maharashtra FDA, CCPA, Karnataka FSDA and MCA.
+11. Parliamentary question drafts.
+12. Open letter to Herbalife India.
+13. Right of reply and corrections policy.
+14. Defence page on method and defamation care.
+15. Share image cards, 1080 by 1350.
+16. Full research PDF and research zip.
+
+Photo and screenshot rule: deck slides are public associate uploads unless marked official. Credit the source deck. Do not crop out disclaimer or date where it changes meaning. Mask private phone numbers, faces of victims and children. Fair dealing for criticism and review is the site basis. Your desk counsel should check court use.
+
+### Questions to ask Herbalife India
+
+Send these in writing. Publish the reply in full where lawful.
+
+1. What share of India sales is retail sale to non Associates, checked by audit?
+2. How many nutrition clubs run in India today, state by state, and where is the public register?
+3. What refund and buy back amount was paid in India in each of the last three years?
+4. What are earnings by rank, gender and state, including first year Associates and expenses?
+5. Why does the official India Formula 1 page checked not publish full sugar, sodium and micronutrient panel?
+6. Where does India soy protein come from, and are GMO segregation papers open for inspection?
+7. What are Maharashtra lab results, notice stage and product wise action?
+8. How many India Associates were warned, suspended or terminated for income and disease claims in each of the last three years?
+9. Will the company print typical Rs 0 and median Rs 2,611 on every recruitment flyer, deck and challenge poster?
+10. Will the company support statutory cooling off and buy back in India?
+
+### Questions to ask government
+
+1. FSSAI: what category and licence covers each SKU and each club serving model?
+2. CCPA: how many Herbalife complaints sit with NCH and CCPA, and what action followed?
+3. Consumer Affairs: why were draft cooling off, buy back and earnings rules dropped in final Direct Selling Rules 2021?
+4. Maharashtra FDA: where are lab reports for November 2026 seizure samples?
+5. State food safety heads: how many club inspections, notices and closures in three years?
+6. MCA: are India filings, charges and related party royalty records current and open?
+7. Finance: GST rate fell for the category in September 2025 while MRP held in our check. Who gained per tub?
+
+### Safe lines and risky lines
+
+Safe: "typical Associate earned Rs 0 from the company in a typical month, company disclosure."
+Risky: "everyone loses money." Net loss rate is not proved.
+
+Safe: "deck promises income, typical earnings absent in indexed text."
+Risky: "company promises Rs 50,000." Associate deck is not proof of company promise.
+
+Safe: "Maharashtra stock seized on suspicion, lab stage not located."
+Risky: "Maharashtra banned Herbalife." No ban located.
+
+Safe: "United States products use GM ingredients, company says. India status not proved."
+Risky: "India shake is GMO." Not proved.
+
+Safe: "liver harm reports exist in medical literature, India cause not proved in our record."
+Risky: "shake killed many Indians." Not proved.
+
+Safe: "registration not found in public search."
+Risky: "unregistered club." Not proved.
+
+### Share text for Indian press page
+
+WhatsApp: "Indian press page is live. Company data says typical Associate earned Rs 0. Decks, prices, state help, RTI drafts and questions for Herbalife India in one place. destroyherbalifeindia.online/press/india/"
+
+X: "For Indian reporters: earnings proof, 1,057 deck slides, protein price maths, state complaint routes, RTI drafts and 10 questions for Herbalife India. Typical pay is Rs 0 on company data. destroyherbalifeindia.online/press/india/"
+
+Hindi share line: "Patrakaron ke liye India page. Company sheet me aam kamai zero. Deck, daam, rajya madad aur RTI draft ek jagah."
+
+---
+
+## Page 2: For International Press
+
+### Page address
+
+`/press/international/`
+
+### Headline
+
+For international press: India is now the test case
+
+### Sub headline
+
+Herbalife built a large India business while typical Associate pay stayed at zero on company data. Global settlements set the questions. India records must give the answers.
+
+### Intro copy for the page
+
+This page is for reporters outside India.
+
+India is not a side market. Parent filings put India net sales at 889.6 million dollars, 17.7 percent of global sales. Secondary India filings data put local sales at Rs 8,275 crore and profit at Rs 1,045.8 crore in FY2025. About 965 formal employees are reported on secondary data, against 543,717 Associates with one year or more in the company earnings sheet.
+
+The pay shape is stark. Typical Associate earned Rs 0 from the company in a typical month. 74.2 percent got no commission. Median earner got Rs 2,611 before expenses. Top 1 percent of earners got more than Rs 296,431.
+
+The product price is stark in Indian terms. One shake a day costs Rs 3,270 a month for powder only. That is 79.3 percent of rural monthly per person spending. Protein from Formula 1 at MRP costs about 42 times protein from soya chunks.
+
+The field pitch is documented in public decks and posts. Income ladders, millionaire lines, passive income lines, weight loss in days, immunity and disease claims, women and student targeting, free scans and challenges. Typical earnings figures were absent in catalogued associate decks in our search.
+
+Global history matters, with limits. United States action forced retail checks and paid 200 million dollars. It did not declare a pyramid scheme. China payments brought admissions on bribery facts in that case. They do not prove India bribery. Belgium pyramid finding was reversed on appeal.
+
+India now tests a simple question. Will a large democracy demand retail proof, club registers, typical pay on every pitch and full food labels, or will disclosure stay buried in a PDF?
+
+### Media contact box
+
+Media contact: [Name to fill before launch]
+Email: [Press email to fill before launch]
+Phone and WhatsApp: [Number with country code to fill before launch]
+Time zone: India IST, UTC plus 5:30. Best window: [Hours to fill]
+Languages: English. Hindi help with notice. Kannada and Tamil help with notice.
+Funding note: [Owner must fill true funding note before launch]
+Conflict note: [Owner must fill true conflict note before launch]
+
+We reply to fact checks with source links. We publish corrections with date and note. We publish company reply in full where lawful.
+
+### Why India matters now
+
+1. Scale. India is 17.7 percent of parent net sales and still growing in parent reports, while global sales fell from a 2021 peak in our financial section.
+2. Pay proof. India earnings sheet gives a clean typical zero line. Many markets hide behind averages. India data lets reporters test pitch against pay.
+3. Food price gap. Shake protein price against dal, soya, egg and milk shows the household cost in a country with diabetes, anaemia and low income side by side.
+4. Club model. Daily clubs, challenges and scans turn product sale into routine, community and recruitment. India club count and club profit data are not published in our search.
+5. Law gap. Final Direct Selling Rules 2021 dropped draft cooling off, buy back and earnings protections. Food claims law is strict on paper. Field claims in sample still break the line in our legal assessment.
+6. State action. Maharashtra seizure of Rs 96.91 crore stock on suspicion is large. Lab stage is the follow up. Do not call it a ban.
+7. Digital funnel. Reels, DMs, WhatsApp, Telegram and Zoom carry pitch beyond paid ad review. Platform policy and company discipline data are open questions.
+
+### Global precedent, exact and limited
+
+United States FTC, 2016: Herbalife paid 200 million dollars and accepted restructuring, retail sale checks, limits tied to end user sales, clawback and auditor terms. No admission in the settlement frame used on this site, and no pyramid scheme declaration. Use it as proof that retail proof can be demanded. Do not use it as an India guilt finding. Grade A for order terms.
+
+SEC China model case, 2019: 20 million dollars paid on books and internal control charges tied to China expense practice in our summary. No Chinese law pyramid finding claimed here. Grade A for settlement, limited use.
+
+SEC and DOJ FCPA, 2020: combined payments above 123 million dollars, with deferred prosecution agreement and admissions on China bribery facts in that case. This proves past China conduct in that record. It does not prove India bribery. Grade A, strict limit.
+
+Belgium: trial court pyramid finding in 2011, reversed on appeal in 2013. Any story that cites Belgium must cite reversal in the same breath. Grade B in our file, primary texts not retrieved.
+
+California, Canada, class actions and distributor suits: mixed record, many payments with no admission, some dismissals. Site dispute register gives each result. Do not sum settlements into a guilt score.
+
+Vietnam 2025: fine reported for training and related breaches in our research. Grade B. Small sum, clear signal that training conduct can draw sanction.
+
+Ackman short campaign: consumer protection core was later backed in part by FTC action on earnings and retail proof. Pyramid declaration did not come. Share price rose for a period and Ackman exited at a loss reported in press. Grade B. Use primary FTC and company filings, not student decks.
+
+### India numbers for international copy
+
+Use rupee first. Add dollar only with date and rate source from your desk.
+
+- Typical Associate pay from company: Rs 0 in a typical month. Grade A.
+- No commission share: 74.2 percent of Associates with one year or more. Grade A.
+- Median earner: Rs 2,611 a month before expenses. Grade A.
+- Top 1 percent of earners: more than Rs 296,431 a month. Grade A.
+- Associates with one year or more: 543,717. Grade A.
+- India parent net sales: 889.6 million dollars, 17.7 percent of global. Grade A.
+- India company sales and profit: Rs 8,275 crore and Rs 1,045.8 crore FY2025, secondary filings data. Grade B.
+- Formula 1 protein price: Rs 302.78 per 25g at MRP. Soya chunks about Rs 7.29. Maths shown.
+- One shake a day: Rs 3,270 a month powder only, 79.3 percent of rural monthly per person spending. Maths shown.
+- Supervisor volume scale: about Rs 3,15,034 throughput for 4,000 volume points in our model. This is scale, not a required bill. Grade B inputs, Grade C model.
+- Decks: 45 catalogued or variant decks, 1,057 slide images captured from public pages. Grade B for deck words, Grade C for claim truth.
+- Maharashtra seizure: Rs 96.91 crore stock, suspicion stage, lab result not located as of 22 December 2026. Grade B report, no finding.
+
+### Story angles for international desks
+
+1. The zero pay economy. A near billion dollar India market where typical seller pay is zero. Who gains, who pays, who carries stock and rent risk?
+2. Retail or recruit. FTC forced retail checks in the United States. India retail split is not published. Ask why the same proof is not public in India.
+3. The club as shop, gym, clinic and pitch room. Daily weigh in, challenge fee, shake routine, friend list and recruit path. Compare with United States nutrition club loss survey history, with care on date and place.
+4. Food price in a poor country. Shake against dal and soya. Diabetes and anaemia burden. Protein need against protein price. Doctor and dietitian voices required.
+5. Women and home income. Pitch to housewives and students in a labour market with low female paid work share. Earnings by gender are not published. Demand the split.
+6. Platform pitch. Income screenshots and before after reels move through closed groups. Paid ad bans do not reach the funnel. Ask platforms for India data.
+7. Disclosure theatre. Earnings sheet exists, pitch decks omit typical pay. Does disclosure work if the recruit never sees it before money moves?
+8. State capacity. Food, consumer, police, tax and company law split across many offices. One citizen file moves slowly. System design is the story.
+9. GMO silence. Company speaks plainly on United States GM ingredients. India soy origin papers are not public in our search. Supply chain transparency is the narrow, fair ask.
+10. Health reports and proof standard. Liver case series abroad, contested cause, retracted Kerala report, no India regulator cause finding located. Report the science limit as part of the story.
+
+### Documents international press can download
+
+Press kit folder name rule: `destroyherbalifeindia-international-press-kit-YYYY-MM-DD.zip`
+
+1. English one pager PDF.
+2. Key numbers sheet with grades, sources and maths.
+3. India Evidence Pack, 20 exhibits.
+4. Global dispute register with result and limit per case.
+5. FTC order summary with retail proof terms.
+6. Financial tables, India and global, with CSV.
+7. Earnings, protein price, household budget and waterfall chart data CSV.
+8. Deck catalogue and slide gallery links.
+9. Claims legality table and India law map.
+10. Open letter to Herbalife India.
+11. Government questions, RTI drafts and policy asks in English.
+12. Right of reply, corrections policy and defence page.
+13. Share cards in English, 1200 by 630 and 1080 by 1350.
+14. Full research PDF and research zip.
+15. Source domain index with 2,013 unique URLs in single file index.
+
+Data rule: CSV files keep missing values blank, never zero. Chart images carry grade and limit text inside the image. Slide captions carry source and date.
+
+### Questions for Herbalife global and India
+
+1. Will Herbalife publish India retail sale split with audit method, as United States order logic required retail proof?
+2. Will typical Rs 0 and median Rs 2,611 appear on every India recruitment deck, flyer, reel caption and challenge poster?
+3. How many India clubs exist, who owns them, what fees are charged, and what share close each year?
+4. What are India earnings by rank, gender, state and first year status, after expenses?
+5. What refund, buy back, termination and claim discipline numbers apply in India for three years?
+6. Why is full nutrition panel absent from official India product page checked, and when will it publish?
+7. What is India soy origin and GMO segregation proof?
+8. What is Maharashtra lab stage and product wise result?
+9. Does global policy bar income screenshots without typical pay in India, and how is it enforced in closed groups?
+10. Will the company support cooling off, buy back and earnings disclosure law in India?
+
+### Safe lines and risky lines
+
+Safe: "FTC settlement forced United States retail proof and 200 million dollar payment, with no pyramid declaration."
+Risky: "United States proved pyramid scheme." False on our record.
+
+Safe: "FCPA case brought admissions on China bribery facts."
+Risky: "Company bribes in India." Not proved.
+
+Safe: "India typical Associate earned Rs 0 from company in typical month."
+Risky: "All Indian Associates lose money." Net loss rate not published.
+
+Safe: "Public associate decks in sample omit typical earnings in indexed text."
+Risky: "Company decks promise millionaire pay." Authorship and date matter.
+
+Safe: "Maharashtra seizure is suspicion stage in site record."
+Risky: "India cracked down and banned products." No ban located.
+
+Safe: "GMO status of India packs is not proved either way."
+Risky: "India shake is GMO" or "India shake is clean non GMO." Both unproved.
+
+### Share text for international press page
+
+X: "International press page: India is 17.7 percent of Herbalife sales, typical Associate pay is Rs 0 on company data, decks omit typical pay, retail split is unpublished. Proof, limits, data downloads. destroyherbalifeindia.online/press/international/"
+
+LinkedIn: "For global reporters covering direct selling, food claims and platform recruitment: India evidence pack, exact FTC and FCPA limits, earnings and price data with grades, open questions for Herbalife India. destroyherbalifeindia.online/press/international/"
+
+Email pitch line: "India test case on retail proof and typical pay disclosure, with primary numbers, deck archive and clear limits on what is not proved."
+
+---
+
+## Builder notes
+
+1. Build `/press/` hub with two big doors: Indian Press and International Press.
+2. Build `/press/india/` and `/press/international/` as full pages.
+3. Build Hindi, Kannada and Tamil press pages from section 46 notes, with local thought, not word swap.
+4. Add press link in header, footer, mission popup secondary row and downloads page.
+5. Add share bar top and bottom on both pages.
+6. Add download buttons for press kits, one pagers, key numbers, chart CSV and image cards.
+7. Add right of reply and corrections links near top, not buried at bottom.
+8. Add contact placeholders as launch blockers. Do not publish fake contact, fake funding note or fake counsel review.
+9. Keep proof grades visible beside numbers.
+10. Keep helplines on Indian page. Keep IST contact window on international page.
+11. No em dashes in page copy. Plain human words. Short sentences.
+12. Native speaker check for Hindi, Kannada and Tamil before launch.

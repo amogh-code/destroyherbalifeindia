@@ -1,0 +1,630 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Appendix, accessibility and performance spec , DestroyHerbalifeIndia.online</title>
+<meta name="description" content="Fast on slow phones. Usable by everyone.">
+<link rel="canonical" href="https://destroyherbalifeindia.online/appendices/specs-accessibility-performance.html">
+<link rel="alternate" hreflang="en" href="https://destroyherbalifeindia.online/index.html"><link rel="alternate" hreflang="hi" href="https://destroyherbalifeindia.online/hi/index.html"><link rel="alternate" hreflang="kn" href="https://destroyherbalifeindia.online/kn/index.html"><link rel="alternate" hreflang="ta" href="https://destroyherbalifeindia.online/ta/index.html">
+<meta property="og:title" content="Appendix, accessibility and performance spec , DestroyHerbalifeIndia.online">
+<meta property="og:description" content="Fast on slow phones. Usable by everyone.">
+<meta property="og:url" content="https://destroyherbalifeindia.online/appendices/specs-accessibility-performance.html"><meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/site.css?v=3"></head><body>
+<div class="print-brand">DestroyHerbalifeIndia.online, evidence, law and legal help for India, https://destroyherbalifeindia.online/</div>
+
+<header class="topbar"><button id="nav-toggle" aria-label="Open menu">☰ Menu</button><a class="brand" href="/index.html">DestroyHerbalifeIndia.online</a>
+<div class="searchbox"><input id="search-input" type="search" placeholder="Search this page"><button id="search-btn">Search</button><button id="search-prev">↑</button><button id="search-next">↓</button><button id="search-clear">Clear</button><span id="search-count"></span></div>
+<a class="btn" href="/downloads/index.html">Downloads</a></header><div class="langbar" aria-label="Language"><span>Language:</span><a href="/index.html">English</a><a href="/hi/index.html">हिंदी</a><a href="/kn/index.html">ಕನ್ನಡ</a><a href="/ta/index.html">தமிழ்</a><span class="lang-note">Full page translation:</span><span id="google_translate_element"></span></div>
+<div class="layout" id="top"><nav id="toc" aria-label="Menu"><a href="/index.html">Home</a><a href="/for-public/index.html">Start here</a><a href="/india-case/index.html">India case</a><a href="/qna/index.html">150 questions</a><a href="/calculators/index.html">Myths and calculators</a><a href="/legal-help/index.html">Legal help</a><a href="/help/index.html">Help journeys</a><a href="/states/index.html">States</a><a href="/templates/index.html">Templates</a><a href="/products/index.html">Products</a><a href="/comparisons/index.html">Comparisons</a><a href="/decks/index.html">Decks</a><a href="/money/index.html">Money</a><a href="/data/index.html">Data charts</a><a href="/law/index.html">Law</a><a href="/safety/index.html">Safety</a><a href="/animations/index.html">Animations</a><a href="/press/index.html">Press</a><a href="/press/india/index.html">Indian press</a><a href="/press/international/index.html">International press</a><a href="/for-government/index.html">For Government</a><a href="/for-lawyers/index.html">For Lawyers</a><a href="/for-doctors/index.html">For Doctors</a><a href="/open-letter/index.html">Open letter</a><a href="/defence/index.html">Defence and reply</a><a href="/community/index.html">Community</a><a href="/downloads/index.html">Downloads</a><a href="/hi/index.html">Hindi</a><a href="/kn/index.html">Kannada</a><a href="/ta/index.html">Tamil</a><a href="/sitemap.html">Sitemap</a><a href="/search.html">Search</a></nav><main id="main">
+<p class="crumbs"><a href="/index.html">Home</a> / Appendices / Appendix, accessibility and performance spec</p><div class="sharebar"><span>Share:</span><a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Appendix%2C%20accessibility%20and%20performance%20spec%20%2C%20DestroyHerbalifeIndia.online%20https%3A%2F%2Fdestroyherbalifeindia.online%2Fappendices%2Fspecs-accessibility-performance.html">WhatsApp</a><a class="btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Appendix%2C%20accessibility%20and%20performance%20spec%20%2C%20DestroyHerbalifeIndia.online&url=https%3A%2F%2Fdestroyherbalifeindia.online%2Fappendices%2Fspecs-accessibility-performance.html">X</a><a class="btn" target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Fdestroyherbalifeindia.online%2Fappendices%2Fspecs-accessibility-performance.html&text=Appendix%2C%20accessibility%20and%20performance%20spec%20%2C%20DestroyHerbalifeIndia.online">Telegram</a><button data-share="copy" data-url="https://destroyherbalifeindia.online/appendices/specs-accessibility-performance.html" data-title="Appendix, accessibility and performance spec">Copy link</button><button data-share="web" data-url="https://destroyherbalifeindia.online/appendices/specs-accessibility-performance.html" data-title="Appendix, accessibility and performance spec">Share</button></div><section class="panel"><h1>Appendix, accessibility and performance spec</h1><p>Fast on slow phones. Usable by everyone.</p></section><section class="doc"><div class="sec-kicker">Source file 50-accessibility-performance.md</div><h1>50. Accessibility and performance</h1>
+<p>Site: destroyherbalifeindia.online</p>
+<p>Plain rule: if a person cannot open the page, read the page, or use the page with a keyboard, the proof does not reach them. Fast and clear beats fancy.</p>
+<p>This note is for the builder. It covers screen readers, keyboard use, contrast, large text, slow phones, low data, image loading, page weight, and offline use.</p>
+<p>No em dashes in site copy. No AI language. Short sentences. Human words.</p>
+<hr />
+<h2>1. Who we must serve</h2>
+<p>Test for these people first:</p>
+<ol>
+<li>A person on a low cost Android phone with 2 GB RAM.</li>
+<li>A person on slow 4G, patchy 4G, or 3G in a small town.</li>
+<li>A person who pays for data and cannot waste 30 MB on one page.</li>
+<li>An older person who needs large text.</li>
+<li>A blind person using TalkBack on Android or VoiceOver on iPhone.</li>
+<li>A person with low vision who zooms to 200 percent or 400 percent.</li>
+<li>A person who uses only a keyboard.</li>
+<li>A person with shaky hands who needs big tap targets.</li>
+<li>A person who reads Hindi, Kannada, or Tamil first.</li>
+<li>A person in bright sun outside a club, shop, or bus stop.</li>
+<li>A person who needs the page offline after one visit.</li>
+<li>A lawyer or journalist on a laptop who needs print and PDF.</li>
+</ol>
+<p>If the page works for them, it works for most people.</p>
+<hr />
+<h2>2. Hard targets</h2>
+<p>These are pass or fail targets. Do not ship a page that breaks them without a written reason.</p>
+<h3>2.1 Speed targets</h3>
+<p>Measure on a slow Android phone. Use Chrome DevTools throttling if no real phone is free. Test with Slow 4G and with 3G.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First text visible</td>
+<td>Under 1.8 seconds on Slow 4G</td>
+</tr>
+<tr>
+<td>Page usable, links and buttons work</td>
+<td>Under 3.5 seconds on Slow 4G</td>
+</tr>
+<tr>
+<td>Largest Contentful Paint</td>
+<td>Under 2.5 seconds on Slow 4G for core pages</td>
+</tr>
+<tr>
+<td>Cumulative Layout Shift</td>
+<td>Under 0.1</td>
+</tr>
+<tr>
+<td>Interaction to Next Paint</td>
+<td>Under 200 ms for tap, search, menu, language switch</td>
+</tr>
+<tr>
+<td>Time to first byte from host</td>
+<td>Under 600 ms in India where possible</td>
+</tr>
+</tbody>
+</table></div>
+<p>Core pages means home, plain language, India case, legal help, state pages, Q and A index, press, downloads, and each language home page.</p>
+<p>Deck slide pages and appendix pages can be a bit slower. They still must show text fast. Images can load after text.</p>
+<h3>2.2 Page weight budgets</h3>
+<p>Count compressed size sent over the wire. Count HTML, CSS, JS, fonts, and images that load before the user scrolls or taps.</p>
+<div class="tablewrap"><table>
+<thead>
+<tr>
+<th>Page type</th>
+<th style="text-align: right;">First load budget</th>
+<th style="text-align: right;">Hard cap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Home page</td>
+<td style="text-align: right;">350 KB</td>
+<td style="text-align: right;">600 KB</td>
+</tr>
+<tr>
+<td>Plain language page</td>
+<td style="text-align: right;">300 KB</td>
+<td style="text-align: right;">500 KB</td>
+</tr>
+<tr>
+<td>Legal help page</td>
+<td style="text-align: right;">300 KB</td>
+<td style="text-align: right;">500 KB</td>
+</tr>
+<tr>
+<td>State page</td>
+<td style="text-align: right;">250 KB</td>
+<td style="text-align: right;">450 KB</td>
+</tr>
+<tr>
+<td>Q and A index</td>
+<td style="text-align: right;">300 KB</td>
+<td style="text-align: right;">600 KB</td>
+</tr>
+<tr>
+<td>One Q and A page</td>
+<td style="text-align: right;">180 KB</td>
+<td style="text-align: right;">350 KB</td>
+</tr>
+<tr>
+<td>One product page</td>
+<td style="text-align: right;">250 KB</td>
+<td style="text-align: right;">500 KB</td>
+</tr>
+<tr>
+<td>One deck page, text first</td>
+<td style="text-align: right;">300 KB</td>
+<td style="text-align: right;">700 KB</td>
+</tr>
+<tr>
+<td>One slide page</td>
+<td style="text-align: right;">350 KB</td>
+<td style="text-align: right;">700 KB</td>
+</tr>
+<tr>
+<td>Press page</td>
+<td style="text-align: right;">300 KB</td>
+<td style="text-align: right;">500 KB</td>
+</tr>
+<tr>
+<td>Downloads page</td>
+<td style="text-align: right;">250 KB</td>
+<td style="text-align: right;">450 KB</td>
+</tr>
+<tr>
+<td>Language home page</td>
+<td style="text-align: right;">350 KB</td>
+<td style="text-align: right;">600 KB</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rules:</p>
+<ol>
+<li>Shared CSS for the whole site: under 60 KB compressed.</li>
+<li>Shared JS for the whole site: under 80 KB compressed.</li>
+<li>Search index must not load on every page. Load it only when the user opens search or types in search.</li>
+<li>Deck gallery must not load 1,057 slide images at once. Load thumbnails in batches. Load full slide only on its own page or on tap.</li>
+<li>No video autoplay. No video on first load. Use a poster image and a play button.</li>
+<li>No web font that blocks text. System fonts first. See section 7.</li>
+<li>The old single file HTML is a download only. It must not be the home page. At 31 MB it will fail on slow phones.</li>
+</ol>
+<h3>2.3 Accessibility target</h3>
+<p>Target WCAG 2.2 AA for all core pages and templates.</p>
+<p>Check with keyboard only, TalkBack, VoiceOver, 200 percent zoom, 400 percent zoom, and forced colours mode on Windows.</p>
+<hr />
+<h2>3. Page structure for screen readers</h2>
+<h3>3.1 Landmarks and headings</h3>
+<p>Every page needs:</p>
+<ol>
+<li>One <code>h1</code>. It says what the page is in plain words.</li>
+<li>Headings in order. Do not skip from <code>h2</code> to <code>h4</code> for looks.</li>
+<li>Header, nav, main, and footer landmarks.</li>
+<li>A skip link as the first focusable item: "Skip to main content".</li>
+<li>Breadcrumbs with <code>aria-label="Breadcrumb"</code>.</li>
+<li>Search with a real label, not only placeholder text.</li>
+<li>Language switch with clear names: English, Hindi, Kannada, Tamil. Use native script names too.</li>
+</ol>
+<p>Bad heading: "Welcome"
+Good heading: "Legal help in Karnataka: where to complain"</p>
+<p>Bad heading: "Section 34"
+Good heading: "India evidence pack: 20 exhibits"</p>
+<h3>3.2 Language tags</h3>
+<p>Set <code>lang</code> on the page. Set <code>lang</code> again when a word or block changes language.</p>
+<p>Examples:</p>
+<pre><code class="language-html">&lt;html lang=&quot;en&quot;&gt;
+&lt;html lang=&quot;hi&quot;&gt;
+&lt;html lang=&quot;kn&quot;&gt;
+&lt;html lang=&quot;ta&quot;&gt;
+</code></pre>
+<p>Hindi words inside an English page need <code>lang="hi"</code> if they use Devanagari script. Same rule for Kannada and Tamil script.</p>
+<p>Screen readers pick the wrong voice if <code>lang</code> is wrong. That makes the page hard to follow.</p>
+<h3>3.3 Links</h3>
+<p>Link text must make sense alone. Screen reader users often list all links on a page.</p>
+<p>Bad: "Click here", "Read more", "Source", "Link"
+Good: "FSSAI complaint portal", "India earnings disclosure 2025, PDF", "Karnataka legal help page"</p>
+<p>Rules:</p>
+<ol>
+<li>Say if a link opens a PDF, image, or outside site.</li>
+<li>Say file size for big downloads. Example: "Full research zip, 19 MB".</li>
+<li>Do not open new tabs by default. If a new tab is needed for a form or portal, say so in the link text or nearby text.</li>
+<li>Phone numbers must be <code>tel:</code> links. Email must be <code>mailto:</code> links.</li>
+<li>Share links need clear labels. Example: <code>aria-label="Share this page on WhatsApp"</code>.</li>
+</ol>
+<h3>3.4 Tables</h3>
+<p>Many pages have big tables. Tables must work on a phone and with a screen reader.</p>
+<p>Rules:</p>
+<ol>
+<li>Use real table markup. Do not fake a table with divs.</li>
+<li>Add a caption that says what the table shows.</li>
+<li>Mark header cells with <code>th</code> and <code>scope="col"</code> or <code>scope="row"</code>.</li>
+<li>Keep tables narrow where you can. Split very wide tables.</li>
+<li>On small screens, allow side scroll inside the table box only. The whole page must not scroll sideways.</li>
+<li>Add a short plain summary before each big table. Example: "This table shows 36 states and UTs. Each row gives food safety, consumer, police, and legal aid contacts."</li>
+<li>Do not use colour alone to show grade A, B, or C. Write the grade in text.</li>
+</ol>
+<h3>3.5 Lists, cards, and badges</h3>
+<ol>
+<li>Use real lists for lists.</li>
+<li>Grade badges must read well aloud. Write "Grade A, proved" not only "A".</li>
+<li>Red flag ratings must have text. Write "High risk" next to the colour or icon.</li>
+<li>Icons need text labels or <code>aria-hidden="true"</code> if the text next to them already says the same thing.</li>
+<li>Do not put key facts only inside an image, chart, or animation. Put the same facts in text near it.</li>
+</ol>
+<h3>3.6 Forms and search</h3>
+<p>Search, complaint helpers, and download pickers must have:</p>
+<ol>
+<li>A visible label for each field.</li>
+<li>Help text linked with <code>aria-describedby</code> where needed.</li>
+<li>Error text in words, not only red colour.</li>
+<li>Error summary at the top after submit, with links to each field.</li>
+<li>Focus moved to the error summary or first error after submit.</li>
+<li>Autocomplete values where they help, such as name, email, and phone.</li>
+<li>No time limit that wipes typed text.</li>
+<li>Search results announced with <code>aria-live="polite"</code>. Example: "12 results for refund".</li>
+</ol>
+<p>Do not use placeholder text as the only label. It vanishes when the user types.</p>
+<h3>3.7 Mission popup</h3>
+<p>The popup is the highest risk item for access. It must not trap or confuse people.</p>
+<p>Rules:</p>
+<ol>
+<li>Show it once. Remember the choice. Do not show it on every page.</li>
+<li>Do not show it again if the user came from a legal help share link. Let them reach help first.</li>
+<li>Use a real dialog pattern. Focus goes to the popup heading or first button when it opens.</li>
+<li>Esc closes it. A clear Close button closes it. Click outside can close it, but must not be the only way.</li>
+<li>Focus returns to where the user was after close.</li>
+<li>Background page must not be reachable by Tab while the popup is open.</li>
+<li>Buttons need clear names: "Enter the evidence", "I need legal help", "Close".</li>
+<li>Text must be short. Three wrongs. One line on what the site holds. Share row.</li>
+<li>It must work at 400 percent zoom and on a small phone without side scroll.</li>
+<li>Respect reduced motion. No slide in, bounce, or fade that blocks reading.</li>
+<li>A person who uses a screen reader must hear the mission, the three wrongs, and the button choices in order.</li>
+</ol>
+<p>Test the popup with keyboard only and with TalkBack before launch.</p>
+<hr />
+<h2>4. Keyboard use</h2>
+<p>A person must be able to do all of this with Tab, Shift plus Tab, Enter, Space, Esc, and arrow keys where a menu needs them:</p>
+<ol>
+<li>Skip to main content.</li>
+<li>Open and close the menu.</li>
+<li>Switch language.</li>
+<li>Search and open a result.</li>
+<li>Open and close the mission popup.</li>
+<li>Open deck and appendix details blocks.</li>
+<li>Use share and download buttons.</li>
+<li>Fill any form.</li>
+<li>Move through tables, cards, and Q and A lists.</li>
+</ol>
+<p>Rules:</p>
+<ol>
+<li>Focus ring must be easy to see. At least 2 px. Strong contrast. Do not remove outline without a better style.</li>
+<li>Focus order must match visual order.</li>
+<li>No keyboard trap outside a true modal dialog.</li>
+<li>Menus: Esc closes and returns focus to the menu button.</li>
+<li>Details and summary blocks must work with Enter and Space. Native <code>details</code> does this. Keep it.</li>
+<li>Carousel or gallery controls need buttons with names. No swipe only controls.</li>
+<li>Animations need pause and stop controls if they move for more than 5 seconds.</li>
+<li>Do not use hover only menus. Tap and keyboard must open them too.</li>
+</ol>
+<p>Focus style example:</p>
+<pre><code class="language-css">:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+</code></pre>
+<p>Pick a focus colour that stands out on light and dark parts of the site.</p>
+<hr />
+<h2>5. Contrast and colour</h2>
+<h3>5.1 Minimum contrast</h3>
+<ol>
+<li>Normal text: at least 4.5 to 1 against its background.</li>
+<li>Large text, 24 px or bold 19 px and up: at least 3 to 1.</li>
+<li>Icons, chart lines, focus rings, and form borders: at least 3 to 1.</li>
+<li>Placeholder text still needs readable contrast. Do not use pale grey.</li>
+<li>Disabled text is exempt in WCAG, but keep it readable where you can.</li>
+</ol>
+<p>Check every colour pair in the design system. Check badges, buttons, table headers, chart labels, footer text, and popup text.</p>
+<h3>5.2 Colour alone</h3>
+<p>Never use colour alone to carry meaning.</p>
+<p>Bad: red row means bad, green row means good, no words.
+Good: "High risk" in text, plus colour.</p>
+<p>Bad: chart with four colours and no labels.
+Good: direct labels on bars, plus a data table or text summary.</p>
+<p>Grade colours:</p>
+<ol>
+<li>Grade A, proved: text label plus colour.</li>
+<li>Grade B, documented: text label plus colour.</li>
+<li>Grade C, alleged: text label plus colour.</li>
+</ol>
+<h3>5.3 Dark mode and forced colours</h3>
+<ol>
+<li>Support <code>prefers-color-scheme: dark</code> if the design has a dark theme. Test contrast again in dark mode.</li>
+<li>Support Windows forced colours mode. Do not hide focus rings or borders there.</li>
+<li>Charts and diagrams must still make sense if colours change. Labels carry the meaning.</li>
+</ol>
+<h3>5.4 Sunlight test</h3>
+<p>Open core pages outside or under bright light. Body text, buttons, and phone numbers must still read well. Pale gold on white will fail. Dark text on light ground works best for long reading.</p>
+<hr />
+<h2>6. Large text, zoom, and tap targets</h2>
+<h3>6.1 Text size</h3>
+<ol>
+<li>Base font size: 18 px for body text on core reading pages. 16 px is the floor.</li>
+<li>Line height: 1.55 to 1.7 for long text.</li>
+<li>Line length: about 65 to 75 characters for long reading. Do not run text full width on a large screen.</li>
+<li>Headings must wrap. No fixed height boxes that cut text.</li>
+<li>Use relative units: <code>rem</code>, <code>em</code>, percent. Avoid fixed pixel heights for text boxes.</li>
+</ol>
+<h3>6.2 Zoom and reflow</h3>
+<ol>
+<li>Page must work at 200 percent zoom with no loss of content.</li>
+<li>Page must reflow at 320 CSS pixels wide, which is like 400 percent zoom on a 1280 px screen.</li>
+<li>No side scroll for the whole page at 320 px. Tables and code can scroll inside their own box.</li>
+<li>Sticky header must not cover half the screen when zoomed. Keep it short. Let it shrink or scroll away on small screens.</li>
+<li>Popup, menu, and search must fit at 320 px wide.</li>
+</ol>
+<h3>6.3 Tap targets</h3>
+<ol>
+<li>Buttons and links in nav, share rows, and cards: at least 44 by 44 CSS pixels where space allows. WCAG 2.2 AA floor is 24 by 24 with spacing rules. Aim higher for this audience.</li>
+<li>Space targets apart so a thumb does not hit the wrong one.</li>
+<li>Phone numbers, helplines, and complaint portal links need big targets. These are action links. Make them buttons in look and size.</li>
+<li>Small text links inside a paragraph are fine. Key action links are not small text links.</li>
+</ol>
+<h3>6.4 Large text mode</h3>
+<p>Add a simple text size control in the header or footer:</p>
+<ol>
+<li>A minus, A, A plus. Or "Text size: Normal, Large, Extra large".</li>
+<li>Save the choice on the device.</li>
+<li>It must scale text without breaking layout.</li>
+<li>It must not replace browser zoom. Both must work.</li>
+</ol>
+<p>Keep it simple. Do not build a heavy settings panel.</p>
+<hr />
+<h2>7. Fonts and language scripts</h2>
+<p>Use system fonts first. They load fast and cover Indian scripts well.</p>
+<p>Suggested stack:</p>
+<pre><code class="language-css">font-family: system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto,
+  &quot;Noto Sans&quot;, &quot;Noto Sans Devanagari&quot;, &quot;Noto Sans Kannada&quot;,
+  &quot;Noto Sans Tamil&quot;, Arial, sans-serif;
+</code></pre>
+<p>Rules:</p>
+<ol>
+<li>No custom web font for body text. It costs data and delays text.</li>
+<li>If a display font is used for the logo or headings, subset it, preload only if needed, and use <code>font-display: swap</code>.</li>
+<li>Test Hindi, Kannada, and Tamil pages on a low cost Android phone. Check line breaks, matras, and conjuncts.</li>
+<li>Do not use images of text for headings, posters, or cards where real text can do the job. Image cards for sharing are fine, but the page must hold the same words in real text.</li>
+<li>Numbers, helplines, and money amounts must stay exact in every language.</li>
+</ol>
+<hr />
+<h2>8. Images, slides, charts, and animation</h2>
+<h3>8.1 Alt text</h3>
+<p>Every image needs a decision:</p>
+<ol>
+<li>Informative image: short alt text that gives the point.</li>
+<li>Deck slide image: alt text with deck name, slide number, and the claim shown. Full caption in text below the image.</li>
+<li>Chart: alt text with the main finding. Data table or text summary nearby.</li>
+<li>Decoration only: empty alt, <code>alt=""</code>.</li>
+<li>Image card or poster: alt text with all key words on the card, or a text version next to it.</li>
+</ol>
+<p>Bad alt: "image", "slide", "chart", file name.
+Good alt: "Slide 32, Women Opportunity Meeting deck. Income ladder shows retail profit 25 to 50 percent. No typical earnings shown."</p>
+<p>Do not repeat the caption word for word in alt text. Alt gives the point. Caption gives source, date, grade, and link.</p>
+<h3>8.2 Image loading</h3>
+<ol>
+<li>Use <code>loading="lazy"</code> for images below the first screen.</li>
+<li>Use <code>decoding="async"</code> for gallery images.</li>
+<li>Set <code>width</code> and <code>height</code> or aspect ratio on every image. This stops layout shift.</li>
+<li>First screen hero image, if any, loads eager. Only one such image per page.</li>
+<li>Serve right sized images. Phone thumbnail about 480 px wide. Slide page image about 900 px wide. Full size only on tap or download.</li>
+<li>Use WebP or AVIF with JPEG fallback where the build allows it. Keep JPEG for share cards where WhatsApp needs it.</li>
+<li>Compress hard but keep slide text readable. Test a slide with small text at phone size.</li>
+<li>Gallery pages load in batches. Example: first 24 thumbnails, then "Load more slides" button. Do not auto load hundreds.</li>
+<li>Each slide also has its own page. That page loads one main slide image. Fast and shareable.</li>
+</ol>
+<p>Image tag pattern:</p>
+<pre><code class="language-html">&lt;img src=&quot;/img/decks/women-hom/slide-32-480.webp&quot;
+     srcset=&quot;/img/decks/women-hom/slide-32-480.webp 480w,
+             /img/decks/women-hom/slide-32-900.webp 900w&quot;
+     sizes=&quot;(max-width: 640px) 100vw, 640px&quot;
+     width=&quot;900&quot; height=&quot;675&quot;
+     loading=&quot;lazy&quot; decoding=&quot;async&quot;
+     alt=&quot;Slide 32, Women Opportunity Meeting deck. Income ladder shows retail profit 25 to 50 percent. No typical earnings shown.&quot;&gt;
+</code></pre>
+<h3>8.3 Charts and diagrams</h3>
+<ol>
+<li>Every chart gets a title in text, axis labels in text, and a short finding in text.</li>
+<li>Add a data table or list under the chart, or a details block: "Chart data in text".</li>
+<li>Label bars and lines directly. Do not force the reader to match colours to a legend far away.</li>
+<li>SVG charts need <code>role="img"</code> and <code>aria-label</code> with the finding, or a linked title and description.</li>
+<li>Money flow, funnel, and ladder diagrams need a step list in text. A screen reader user must get the same steps.</li>
+</ol>
+<h3>8.4 Animation</h3>
+<ol>
+<li>Respect <code>prefers-reduced-motion: reduce</code>. Show final state. No motion.</li>
+<li>No flashing content. Nothing flashes more than three times per second.</li>
+<li>Moving content longer than 5 seconds needs pause, stop, or hide control.</li>
+<li>Counters must end on the true number and read well aloud. Do not announce every tick to screen readers. Announce final value once, or keep counters <code>aria-hidden</code> with true value in text.</li>
+<li>Animation must not be the only way to learn a fact. Text near it states the fact.</li>
+<li>Keep animation code small. CSS first. JS only where needed.</li>
+</ol>
+<p>Reduced motion pattern:</p>
+<pre><code class="language-css">@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</code></pre>
+<hr />
+<h2>9. Low bandwidth India plan</h2>
+<p>Design for data cost and patchy signal.</p>
+<h3>9.1 Data saver respect</h3>
+<ol>
+<li>Respect <code>Save-Data</code> header and <code>navigator.connection.saveData</code> where available.</li>
+<li>In data saver mode: no hero video, smaller images, no auto gallery load, no search index preload.</li>
+<li>Show download sizes before download. Always.</li>
+<li>Offer text only or print view for long pages.</li>
+</ol>
+<h3>9.2 What not to load</h3>
+<ol>
+<li>No heavy JS framework for reading pages. Static HTML first.</li>
+<li>No third party trackers that block render. If analytics is used, load it late and keep it light. Better: privacy friendly, small, or none on legal help pages.</li>
+<li>No social embed widgets. Use plain share links. Embeds cost data and track readers.</li>
+<li>No chat widget. Helplines and complaint links do the job.</li>
+<li>No cookie banner wall if no tracking cookies are used. Do not block legal help behind a banner.</li>
+</ol>
+<h3>9.3 Caching and compression</h3>
+<ol>
+<li>Turn on Brotli or Gzip on the host.</li>
+<li>Cache shared CSS, JS, and images for a long time with versioned file names.</li>
+<li>Cache HTML for a short time or revalidate. Corrections must reach readers fast.</li>
+<li>Use HTTP/2 or HTTP/3 if the host supports it.</li>
+<li>Host close to India if choice exists. Test load time from India, not only from the builder desk.</li>
+</ol>
+<h3>9.4 Search that stays light</h3>
+<p>Thousands of pages need search. Search must not crush the phone.</p>
+<p>Plan:</p>
+<ol>
+<li>Build a small search index at build time. Title, headings, short summary, URL, language, type.</li>
+<li>Split index by language or section if it grows past about 500 KB compressed.</li>
+<li>Load index only when search opens or user types.</li>
+<li>Show results fast on the device. No server needed for basic search.</li>
+<li>Results page or list must work with keyboard and screen reader.</li>
+<li>If JS fails, sitemap and section index pages still let people browse.</li>
+</ol>
+<h3>9.5 JS failure plan</h3>
+<p>Core reading and legal help must work with JS off or JS failed.</p>
+<p>Must work without JS:</p>
+<ol>
+<li>Read every page.</li>
+<li>Use nav links, breadcrumbs, language links.</li>
+<li>Open complaint portal links and phone links.</li>
+<li>Download PDF, image cards, and templates.</li>
+<li>Browse sitemap and section indexes.</li>
+</ol>
+<p>JS can add search, popup memory, text size save, gallery load more, and animation. It must not gate the proof or the help.</p>
+<hr />
+<h2>10. Offline and PWA note</h2>
+<p>Offline help matters. A person may open the site at home, then need legal help at a club, police station, or hospital with poor signal.</p>
+<h3>10.1 What to cache offline</h3>
+<p>Cache a small core pack after first visit, only with clear code and small size:</p>
+<ol>
+<li>Home page and plain language page.</li>
+<li>Legal help page and templates page.</li>
+<li>Language core pages for the language the user picked.</li>
+<li>State page the user visited.</li>
+<li>Helplines, killer questions, and complaint steps.</li>
+<li>Shared CSS and JS.</li>
+<li>Small icons. Not the deck gallery. Not big PDFs unless the user taps download.</li>
+</ol>
+<p>Core offline pack target: under 3 MB. Warn if it grows past that.</p>
+<h3>10.2 Service worker rules</h3>
+<ol>
+<li>Use a service worker only if the builder can test update and cache clear well. A bad service worker can serve old wrong pages for weeks. That is a legal risk on this site.</li>
+<li>Version the cache. On new version, clear old caches.</li>
+<li>Show "You are offline. Showing saved pages." when offline.</li>
+<li>Corrections and legal pages must update fast when back online. Use network first for HTML, cache first for versioned assets.</li>
+<li>Provide a way to clear saved data. Simple link in footer: "Clear saved offline pages".</li>
+<li>Do not cache personal form data. This site should not collect personal data in forms.</li>
+</ol>
+<h3>10.3 PWA install</h3>
+<ol>
+<li>Add a web app manifest with name, short name, icons, theme colour, and start URL.</li>
+<li>Install prompt must not nag. No popup on first visit. A quiet footer link is enough: "Add to home screen".</li>
+<li>Icons need good contrast and clear text at small size.</li>
+<li>PWA is a bonus. It must not delay launch. Fast pages and good structure come first.</li>
+</ol>
+<h3>10.4 Download packs for offline sharing</h3>
+<p>People share by WhatsApp and Bluetooth in many places. Keep packs ready:</p>
+<ol>
+<li>One PDF: plain language plus legal help. Small file. Under 5 MB if possible.</li>
+<li>Image cards: each under 300 KB where text stays sharp.</li>
+<li>Templates zip: under 2 MB.</li>
+<li>Full research zip and deck pack: big files, size shown, for lawyers and journalists on Wi-Fi.</li>
+</ol>
+<hr />
+<h2>11. Print and PDF</h2>
+<p>Lawyers, police, and officials still use paper.</p>
+<ol>
+<li>Print style: black text on white, no sticky header, no popup, no share row, no dark backgrounds.</li>
+<li>Show full URLs in print for key links.</li>
+<li>Page breaks before major headings. Keep tables from splitting in ugly ways where possible.</li>
+<li>Each printed page footer: site name, page title, date printed, page number if the tool allows it.</li>
+<li>PDF downloads need real text, headings, and bookmarks. Scanned image PDFs fail screen readers and search.</li>
+<li>Test print preview for legal help, state page, Q and A page, and press one pager.</li>
+</ol>
+<hr />
+<h2>12. Content rules that help access</h2>
+<ol>
+<li>Short sentences. One idea per sentence where you can.</li>
+<li>Plain words first. Legal term after, with simple meaning.</li>
+<li>Numbers in digits for money, counts, and helplines. Example: Rs 2,611, 74.2 percent, 1915.</li>
+<li>Say percent in words or use percent sign with care for screen readers. Test how TalkBack reads it.</li>
+<li>Avoid all caps for long text. It is hard to read.</li>
+<li>Left align body text. Do not justify. Justified text makes uneven gaps.</li>
+<li>Do not centre long paragraphs.</li>
+<li>Bold key action lines. Do not bold whole pages.</li>
+<li>Each page starts with a short summary. Busy and tired readers need the point fast.</li>
+<li>Helplines and next steps repeat at the end of legal pages. Do not force scroll back to top.</li>
+</ol>
+<hr />
+<h2>13. Build checklist</h2>
+<p>Builder must check each item before launch. Tick with date and tester name.</p>
+<h3>13.1 Keyboard</h3>
+<ul>
+<li>[ ] Skip link works and is visible on focus.</li>
+<li>[ ] Menu, language switch, search, popup, details blocks work by keyboard.</li>
+<li>[ ] Focus ring visible on all interactive items.</li>
+<li>[ ] Esc closes menu and popup and returns focus.</li>
+<li>[ ] No keyboard trap.</li>
+</ul>
+<h3>13.2 Screen reader</h3>
+<ul>
+<li>[ ] TalkBack on Android: home, legal help, one state page, one Q and A page, one slide page.</li>
+<li>[ ] VoiceOver on iPhone or Mac: same set.</li>
+<li>[ ] Headings list makes sense alone.</li>
+<li>[ ] Links list makes sense alone.</li>
+<li>[ ] Tables read with headers.</li>
+<li>[ ] Search results announced.</li>
+<li>[ ] Popup read in order and closed with ease.</li>
+<li>[ ] Charts and animations have text versions.</li>
+</ul>
+<h3>13.3 Vision</h3>
+<ul>
+<li>[ ] Contrast checked for text, buttons, badges, charts, footer, popup.</li>
+<li>[ ] 200 percent zoom works.</li>
+<li>[ ] 320 px wide reflow works. No whole page side scroll.</li>
+<li>[ ] Large text mode works and saves.</li>
+<li>[ ] Forced colours mode checked.</li>
+<li>[ ] Bright light phone check done.</li>
+</ul>
+<h3>13.4 Speed and data</h3>
+<ul>
+<li>[ ] Core pages meet weight budgets in section 2.2.</li>
+<li>[ ] Slow 4G test done. 3G test done.</li>
+<li>[ ] Images lazy load. Gallery loads in batches.</li>
+<li>[ ] Search index loads only on search use.</li>
+<li>[ ] No autoplay video. No social embeds. No render blocking trackers.</li>
+<li>[ ] Brotli or Gzip on. Cache headers set.</li>
+<li>[ ] Download sizes shown.</li>
+</ul>
+<h3>13.5 Offline and failure</h3>
+<ul>
+<li>[ ] JS off: read, nav, legal links, downloads still work.</li>
+<li>[ ] Offline core pack under 3 MB if service worker is used.</li>
+<li>[ ] Offline message shows. Cache update tested. Clear saved pages works.</li>
+<li>[ ] Print preview checked.</li>
+</ul>
+<h3>13.6 Language</h3>
+<ul>
+<li>[ ] <code>lang</code> set right on English, Hindi, Kannada, Tamil pages.</li>
+<li>[ ] Native script renders well on low cost Android.</li>
+<li>[ ] Language switch reachable by keyboard and screen reader.</li>
+<li>[ ] Numbers and helplines exact in all languages.</li>
+</ul>
+<hr />
+<h2>14. Tools for testing</h2>
+<p>Free tools are enough:</p>
+<ol>
+<li>Chrome DevTools: Lighthouse, throttling, device toolbar.</li>
+<li>axe DevTools or WAVE for first pass checks. Tools catch some faults. Human testing catches the rest.</li>
+<li>TalkBack on a real Android phone.</li>
+<li>VoiceOver on iPhone or Mac.</li>
+<li>Keyboard only test on laptop.</li>
+<li>WebPageTest or host logs for India load times if available.</li>
+<li>Real low cost phone if the team can borrow one. Emulator alone is not enough.</li>
+</ol>
+<p>Record test date, device, browser, network setting, and faults found. Fix faults in templates first. One template fix can repair thousands of pages.</p>
+<hr />
+<h2>15. Priority order for builder</h2>
+<p>Do in this order:</p>
+<ol>
+<li>Templates: landmarks, headings, skip link, focus ring, contrast, tap targets, table style.</li>
+<li>Mission popup access pattern.</li>
+<li>Image rules: size, lazy load, alt text, captions, gallery batches.</li>
+<li>Page weight budgets and search index split.</li>
+<li>Language tags and font stacks.</li>
+<li>Print style.</li>
+<li>Text size control.</li>
+<li>Offline core pack and PWA manifest, only after update testing.</li>
+</ol>
+<p>Do not add heavy features before these basics pass. A fast clear page that a blind person, an older person, and a person on slow data can all use will beat a fancy page that fails them.</p>
+<hr />
+<h2>16. One line standard</h2>
+<p>Open fast. Read clear. Work by keyboard. Speak well through a screen reader. Cost little data. Help first.</p></section><div class="sharebar"><span>Share:</span><a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Appendix%2C%20accessibility%20and%20performance%20spec%20%2C%20DestroyHerbalifeIndia.online%20https%3A%2F%2Fdestroyherbalifeindia.online%2Fappendices%2Fspecs-accessibility-performance.html">WhatsApp</a><a class="btn" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=Appendix%2C%20accessibility%20and%20performance%20spec%20%2C%20DestroyHerbalifeIndia.online&url=https%3A%2F%2Fdestroyherbalifeindia.online%2Fappendices%2Fspecs-accessibility-performance.html">X</a><a class="btn" target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Fdestroyherbalifeindia.online%2Fappendices%2Fspecs-accessibility-performance.html&text=Appendix%2C%20accessibility%20and%20performance%20spec%20%2C%20DestroyHerbalifeIndia.online">Telegram</a><button data-share="copy" data-url="https://destroyherbalifeindia.online/appendices/specs-accessibility-performance.html" data-title="Appendix, accessibility and performance spec">Copy link</button><button data-share="web" data-url="https://destroyherbalifeindia.online/appendices/specs-accessibility-performance.html" data-title="Appendix, accessibility and performance spec">Share</button></div><div class="prevnext"><a href="/appendices/specs-design-ux.html">Back: Appendix, design and UX spec</a><a href="/appendices/specs-seo.html">Next: Appendix, SEO spec</a></div>
+<footer class="panel"><p><b>DestroyHerbalifeIndia.online</b>, evidence, law and legal help for India. <a href="https://destroyherbalifeindia.online/">https://destroyherbalifeindia.online/</a></p>
+<p>Research, not legal advice. Not a court filing. Check primary sources before you file or publish. No finding of fraud or pyramid status is made here. Court and regulator findings are graded and cited.</p></footer>
+</main></div><script src="/assets/site.js?v=2"></script><script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,hi,kn,ta',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'google_translate_element');}</script><script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></body></html>
